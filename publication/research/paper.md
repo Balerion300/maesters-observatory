@@ -138,17 +138,17 @@ We could, of course, start with Arianne. The view we liked best came **90 nights
 | Jon at dusk | Seven rising at the test hour | The Sun never gets 8° down |
 | Davos | Galley clear and Dubhe northwest | One star down and Dubhe northeast |
 | Sam | Mars north of west | Mars below the horizon in the test window |
-| Bran | Days growing longer | Days growing shorter |
+| Daylight in our model at Bran’s location | Days growing longer | Days growing shorter |
 
 The Sword points south a little earlier in the morning than we’d expected. Jaime’s Crown is another matter. Our extra jewel passes overhead in broad daylight. We tried all 360 whole degrees of rotation with this starting date and couldn’t get the four scenes to agree.
 
 We then kept Arianne’s sky and tried moving the earlier scenes together by as much as a year either way. Eleven starting dates gave us all four star scenes and the Thief in the Moonmaid, all 90 to 100 nights earlier. If the Moon was rising and at least half lit when Jon took Ygritte captive, only **15 November 2067** would do. We were back where we started. We’d need **248 nights instead of 158** between Jon’s capture of Ygritte and Arianne’s departure. We can’t see where we’d find another three months in the story, so we don’t think this works.
 
-### What Bran tells us
+### What about Bran?
 
-In [*Dance*, Bran I](register.html#r99) and [Bran III](register.html#r100), the days grow shorter. Compare the day lengths a fortnight before and after the worksheet labels of +160 and +197 at 65° north. In **all 1,771** matches in our one-year star test they grow longer across both intervals. In the 2035 example daylight increases from 11.9 hours on +160 to 16.1 on +197. Counting from Arianne gives 19.0 and 14.9 hours instead.
+In [*A Dance with Dragons*, Bran I](register.html#r99), the days seem to Bran to be getting shorter. In [Bran III](register.html#r100), as the weeks pass in the cave, the nights grow longer. In the Observatory, at the dates we’ve given these chapters, the days are getting longer. If we work backwards from Arianne’s view at Shandystone, they get shorter. Does that give us any reason to prefer the second set of dates?
 
-Bran III covers several weeks, so we can’t date the observation precisely. We do know which way the length of the day ought to be changing. Even if we disregard the Moon altogether, we still have to account for Bran.
+We don’t think so. We’ve borrowed our stars from Earth, but in calculating the hours of daylight we’ve also borrowed the way the length of the day varies over the course of a year. Given what we know of the seasons in Westeros, we’d be very reluctant to date a chapter on that assumption.
 
 ## Seventeen days in the Frostfangs {#pursuit}
 

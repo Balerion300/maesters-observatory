@@ -388,7 +388,7 @@ def body():
         ['Jon at dusk','Seven stars climbing','Sun never 8° down'],
         ['Davos','Galley up, Dubhe northwest','One star down, Dubhe northeast'],
         ['Sam','Mars north of west','Mars below horizon in test'],
-        ['Bran','Days lengthening','Days shortening']],(.225,.363,.412),23)
+        ['Bran (model)','Days lengthening','Days shortening']],(.225,.363,.412),23)
     prose('backwards',3,4,5,6,7)
     end('The same Shandystone sky falls on night +248 in one count and +158 in the other.')
 
