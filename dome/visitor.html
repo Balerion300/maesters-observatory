@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#070f1c" />
+    <title>The Maester’s Observatory · Westeros.org</title>
+    <meta name="author" content="Elio M. García, Jr. and Linda Antonsson, Westeros.org" />
+    <meta name="description" content="Look up from Winterfell, Oldtown, the Wall and eight more places across Westeros. Watch the constellations move from dusk to dawn." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' rx='11' fill='%23070f1c'/%3E%3Ccircle cx='26' cy='26' r='17' fill='none' stroke='%23e3c48e' stroke-width='2'/%3E%3Cpath d='M26 2l4 20 20 4-20 4-4 20-4-20-20-4 20-4Z' fill='%23f8db9c'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="fonts/faces.css" />
+    <link rel="stylesheet" href="visitor.css" />
+    <script defer src="catalogue.js"></script>
+    <script defer src="horizons/index.js"></script>
+    <script defer src="horizon.js"></script>
+    <script defer src="wanderers.js"></script>
+    <script defer src="astronomy.js"></script>
+    <script defer src="model-data.js"></script>
+    <script defer src="model.js"></script>
+    <script defer src="calendar.js"></script>
+    <script defer src="sky.js"></script>
+    <script defer src="visitor.js"></script>
+  </head>
+  <body>
+    <main id="wsky-night-view" data-visitor aria-label="The Maester’s Observatory">
+      <canvas tabindex="0" role="img" aria-label="The stars above Winterfell. Drag to turn around."></canvas>
+      <span class="loading" data-loading role="status" hidden></span>
+      <select data-choice="site" aria-label="Observing place" hidden>
+      <option value="66">Skirling Pass</option>
+      <option value="62">Castle Black</option>
+      <option value="55">The Blackbird</option>
+      <option value="54" selected>Winterfell</option>
+      <option value="40">Riverrun</option>
+      <option value="39">Harrenhal road</option>
+      <option value="35">Dragonstone</option>
+      <option value="34">Standfast</option>
+      <option value="26">Oldtown</option>
+      <option value="sunspear">Sunspear</option>
+      <option value="23">Shandystone</option>
+      </select>
+      <header class="mast chrome">
+        <h1>
+          <button type="button" class="brand" data-action="notes" aria-haspopup="dialog" aria-label="About The Maester’s Observatory">
+          <svg viewBox="0 0 52 52" class="rose" aria-hidden="true">
+            <circle cx="26" cy="26" r="18" />
+            <circle cx="26" cy="26" r="15.3" stroke-dasharray=".9 3.1" />
+            <path d="M11 11l30 30m0-30L11 41" />
+            <path class="star" d="M26 2l3.3 20.7L48 26l-18.7 3.3L26 50l-3.3-20.7L4 26l18.7-3.3Z" />
+            <path d="M26 2v48M4 26h44" />
+            <circle class="hub" cx="26" cy="26" r="2.6" />
+          </svg>
+            <span>The Maester’s Observatory<small>Westeros.org</small></span>
+          </button>
+        </h1>
+        <div class="top-tools">
+          <button type="button" class="story" data-story-button hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="book"><path d="M12 6.6C8.6 4.5 5.2 4.4 2 5v13c3.4-.7 6.8-.4 10 1.6 3.2-2 6.6-2.3 10-1.6V5c-3.2-.6-6.6-.5-10 1.6v13"/><path d="M5 8.5c1.4 0 2.8.2 4 .8M5 12c1.4 0 2.8.2 4 .8M19 8.5c-1.4 0-2.8.2-4 .8"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="back"><path d="m8 5-5 5 5 5M3 10h11a6 6 0 0 1 6 6v3"/></svg>
+            <span data-story-name></span>
+          </button>
+          <button type="button" data-open-sky class="sky-button" aria-label="Sky settings" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3c0 6 2 9 8 9-6 0-8 3-8 9 0-6-2-9-8-9 6 0 8-3 8-9ZM19 1v6m-3-3h6m-3 13v5m-2.5-2.5h5"/></svg>
+            <span>Sky</span>
+          </button>
+          <button type="button" data-action="hide" title="Hide controls (H)" aria-label="Hide controls">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+          </button>
+        </div>
+      </header>
+      <button type="button" class="restore" data-action="restore" aria-label="Show controls" title="Show controls (H)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/></svg>
+      </button>
+      <footer class="chrome">
+        <div class="station">
+          <button class="place" type="button" data-open-places aria-label="Change location" aria-haspopup="dialog">
+            <span data-place-name>Winterfell</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 7 7 7 7-7"/></svg>
+          </button>
+          <span class="station-note" data-station>Winterfell rookery</span>
+          <button type="button" class="story-caption" data-story-info aria-haspopup="dialog" aria-controls="story-note" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.6C8.6 4.5 5.2 4.4 2 5v13c3.4-.7 6.8-.4 10 1.6 3.2-2 6.6-2.3 10-1.6V5c-3.2-.6-6.6-.5-10 1.6v13"/></svg>
+            <span data-story-caption></span>
+          </button>
+          <div class="station-pick" data-perch-box hidden>
+            <select data-perch aria-label="Lookout"></select>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 8 6 6 6-6"/></svg>
+          </div>
+        </div>
+        <section class="night" aria-label="Time of night">
+          <button type="button" class="play" data-action="play" aria-label="Play the night">
+            <svg class="start" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8 20 12 6 20.2Z"/></svg>
+            <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg>
+            <span class="sr">Play</span>
+          </button>
+          <div class="timebar">
+            <div data-story-times class="moments" role="group" aria-label="Moments in this view" hidden></div>
+            <div class="time-labels"><span data-evening>Sunset</span><output for="wn-clock" aria-label="Local time">00:00</output><span data-morning>Sunrise</span></div>
+            <input id="wn-clock" type="range" min="0" max="720" step="1" value="360" aria-label="Minutes after sunset" />
+          </div>
+        </section>
+        <div class="view-tools">
+          <button data-return-site type="button" aria-label="Return to the lookout">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="m16 7-2 7-6 3 2-7zM10 10l4 4"/></svg>
+          </button>
+          <button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out (−)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+          <button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in (+)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+        </div>
+        <span data-readout class="sr" role="status"></span>
+        <button data-action="visible" type="button" hidden>Best view</button>
+      </footer>
+
+      <dialog class="places" data-places-dialog aria-labelledby="places-title">
+        <div class="dialog-head">
+          <h2 id="places-title">Look from</h2>
+          <button type="button" class="browse" data-browse-stories aria-haspopup="dialog">All stories</button>
+          <button type="button" data-dismiss aria-label="Close locations">×</button>
+        </div>
+        <div class="places-list" data-place-list></div>
+      </dialog>
+      <dialog class="story-note" id="story-note" aria-labelledby="story-heading" aria-describedby="story-text">
+        <div class="dialog-head">
+          <span data-story-place></span>
+          <button type="button" data-dismiss aria-label="Close story note">×</button>
+        </div>
+        <h2 id="story-heading"></h2>
+        <p id="story-text"></p>
+        <p class="story-source" data-story-source></p>
+        <details data-reason>
+          <summary></summary>
+          <p data-timing></p>
+          <a data-essay href="guide/reader.html" target="_blank" rel="noopener"></a>
+        </details>
+        <button type="button" data-story-reset>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="m16 7-2 7-6 3 2-7zM10 10l4 4"/></svg>
+          Show me
+        </button>
+      </dialog>
+      <dialog class="settings stories" data-story-dialog aria-labelledby="story-title">
+        <div class="dialog-head">
+          <h2 id="story-title">Jon’s views</h2>
+          <button type="button" data-dismiss aria-label="Close story views">×</button>
+        </div>
+        <div data-story-choices></div>
+        <a class="read-guide" href="guide/reader.html#timeline" target="_blank" rel="noopener">How we chose the nights</a>
+      </dialog>
+      <dialog class="settings" data-sky-dialog aria-labelledby="sky-title">
+        <div class="dialog-head">
+          <h2 id="sky-title">The night sky</h2>
+          <button type="button" data-dismiss aria-label="Close sky settings">×</button>
+        </div>
+        <p data-night-hours></p>
+        <label class="field">Look towards
+          <select data-choice="face">
+            <option value="outlook" selected>Lookout</option>
+            <optgroup data-land-options label="Landmarks"></optgroup>
+            <option value="sky">Northern sky</option>
+            <option value="dome">Whole dome</option>
+            <option value="luna">Moon</option>
+            <option value="zenith">Overhead</option>
+            <option value="ice">Ice Dragon</option>
+            <option value="eye">The blue eye</option>
+            <option value="ship">The Galley</option>
+            <option value="crown">King’s Crown</option>
+            <option value="horse">The Stallion</option>
+            <option value="lantern">Crone’s Lantern</option>
+            <option value="ghost">Ghost</option>
+            <option value="maid">Moonmaid</option>
+            <option value="cat">Shadowcat</option>
+            <option value="sow">The Sow</option>
+            <option value="swan">The Swan</option>
+            <option value="sword">Sword of the Morning</option>
+            <option value="east">Eastern sky</option>
+            <option value="west">Western sky</option>
+            <option value="down">Look down</option>
+            <option value="south">Southern sky</option>
+            <option value="free" hidden>Free look</option>
+          </select>
+        </label>
+        <label class="field">Tradition
+          <select data-choice="culture">
+            <option value="0">Southron</option>
+            <option value="1">Free folk</option>
+            <option value="2">Stars alone</option>
+          </select>
+        </label>
+        <label for="wn-art" class="art-label">Illustrations <span data-fade>80%</span></label>
+        <input type="range" id="wn-art" min="0" max="100" step="1" value="80" />
+        <label class="anchors"><input id="wn-pins" type="checkbox" />Show constellation lines</label>
+        <button class="landmarks" data-action="landmarks" type="button" aria-pressed="false">Show landmark names</button>
+        <div class="more-links">
+          <a data-guide href="guide/reader.html" target="_blank" rel="noopener">How we made the sky</a>
+          <button type="button" data-more>About</button>
+        </div>
+      </dialog>
+      <dialog class="about" data-about aria-labelledby="about-title">
+        <div class="dialog-head">
+          <h2 id="about-title">The Maester’s Observatory</h2>
+          <button type="button" data-action="close" aria-label="Close about">×</button>
+        </div>
+        <p>Drag to look around. Pinch or scroll to zoom. Choose a place to travel, or watch the sky from sunset to sunrise.</p>
+        <p>While we were writing <cite>The World of Ice &amp; Fire</cite> with George R. R. Martin, we suggested a map of the stars. This is how we imagined it might look.</p>
+        <p>We gave Westeros our stars. The names come from the books. We chose the stars for each figure and the hours for each story.</p>
+        <p><a href="guide/reader.html" target="_blank" rel="noopener">How we made the sky</a></p>
+        <p>Read <a href="../publication/research/index.html">A sky for Westeros</a>, our study of the stars and the Moon.</p>
+        <p class="credit">Elio M. García, Jr. &amp; Linda Antonsson<br><a href="https://www.westeros.org/" target="_blank" rel="noopener noreferrer">Westeros.org</a></p>
+        <small>We used the Hipparcos and Tycho-2 star catalogues. AI helped us check the passages, draw the scenes and write the software. <a href="guide/notices.txt" target="_blank" rel="noopener">Credits and licences</a></small>
+      </dialog>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+/* The film renderer reads these same three font files. See OFL-*.txt. */
+@font-face {
+  font-family: 'Uncial Antiqua';
+  src: url('UncialAntiqua-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: Marcellus;
+  src: url('Marcellus-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: Alegreya;
+  src: url('Alegreya-Italic.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 400 900;
+  font-display: swap;
+}
+:root {
+  --observatory-title: 'Uncial Antiqua', Georgia, serif;
+  --inscription: Marcellus, Georgia, serif;
+}

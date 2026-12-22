@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the study or the specific data set used, and the original source for each observation."
+type: software
+title: "The Maester’s Observatory"
+authors:
+  - family-names: "García"
+    given-names: "Elio M."
+    name-suffix: "Jr."
+  - family-names: "Antonsson"
+    given-names: "Linda"
+version: "review-1"
+abstract: "A reconstruction of the Westerosi sky using real stars, with an illustrated guide and reproducible tests of proposed chapter dates."
+keywords:
+  - "A Song of Ice and Fire"
+  - "constellations"
+  - "chronology"
+  - "digital humanities"
+preferred-citation:
+  type: report
+  title: "A sky for Westeros"
+  authors:
+    - name: "Westeros.org"
+  year: 2026
+  version: "review-1"

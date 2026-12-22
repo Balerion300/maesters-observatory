@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070f1c">
+  <meta name="color-scheme" content="dark">
+  <title>A maester’s star chart · The Maester’s Observatory · Westeros.org</title>
+  <meta name="description" content="Elio M. García, Jr. and Linda Antonsson on the star chart they proposed for The World of Ice &amp; Fire. Compare eleven constellations with our sky and follow the clues in the books.">
+  <meta name="author" content="Elio M. García, Jr. and Linda Antonsson, Westeros.org">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' rx='11' fill='%23070f1c'/%3E%3Ccircle cx='26' cy='26' r='17' fill='none' stroke='%23e3c48e' stroke-width='2'/%3E%3Cpath d='M26 2l4 20 20 4-20 4-4 20-4-20-20-4 20-4Z' fill='%23f8db9c'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../fonts/faces.css">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="charts.js"></script>
+  <script defer src="intervals.js"></script>
+  <script defer src="experiments.js"></script>
+  <script defer src="guide.js"></script>
+</head>
+<body>
+  <a class="skip" href="#story">Skip to the essay</a>
+  <header class="mast" id="top">
+    <img class="rookery" src="rookery.webp" alt="The Galley, Ice Dragon and Crone’s Lantern over the roofs of Winterfell" fetchpriority="high">
+    <div class="topline wrap">
+      <a class="publisher" href="https://www.westeros.org/"><svg viewBox="0 0 52 52" class="rose" aria-hidden="true">
+            <circle cx="26" cy="26" r="18" />
+            <circle cx="26" cy="26" r="15.3" stroke-dasharray=".9 3.1" />
+            <path d="M11 11l30 30m0-30L11 41" />
+            <path class="star" d="M26 2l3.3 20.7L48 26l-18.7 3.3L26 50l-3.3-20.7L4 26l18.7-3.3Z" />
+            <path d="M26 2v48M4 26h44" />
+            <circle class="hub" cx="26" cy="26" r="2.6" />
+          </svg><span>Westeros.org</span></a>
+      <nav aria-label="Observatory">
+        <a href="../index.html">Explore the sky</a>
+        <a class="film" href="../../publication/research/index.html">The paper</a>
+      </nav>
+    </div>
+    <div class="headline wrap">
+      <p class="eyebrow">The Maester’s Observatory</p>
+      <h1>A maester’s star chart</h1>
+      <p class="signed">By <span>Elio M. García, Jr.</span> and <span>Linda Antonsson</span></p>
+    </div>
+  </header>
+  <nav class="contents" aria-label="On this page">
+    <div class="wrap">
+      <a href="#story">Origins</a>
+      <a href="#charts">Charts</a>
+      <a href="#wanderers">Wanderers</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#nights">Nights</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="prose opening" id="story" aria-labelledby="origin">
+      <h2 class="sr" id="origin">The idea behind the observatory</h2>
+      <p class="lead">Bran tells us quite a bit about the clutter in Maester Luwin’s turret. There are books on the chairs, jars on the shelves, even maps lying in the rushes. On the walls Luwin had star charts.<a href="#bran7" class="ref">1</a></p>
+      <p>While we were writing <a href="https://georgerrmartin.com/grrm_book/the-world-of-ice-and-fire/"><cite>The World of Ice &amp; Fire</cite></a> with George R. R. Martin, we suggested one more map. Could we include a star chart of the sort a maester might have hanging on his wall?</p>
+      <p>The chart never made it into the book. But in the course of our work on <a href="https://www.westeros.org/">Westeros.org</a> we’d collected the references to the stars scattered through George’s stories, and we’ve gone on wondering what that chart might look like.</p>
+      <p>We’ve always rather liked the idea that the stars above Westeros might be our own. George once said that his world <a href="https://www.westeros.org/Citadel/SSM/Entry/1206">might be a little larger than ours</a>. As to what we’d see if we looked up from Winterfell, well, that’s our speculation.</p>
+      <p>Advances in AI have finally given us a way to try the idea out. We’ve used AI to help check the passages, make the illustrations and write the software that puts the stars in motion. You can look up from the top of the Wall, then go down to Dorne and see how much lower the Ice Dragon hangs in the sky.</p>
+      <p>This is our reconstruction for Westeros.org. The names and the clues come from George’s books. The choice of stars, and the lines we’ve drawn between them, are ours.</p>
+    </section>
+
+    <section class="atlas" id="charts" aria-labelledby="chart-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Eleven constellations</p>
+          <h2 id="chart-heading">Where would you draw the lines?</h2>
+          <p>Sometimes a familiar pattern seemed just right. Sometimes we had to borrow a star from next door. The Shadowcat, for instance, has one paw in Virgo.</p>
+        </div>
+        <div class="map-grid" id="chart">
+          <div class="plate" data-chart="sky">
+            <div class="map-bar">
+              <label class="picker"><span class="sr">Choose a figure</span>
+                <select id="figure" aria-label="Choose a figure">
+                  <optgroup label="Across constellation borders">
+                    <option value="shadowcat">Shadowcat</option>
+                    <option value="sword">Sword of the Morning</option>
+                    <option value="lantern">Crone’s Lantern</option>
+                    <option value="sow">The Sow</option>
+                  </optgroup>
+                  <optgroup label="Different lines within one constellation">
+                    <option value="ghost">Ghost</option>
+                    <option value="moonmaid">Moonmaid</option>
+                    <option value="stallion">The Stallion</option>
+                    <option value="horned-lord">The Horned Lord</option>
+                  </optgroup>
+                  <optgroup label="Familiar outlines">
+                    <option value="ice-dragon">Ice Dragon</option>
+                    <option value="rider">Ice Dragon and rider</option>
+                    <option value="galley">The Galley</option>
+                    <option value="swan">The Swan</option>
+                    <option value="crown">King’s Crown</option>
+                    <option value="cradle">The Cradle</option>
+                  </optgroup>
+                  <optgroup label="An eighth star">
+                    <option value="high-crown">The higher Crown</option>
+                    <option value="hanging-cradle">The hanging Cradle</option>
+                  </optgroup>
+                </select>
+              </label>
+              <div class="turns">
+                <button type="button" data-step="-1" aria-label="Previous figure"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M14 4 6 12l8 8"/></svg></button>
+                <button type="button" data-step="1" aria-label="Next figure"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="m6 4 8 8-8 8"/></svg></button>
+              </div>
+            </div>
+            <div class="sky-frame">
+              <canvas role="img" aria-label="Stellar comparison"></canvas>
+              <p class="asset-warning" hidden>We couldn’t load the illustration. The stars and lines are still available.</p>
+            </div>
+            <div class="layers" role="group" aria-label="Chart layers">
+              <label><input type="checkbox" data-layer="drawing" checked>Drawing</label>
+              <label><input type="checkbox" data-layer="west" checked><i class="key west"></i>Westeros</label>
+              <label><input type="checkbox" data-layer="earth" checked><i class="key earth"></i>Earth</label>
+              <label><input type="checkbox" data-layer="borders" checked><i class="key borders"></i>Borders</label>
+            </div>
+            <div class="metrics" aria-live="polite">
+              <span data-regions></span><span data-common></span>
+            </div>
+            <p class="sr" data-active-star aria-live="polite"></p>
+            <details class="register" id="register">
+              <summary>The stars in this drawing</summary>
+              <p>Choose a star to find it in the drawing. HIP is its number in the Hipparcos catalogue.</p>
+              <div data-star-list></div>
+            </details>
+          </div>
+          <div class="readings">
+            <div class="sr" aria-live="polite" id="chart-status"></div>
+            <noscript><p>Turn on JavaScript to compare the drawings. All the readings and references follow below.</p></noscript>
+            <article id="shadowcat" data-art="cat">
+              <h3>The lion’s tail</h3>
+              <p>The Shadowcat is one of the figures Jon and Ygritte both know. They agree on its name. Neither of them tells us where to look for it.<a class="ref" href="#jon3">2</a></p>
+              <p>We started with Leo and turned the beast around. Denebola, a name that means <a href="https://exopla.net/star-names/modern-iau-star-names/#:~:text=Denebola">the lion’s tail</a>, became the Shadowcat’s eye. The sickle that marks the lion’s head gave us the curl of the cat’s tail.</p>
+              <p>Look at the outstretched paw. That’s Nu Virginis. The dotted boundary between Leo and Virgo runs right across the leg.</p>
+            </article>
+            <article id="sword" data-art="sword">
+              <h3>A diamond at dawn</h3>
+              <p>Jon sees the Sword of the Morning hanging in the south at dawn, with a bright white star in the hilt. That gives us a direction, a time and a particularly useful star to look for.<a class="ref" href="#jon4">3</a></p>
+              <p>We chose Rigel for the pommel and Betelgeuse for the point. Two stars in Orion’s belt lie along the blade. For one end of the crossguard we reached across into Eridanus, to Cursa.</p>
+              <p>Six of the seven stars lie in Orion. Try switching the two sets of lines on and off. We haven’t kept a single line of the hunter.</p>
+            </article>
+            <article id="lantern" data-art="lantern">
+              <h3>What lights the lantern?</h3>
+              <p>Davos gives us an unusually good description. Looking out from Dragonstone, he sees four bright stars enclosing a golden haze.<a class="ref" href="#davos6">4</a></p>
+              <p>We went looking for the haze first. Between the W of Cassiopeia and the main body of Perseus lies the <a href="https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-14/">Double Cluster</a>. To the unaided eye those two great gatherings of stars can look like a patch of mist.</p>
+              <p>Segin and Ruchbah in Cassiopeia, with Theta and Gamma Persei, gave us the frame. We’ve warmed the glow to match Davos’s description.</p>
+            </article>
+            <article id="sow" data-art="sow">
+              <h3>Two figures in one bear</h3>
+              <p>Dunk can pick out both the Sow and the Galley on the same ride. That’s nearly all we have to go on for the Sow.<a class="ref" href="#dunk">5</a></p>
+              <p>We found room for both in and around the Great Bear. The two stars called Alula Australis and Alula Borealis put a snout and an eye very close together. Praecipua in Leo Minor supplies a forehoof.</p>
+              <p>Five of her stars belong to Ursa Major. She shares none of them with <a href="#galley">the Galley</a>.</p>
+            </article>
+            <article id="ghost" data-art="ghost">
+              <h3>A ghost in Berenice’s hair</h3>
+              <p>In Dunk’s list this one is simply <em>Ghost</em>. The passage offers us no particular shape or bright star to seize on.<a class="ref" href="#dunk">5</a></p>
+              <p>Coma Berenices, the hair of Queen Berenice, offered a scattering of relatively faint stars in the right part of the sky for our version of Dunk’s ride. We picked six, put a hood over the brightest and let the sleeves trail away to either side.</p>
+              <p>This is one of the identifications we’d be most curious to see someone else attempt.</p>
+            </article>
+            <article id="moonmaid" data-art="maid">
+              <h3>Where the Moon can reach</h3>
+              <p>It was tempting to go straight to Virgo for the Moonmaid, simply on the strength of the name. But we have two better reasons. Ygritte puts the Thief in the Moonmaid, and when Arianne leaves Shandystone the Moon has crowned her.<a class="ref" href="#jon3">2</a><a class="ref" href="#queenmaker">6</a></p>
+              <p>Virgo lies along the <a href="https://science.nasa.gov/solar-system/skywatching/planetary-alignments-and-planet-parades/">path of the Sun</a> against the stars. Both the Moon and a planet like Mars can pass through it. We put Porrima at her eye and Spica at her fingertips.</p>
+              <p><a href="#thief">Follow the Thief</a> through the figure, see <a href="#arianne">Arianne’s Moon</a> or try <a href="#eclipse">a night from our own sky</a>.</p>
+            </article>
+            <article id="stallion" data-art="stallion">
+              <h3>What did Ygritte see?</h3>
+              <p>Jaime sees a stallion rearing. Jon watches it climb the sky from the Wall and wonders whether he ought to call it the Horned Lord, as Ygritte would.<a class="ref" href="#jaime4">7</a><a class="ref" href="#jon7">8</a></p>
+              <p>We found our horse in Hercules. The four stars of the familiar keystone gave us the head and shoulders. Kornephoros, farther down, marks the hind hoof.</p>
+              <p>Keep an eye on Eta Herculis as you change to <a href="#horned-lord">the Horned Lord</a>. The horse’s eye becomes the tip of a staff.</p>
+            </article>
+            <article id="horned-lord" data-art="lord">
+              <h3>A lord beyond the Wall</h3>
+              <p>This is one of the two changes of name that Jon explicitly learns from Ygritte. His Stallion is her Horned Lord.<a class="ref" href="#jon3">2</a><a class="ref" href="#jon7">8</a></p>
+              <p>All seven points are the same as in <a href="#stallion">the Stallion</a>. Where the horse plants its hoof, the lord puts down his boot. Where the horse’s tail flies out, we’ve let a cloak billow behind him.</p>
+              <p>As for the staff, the antlers and the cloak, we can only plead artistic licence.</p>
+            </article>
+            <article id="ice-dragon" data-art="ice">
+              <h3>Whose eye is it?</h3>
+              <p>Bran remembers Osha teaching him to find north by the blue star in the dragon’s eye. Davos knows the same guide to north. Yet when we actually hear Osha give the directions, she says something a little different.<a class="ref" href="#bran2">9</a><a class="ref" href="#davos6">4</a><a class="ref" href="#bran5">10</a></p>
+              <p>We chose <a href="https://science.nasa.gov/solar-system/skywatching/what-is-the-north-star-and-how-do-you-find-it/">Polaris</a> for its position very near the north celestial pole. We’ve given it the blue of the books. The handle of the Little Dipper stretches back from that eye to a coiled tail.</p>
+              <p>Try <a href="#rider">Osha’s version</a>. The star stays put.</p>
+            </article>
+            <article id="rider" data-art="rider">
+              <h3>Osha’s rider</h3>
+              <p>Osha tells Bran to follow the blue star in the <em>rider’s</em> eye. Later Bran puts it in the dragon’s eye. We liked both readings too well to choose between them.<a class="ref" href="#bran5">10</a><a class="ref" href="#bran2">9</a></p>
+              <p>We’ve put the rider in the free folk view because Osha supplies the line. That division is our guess. Jon and Ygritte both know an Ice Dragon, and neither says that the presence of a rider distinguishes their traditions.<a class="ref" href="#jon3">2</a></p>
+              <p>Compare <a href="#ice-dragon">the dragon alone</a> on exactly the same seven stars.</p>
+            </article>
+            <article id="galley" data-art="ship">
+              <h3>A ship sailing west</h3>
+              <p>It seemed fitting that Davos, of all people, should look up and see the Galley sailing west. Dunk sees a Galley too.<a class="ref" href="#davos6">4</a><a class="ref" href="#dunk">5</a></p>
+              <p>The seven stars of the Big Dipper gave us a long hull and a raised prow. Merak marks the bow, Dubhe the pennant. A line from one through the other takes you close to Polaris, <a href="#ice-dragon">the eye of our Ice Dragon</a>.</p>
+              <p>That’s a real <a href="https://science.nasa.gov/solar-system/skywatching/what-is-the-north-star-and-how-do-you-find-it/">way of finding north</a> here on Earth. We’ve borrowed it for Davos’s sky.</p>
+            </article>
+            <article id="swan" data-art="swan">
+              <h3>A familiar bird</h3>
+              <p>On the road to Harrenhal, Jaime can make out the Swan, the Stallion and the King’s Crown. A pine half hides the Moonmaid.<a class="ref" href="#jaime4">7</a></p>
+              <p>For once we saw little reason to improve on the name or the shape we already had. Cygnus is a swan. Deneb marks the tail and Albireo the eye. Both are up in the east in our reconstruction of Jaime’s night.</p>
+              <p>The match seems an obvious one. Jaime never names either star.</p>
+            </article>
+            <article id="crown" data-art="crown">
+              <h3>The problem with the Crown</h3>
+              <p>The little arc of Corona Borealis was almost irresistible. Turn it the right way and it even makes a convincing <a href="#cradle">Cradle</a>, the name the free folk use.<a class="ref" href="#jon3">2</a></p>
+              <p>Then we tried Jaime’s night. He puts the Crown at the zenith, directly overhead. At the latitude we’ve estimated for his journey, even the nearest of these seven stars falls about 7.6 degrees short.<a class="ref" href="#jaime4">7</a></p>
+              <p>We could allow Jaime a little latitude, so to speak. Or we could try <a href="#high-crown">one more star</a>.</p>
+            </article>
+            <article id="cradle" data-art="cradle">
+              <h3>A cradle for a crown</h3>
+              <p>Where Jon has been taught to see a king’s crown, Ygritte sees a cradle. We know the two names belong together. We have no description of the free folk’s drawing.<a class="ref" href="#jon3">2</a></p>
+              <p>The same arc that holds the jewels of <a href="#crown">our Crown</a> can form the rockers of a cradle. Gamma Coronae Borealis marks the low point in each.</p>
+              <p>We also tried <a href="#hanging-cradle">hanging the Cradle</a> from the extra star suggested by Jaime’s night.</p>
+            </article>
+            <article id="high-crown" data-art="high-crown">
+              <h3>Jaime’s eighth star?</h3>
+              <p>Near the familiar Northern Crown there’s a much fainter star, Mu Coronae Borealis. Its declination is almost exactly 39 degrees north. Put Jaime at 39° N and, once each turn of the sky, that star passes almost precisely overhead.<a class="ref" href="#jaime4">7</a></p>
+              <p>We put a jewel there. The band still hangs well below it. On <a href="../index.html#jaime">Jaime’s night</a> change the daylight setting, keeping the orbit fixed. The jewel can reach its highest point after sunrise.</p>
+              <p>We don’t know that George intended an eighth star. Compare <a href="#crown">the shorter Crown</a> and <a href="#hanging-cradle">the hanging Cradle</a>.</p>
+            </article>
+            <article id="hanging-cradle" data-art="hanging-cradle">
+              <h3>The ring above the cradle</h3>
+              <p>Suppose the free folk included the extra star too. What would they make of a single point so far above the other seven?</p>
+              <p>We suspended the Cradle from it. Mu Coronae Borealis, our king’s highest jewel, becomes the ring. This is the most speculative part of an otherwise well-attested pairing.<a class="ref" href="#jon3">2</a></p>
+              <p>Compare <a href="#cradle">the seven-star Cradle</a> or put <a href="#high-crown">the Crown</a> back in its place.</p>
+            </article>
+            <a class="dome-link" id="go-sky" href="../index.html#figure-cat">Find the Shadowcat in the sky</a>
+          </div>
+        </div>
+        <div class="atlas-note">
+          <p>Of the eleven patterns, four keep the familiar outlines shown in our Earth view. Three join stars differently within a single constellation. Four cross modern constellation borders. We counted a shared line only when it joined exactly the same two stars.</p>
+          <p>The <a href="https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx">International Astronomical Union</a> defines regions of sky. There’s no official way to join the dots. A pattern such as the Big Dipper, part of Ursa Major, is called an <em>asterism</em>. We’ve treated the Westerosi figures in much the same way.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wanderers wrap" id="wanderers" aria-labelledby="seven">
+      <div class="section-head">
+        <p class="eyebrow">The seven wanderers</p>
+        <h2 id="seven">The night Jon stole Ygritte</h2>
+        <p>Ygritte remembers how brightly the Thief shone.<a href="#jon3" class="ref">2</a></p>
+      </div>
+      <div class="map-grid">
+        <div class="plate" data-chart="wanderers">
+          <div class="map-bar">
+            <label class="picker"><span class="sr">Choose a night in the Moonmaid</span>
+              <select id="passage" aria-label="Choose a night in the Moonmaid">
+                <option value="thief">The Thief in the Moonmaid</option>
+                <option value="arianne">Arianne’s Moon</option>
+                <option value="eclipse">Earth · 15 April 2014</option>
+              </select>
+            </label>
+          </div>
+          <div class="sky-frame">
+            <canvas role="img" aria-label="The path of the Thief through the Moonmaid"></canvas>
+            <p class="asset-warning" hidden>We couldn’t load the illustration. The stars and lines are still available.</p>
+          </div>
+          <div class="timeline" data-time>
+            <label for="days">Imagined passage <output for="days" id="offset">5 nights before midpoint</output></label>
+            <input id="days" min="-28" max="28" value="-5" type="range" step="1">
+            <div class="endpoints"><span>4 weeks before</span><span>4 weeks after</span></div>
+          </div>
+          <p class="observation" data-watch aria-live="polite"></p>
+        </div>
+        <div class="readings">
+          <article id="thief">
+            <h3>The Smith and the Thief</h3>
+            <p>Ygritte tells Jon that when the Thief is in the Moonmaid it’s a good time to steal a woman. She ought to know. She remembers the night Jon stole <em>her</em>.<a class="ref" href="#jon3">2</a><a class="ref" href="#jon6">11</a></p>
+            <p>Maester Luwin taught Jon to find seven wanderers sacred to the Faith. We can put a name to just one with any confidence. The red wanderer the free folk call the Thief is sacred to the Smith. Mars, surely, if we’re looking at our own sky?</p>
+            <p>For the first experiment, shown here, we gave our wanderer a circular orbit with roughly the size and tilt of <a href="https://science.nasa.gov/mars/facts/">the orbit of Mars</a>. We chose a starting point that would take it through the Moonmaid. Five nights before the midpoint of our experiment it passes about a quarter of a degree from her clasp.</p>
+            <a class="dome-link" href="../index.html#passage">See this passage in the dome</a>
+            <p>Could we see the Thief there and still have the Sword in the south at dawn when Jon climbs the Wall? We tried to put <a href="#timeline">both nights on one calendar</a>.</p>
+          </article>
+          <article id="arianne">
+            <h3>A crown for the Moonmaid</h3>
+            <p>When Arianne and her companions set off from the ruins of Shandystone, the Moon has crowned the Moonmaid.<a class="ref" href="#queenmaker">6</a> It’s a wonderful clue. There are great swathes of the sky the Moon could never reach.</p>
+            <p>We tried a tilted lunar path through Virgo and set the Moon just over the figure’s hair. We picked the hour and the path to test the description. Neither gives us a date for Arianne’s ride.</p>
+            <a class="dome-link" href="../index.html#arianne">See the Moon from Shandystone</a>
+          </article>
+          <article id="eclipse">
+            <h3>A night we can date</h3>
+            <p>What would these stars have looked like during a real eclipse? On <a href="https://eclipse.gsfc.nasa.gov/OH/OH2014.html">15 April 2014</a> the Moon turned coppery red in Virgo. Mars was just a week past opposition.</p>
+            <p>At the moment of greatest eclipse Mars lay about 2° from the star we’ve used for the clasp, and the Moon about 2.2° from Spica, at the tips of the Moonmaid’s fingers. Have a look at <a href="https://science.nasa.gov/image-article/apod-2014-april-16-spica-mars-and-eclipsed-moon/">the photograph published by NASA</a>.</p>
+            <p>We used <a href="https://ssd.jpl.nasa.gov/horizons/">JPL Horizons</a> positions for the centre of the Earth at 07:45:40 UT. The symbols are enlarged for visibility. A real observer’s view of the Moon varies slightly with location.</p>
+          </article>
+        </div>
+      </div>
+      <div class="prose afterword">
+        <h3>And the other six?</h3>
+        <p>It’s the word <em>find</em> that gives us pause. Jon remembers what Maester Luwin taught him to pick out in the night sky. Would he have needed a lesson to find the Sun or the Moon?<a href="#jon3" class="ref">2</a></p>
+        <p>We’ve taken the <a href="https://awoiaf.westeros.org/index.php/Seven_wanderers">seven wanderers</a> to be seven planets. If the world under our feet takes the place of Earth, that leaves Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune. The Sun and Moon have their own places in the Observatory. Jon gives us one association with the Seven, the red wanderer sacred to the Smith. We’ve left the other six unnamed.</p>
+        <p>There’s a difficulty with our reading. In our sky <a href="https://science.nasa.gov/neptune/neptune-facts/">Uranus is barely visible to the naked eye and Neptune needs optical aid</a>. Could Luwin have found all seven in his? George hasn’t given us their orbits or brightnesses. These are our choices for the chart.</p>
+        <p><a href="../index.html#wanderers">Climb the Hightower an hour before dawn.</a> Look to the south-east. The red wanderer sits at the Moonmaid’s clasp. Below it a thin crescent hangs between two bright lights. Nearer the horizon there’s a fifth, much harder to pick out.</p>
+        <p>Let a few nights pass. The Moon will have left them all behind. Give it a year and the Moonmaid will be back where you found her. Where will the Thief be?</p>
+        <p>For this earlier orbit study we used the <a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">orbital elements published by JPL</a> for the six unnamed planets. We kept the circular paths of the Thief and our own world and gave the <a href="https://science.nasa.gov/moon/facts/">Moon</a> an inclined orbit. We chose the starting positions. For the <a href="#timeline">working calendar</a> we used all seven planets from Astronomy Engine instead. Open <strong>Wanderers</strong> in the study to locate even the faintest planet. <strong>Compare</strong> gives the Earth names.</p>
+        <p>From the <i>Blackbird</i>, Sam sees stars to the north, and the Thief. Later, Jon glimpses it between the branches of the trees and remembers Ygritte’s rule. Neither passage tells us that the Thief is still in the Moonmaid.<a href="#sam2" class="ref">12</a><a href="#dance7" class="ref">13</a></p>
+        <p>One detail we particularly like occurs the night Jon takes Ygritte captive. The red light he sees on the mountainside is compared to a fallen star. It doesn’t twinkle. It’s the wildlings’ campfire, of course.<a href="#jon6" class="ref">11</a></p>
+        <p>We tried two other nights in the Moonmaid. On <a href="#arianne">Arianne’s ride</a> the Moon sits just above her hair. On <a href="#eclipse">15 April 2014</a> both Mars and the eclipsed Moon were there to be seen in our own sky.</p>
+      </div>
+    </section>
+
+
+    <section class="wrap chronicle" id="timeline" aria-labelledby="chronicle-title">
+      <div class="section-head">
+        <p class="eyebrow">One sky for seven nights</p>
+        <h2 id="chronicle-title">The morning of the climb</h2>
+        <p>Ygritte tells Jon what the Thief meant on the night he took her captive. By the time she tells him, they’ve almost reached the Wall. Can we let the very same sky turn through the intervening nights and find the Sword of the Morning to the south at dawn?<a class="ref" href="#jon6">11</a><a class="ref" href="#jon3">2</a><a class="ref" href="#jon4">3</a></p>
+      </div>
+      <div class="columns paired">
+        <figure>
+          <a href="../index.html#thief"><img width="1120" height="700" src="skirling.webp" alt="The red wanderer and the Moonmaid above the mountains of the pass.">
+            <span>Night 0 · Skirling Pass</span>When Jon stole Ygritte</a>
+          <figcaption>At seven the Moon is climbing over the mountains. Two hours later all seven of the Moonmaid’s stars have cleared the peaks. The Thief shines close to her hand, about 3.7° from Spica.</figcaption>
+        </figure>
+        <figure>
+          <a href="../index.html#morning"><img width="1120" height="700" src="dawn.webp" alt="The Sword hangs over the ice, its hilt almost due south.">
+            <span>Night +81 · The haunted forest</span>The morning of the climb</a>
+          <figcaption>At 08:16 the Sun is six degrees below the horizon. The white star we’ve put in the hilt hangs 19.8° above the horizon, within half a degree of due south. How many of the others might still show in the dawn?</figcaption>
+        </figure>
+      </div>
+      <div class="prose reckoning">
+        <h3>The night in between</h3>
+        <p>We’ve used the <a href="https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&amp;range=A188:I248">readers’ Timeline</a> to count the nights. Call the evening of 11 September the start. The night that begins on 1 December is 81 nights later. The dawn belongs to 2 December. The dates are a convenient way of counting.</p>
+        <p>Which comes first, Jon’s dawn or <a href="../index.html#crown">Jaime’s Crown</a>? In the book Jaime looks up in the very next chapter. On this calendar he looks up twenty-five nights <em>earlier</em>. On 6 November at 20:29 our eighth star in the King’s Crown passes almost exactly overhead. The Stallion, the Swan and the Moonmaid are all up. Choose <strong>All four</strong> to see them.<a class="ref" href="#jaime4">7</a></p>
+        <p>Move Jaime on a night or two and the stars oblige us just as readily. The Moon changes more quickly. We go from a broad crescent, 38% lit, to nearly half the next night, to more than half the night after.</p>
+      </div>
+      <div class="night-ledger">
+        <h3>What else can we see?</h3>
+        <dl>
+          <dt><a href="../index.html#stallion"><span>Night +98 · Castle Black</span>Jon and the Stallion</a></dt>
+          <dd>Look southeast from the King’s Tower at 16:27. All seven stars of the Stallion are climbing in the twilight. Give them another hour. Can you see the Horned Lord in them?<a class="ref" href="#jon7">8</a></dd>
+          <dt><a href="../index.html#smuggler"><span>Night +115 · Dragonstone</span>Davos and the Galley</a></dt>
+          <dd>At 18:44 the Galley lies to the northwest, the Lantern to the northeast and the blue eye marks north. Turn west at eight to see the Moon past the stonework. It’s only a third lit. Davos gives us half a moon.<a class="ref" href="#davos6">4</a></dd>
+          <dt><a href="../index.html#queenmaker"><span>Night +158 · Shandystone</span>Arianne and the Moonmaid</a></dt>
+          <dd>The Moon need only stand somewhere above the Moonmaid’s head. But with three hours left to ride before sunrise, Porrima at her eye and Minelauva in her hair are both more than 20° below the horizon. We made <a href="../index.html#arianne">Arianne’s own view</a> separately to illustrate the passage.<a class="ref" href="#queenmaker">6</a></dd>
+          <dt><a href="../index.html#sam"><span>Try night +193 · The Blackbird</span>Sam and the Thief</a></dt>
+          <dd>Sam sees a scattering of stars to the north, and the Thief. At a quarter past nine we can just make out the Thief beside the sail. It’s 12° north of west. Does Sam mean the Thief itself is in the north? We can’t get it there.<a class="ref" href="#sam2">12</a></dd>
+        </dl>
+      </div>
+      <details class="method">
+        <summary>How did we choose this sky?</summary>
+        <div class="columns">
+          <p>We took the Sun, the Moon and seven planets from <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a> and turned all nine together about the north pole. We left the stars where they were. It’s a little like resetting a clock. Once we make that choice the Moon and planets have to go where their orbits take them.</p>
+          <p>For anyone repeating the experiment, we took midnight at Oldtown on the first night to be 12 October 2035 at 00 UT and subtracted 146° from each body’s right ascension in J2000 coordinates. Our choices draw on what we wanted to see. This says nothing about when the story takes place on Earth.</p>
+        </div>
+        <p>Open <strong>Wanderers</strong> and choose <strong>Explore the year</strong> to keep the current sky and try other dates. <strong>Stellar year</strong> counts nights from the capture. <strong>First model</strong> returns to our long-night experiment. <strong>Orbit study</strong> returns to the passage near the clasp.</p>
+      </details>
+      <details class="method">
+        <summary>And Jon’s moonless night?</summary>
+        <div class="columns">
+          <p>On the evening before the climb, a slender crescent sets around 17:07. Dark hours follow. Much later Jon sees the Thief through the trees. He remembers the omen again. He doesn’t tell us the Thief is back in the Moonmaid.<a class="ref" href="#jon3">2</a><a class="ref" href="#dance7">13</a></p>
+          <p>In <cite>A Dance with Dragons</cite>, Bran I and III describe shortening days.<a class="ref" href="#changing">16</a> By then our Sun has turned north and our days are getting longer. Fitting the stars is one thing. There are still the seasons to explain.</p>
+        </div>
+      </details>
+      <div class="prose reckoning" id="first-clock">
+        <h3>Our earlier attempt</h3>
+        <p>We began with <a href="../index.html#first-thief">another calendar</a>. It put 61 nights between Jon’s two views and another two between Jon’s dawn and Jaime’s Crown. We held the Sun 20° south of the equator. We’ve kept that experiment so you can compare it with the stellar year. The slider below changes only the first model.</p>
+      </div>
+      <details class="method checks">
+        <summary>Does the length of the night make the difference?</summary>
+        <div class="columns">
+          <div>
+            <h3>With long nights</h3>
+            <p>On nineteen of the 365 days we tried, the hilt is within 10° of due south 28 minutes before sunrise and all seven stars clear the ice. On every one of those dates, two days later the jewel passes overhead in darkness. The mornings that work run from day 123 to day 141.</p>
+          </div>
+          <div>
+            <h3>With Earth’s seasons</h3>
+            <p>We get eleven mornings, days 175 to 185. None gives us the jewel overhead in darkness two days later. On day 126 itself the Sun is barely a degree below the horizon when the jewel crosses the meridian. With a long night it’s nearly 26° down.</p>
+          </div>
+        </div>
+        <p>We used the forest view at 62° north and a camp at 39° north. We counted the sky as dark once the Sun was 12° below the horizon. The latitude of the camp and the choice of <a href="#high-crown">Mu Coronae Borealis</a> already favour the Crown. This tests the hour of its passage. It says nothing about the Moon or the Thief.</p>
+      </details>
+      <section class="shift" id="interval" aria-labelledby="shift-heading">
+        <h3 id="shift-heading">Can we give Jaime his crescent?</h3>
+        <p>Slide the capture across the nineteen dates that keep the Sword in the south at dawn and the Crown overhead after dark. Every other date moves with it. Jon still climbs the Wall sixty-one days later.</p>
+        <div class="shift-box">
+          <div class="dial-label"><label for="capture-day">Night of the capture</label><output id="capture-label" for="capture-day">Day 63</output></div>
+          <input id="capture-day" type="range" min="62" max="80" step="1" value="63" aria-describedby="interval-key">
+          <div class="dial-steps">
+            <button type="button" data-start="62">Day 62</button>
+            <button type="button" data-start="63">Our choice · 63</button>
+            <button type="button" data-start="77">Try 77</button>
+            <button type="button" data-start="80">Day 80</button>
+          </div>
+          <div class="moon-sequence">
+            <div>
+              <svg viewBox="-25 -25 50 50" aria-hidden="true"><circle r="23"/><path/></svg>
+              <div><span data-chapter-date="0"></span><strong>Skirling Pass</strong><span data-phase></span></div>
+            </div>
+            <div>
+              <svg viewBox="-25 -25 50 50" aria-hidden="true"><circle r="23"/><path/></svg>
+              <div><span data-chapter-date="61"></span><strong>The Wall</strong><span data-phase></span></div>
+            </div>
+            <div>
+              <svg viewBox="-25 -25 50 50" aria-hidden="true"><circle r="23"/><path/></svg>
+              <div><span data-chapter-date="63"></span><strong>Jaime’s camp</strong><span data-phase></span></div>
+            </div>
+          </div>
+          <p id="interval-key">We show the fraction lit and height relative to a level horizon at 9.27 in the evening, 85 minutes after sunset at the Wall, and at the jewel’s highest point. The hills, trees and Wall can hide a Moon that’s up.</p>
+          <details class="other-dates">
+            <summary>See what changes for the other sightings</summary>
+            <dl id="shift-entries">
+              <dt>The Thief</dt><dd></dd>
+              <dt>The Sword</dt><dd></dd>
+              <dt>The Stallion</dt><dd></dd>
+              <dt>Davos</dt><dd></dd>
+              <dt>Sam</dt><dd></dd>
+              <dt>Arianne</dt><dd></dd>
+            </dl>
+          </details>
+        </div>
+        <p>Try day 77. Jaime gets his crescent and Davos gets an almost perfect half Moon. But Jon and Stonesnake make their climb by bright light from a rising Moon.<a class="ref" href="#jon6">11</a> At the hour we chose on day 77 the Moon has set. Six starts give Jaime a crescent above the horizon. All six put the Moon up at nightfall at the Wall. Only days 62 and 63 give Jon a rising Moon more than half lit above the horizon at our capture hour.</p>
+      </section>
+      <div class="prose reckoning end-note">
+        <h3>Did George have a star chart to hand?</h3>
+        <p>We’d love to know. George gave us the names of the stars and some wonderfully suggestive glimpses of them. We chose the stars for each figure and went looking for a sky that worked. With so much freedom on our side, even a beautiful fit can’t tell us what he had in front of him.</p>
+      </div>
+    </section>
+
+    <section id="nights" class="nights" aria-labelledby="setting">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">From the Wall to Dorne</p>
+          <h2 id="setting">How long is a night?</h2>
+        </div>
+        <div class="columns">
+          <div>
+            <h3>Jaime and Dunk</h3>
+            <p>Jaime sees the Crown overhead. Dunk sees much of it lost in smoke in the west. They’re in different places, at different times of night, in different seasons and generations.<a class="ref" href="#jaime4">7</a><a class="ref" href="#dunk">5</a></p>
+            <p>At a given latitude a star reaches the same height each time the sky turns. What changes through the year is whether it gets there in daylight or darkness. Try <a href="../index.html#jaime">Jaime’s night</a> with a short night and then a long one. On <a href="../index.html#dunk">Dunk’s ride</a>, go on to Wat’s Wood and turn on the smoke.</p>
+          </div>
+          <div>
+            <h3>A maester’s theory</h3>
+            <p>In <cite>The World of Ice &amp; Fire</cite>, Maester Nicol suggests that the seasons may once have been regular. His evidence comes from watching the stars.<a class="ref" href="#nicol">14</a></p>
+            <p>George has said that <a href="https://www.westeros.org/Citadel/SSM/Entry/2997">a year is one trip around the Sun</a>. A summer can last for many such trips. If a maester knows the year from his stars, how does he know that winter is coming?</p>
+          </div>
+        </div>
+        <article class="season-study" id="seasons" aria-labelledby="measure-heading">
+          <div class="section-head">
+            <p class="eyebrow">The measure of the days</p>
+            <h2 id="measure-heading">Could the Ice Dragon keep its eye on north?</h2>
+            <p>At Castle Black, Mormont tells Tyrion that the days are growing shorter. The reports from the Citadel agree with Aemon’s own findings. And what does Jojen ask Bran for when he points out that the days have stopped lengthening? The words of House Stark.<a class="ref" href="#measurement">15</a></p>
+          </div>
+          <div class="columns">
+            <p>On <a href="https://science.nasa.gov/helio-and-you-seasons-on-earth-mars-and-beyond/">our Earth</a>, the tilt of the axis gives us the contrast between summer and winter. The axis points almost the same way among the stars as we travel round the Sun. For part of the year the north leans towards the Sun. Half an orbit later it leans away.</p>
+            <p>What if the axis could turn as fast as the world goes round the Sun, and in the same direction? The north could keep leaning away. Aemon could measure the same short day tomorrow, and a year from tomorrow. But he’d have something quite extraordinary to report about the stars.</p>
+          </div>
+          <div class="dial">
+            <div class="sun-study">
+              <h3>Hold the season still</h3>
+              <label class="picker">
+                <span class="sr">Choose a latitude for the length of the day</span>
+                <select id="measure-site">
+                  <option value="66">Skirling Pass · 66° N</option>
+                  <option selected value="62">Castle Black · 62° N</option>
+                  <option value="55">Aboard the Blackbird · 55° N</option>
+                  <option value="54">Winterfell · 54° N</option>
+                  <option value="40">Riverrun · 40° N</option>
+                  <option value="39">Jaime’s camp · 39° N</option>
+                  <option value="37">Dragonstone · 37° N</option>
+                  <option value="34">Standfast · 34° N</option>
+                  <option value="26">Oldtown · 26° N</option>
+                  <option value="24">Shandystone · 24° N</option>
+                  <option value="23.5">Sunspear · 23½° N</option>
+                </select>
+              </label>
+              <div class="dial-label"><label for="declination">Sun’s declination</label><output id="sun-angle" for="declination">20° south</output></div>
+              <input type="range" min="-23.44" max="23.44" step="0.01" value="-20" id="declination" aria-describedby="sun-explanation">
+              <div class="dial-steps">
+                <button type="button" data-dec="-20">Long night</button>
+                <button type="button" data-dec="0">Equal</button>
+                <button type="button" data-dec="20">Short night</button>
+              </div>
+              <div class="sun-band" aria-hidden="true"><div id="day-arc"></div></div>
+              <div class="measure-pair" role="group" aria-label="Time above and below the horizon">
+                <label for="sun-hours">Daylight<output id="sun-hours" for="measure-site declination">6h 14m</output></label>
+                <label for="dark-hours">Night<output id="dark-hours" for="measure-site declination">17h 46m</output></label>
+              </div>
+              <p id="sun-explanation">Move the Sun north or south of the celestial equator. Try the same setting at the Wall and in Dorne. We count sunrise to sunset over a level horizon, ignoring refraction.</p>
+            </div>
+            <div class="pole-study">
+              <div class="pole-frame">
+                <img width="1260" height="1260" src="pole.webp" alt="The seven stars of the Ice Dragon plotted near the pole, with the blue eye beside the starting point.">
+                <svg viewBox="0 0 420 420" aria-hidden="true">
+                  <circle cx="210" cy="210" r="136" stroke="#a9bfdf" stroke-dasharray="2 5" opacity=".7"/>
+                  <path d="M206 210h8m-4-4v8" stroke="#cdd4db" opacity=".7"/>
+                  <text x="210" y="52">Blue eye</text>
+                  <circle id="pole-track" cx="210" cy="210" r="136" transform="rotate(-90 210 210)" pathLength="1" stroke-dasharray="0 1" stroke="#ebbf7a" stroke-width="2"/>
+                  <circle cx="210" cy="74" r="8" stroke="#baddff" stroke-width="1.25"/>
+                  <g id="north-now">
+                    <circle r="8.5" stroke="#ffe0a6" stroke-width="1.7" fill="#192534"/>
+                    <path d="M-14 0h8M14 0H6M0 -14v8M0 14V6" stroke="#ffe0a6" stroke-width="1.3"/>
+                    <circle r="2.4" fill="#fff3cd"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="dial-label"><label for="hold-days">Time elapsed</label><output id="season-days" for="hold-days">61 days</output></div>
+              <input type="range" min="0" max="365.25" step=".125" value="61" id="hold-days">
+              <div class="dial-steps">
+                <button type="button" data-elapsed="0">Start</button>
+                <button type="button" data-elapsed="61">61 days</button>
+                <button type="button" data-elapsed="182.625">½ year</button>
+                <button type="button" data-elapsed="365.25">1 year</button>
+              </div>
+              <div class="measure-pair">
+                <label for="drift">Pole shift<output id="drift" for="hold-days">23.0°</output></label>
+                <label for="eye-gap">Pole to eye<output id="eye-gap" for="hold-days">23.7°</output></label>
+              </div>
+            </div>
+          </div>
+          <div class="columns account">
+            <p>Move the gold marker through half a year. Day and night stay exactly as you set them, but the point the stars turn about has moved nearly 47° away from where it began. A full year brings it back. Imagine trying to find your way through the wolfswood on Osha’s advice in the meantime.<a class="ref" href="#bran5">10</a></p>
+            <p><a href="https://reactormag.com/how-seasons-qworkq-in-a-song-of-ice-and-fire/">We wondered about this in 2011</a>. For the observatory we’ve kept the pole by the blue eye. We let the Sun move north or south, or linger, while the year goes on. In <a href="../index.html#morning">Jon’s sky</a> the annual march of the stars continues even if the night stays long. That gives the maesters a way to measure the approach of winter. We leave the magic to George.</p>
+          </div>
+          <details class="method">
+            <summary>Is that what precession does?</summary>
+            <div class="columns">
+              <p><a href="https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/">Axial precession</a> changes the direction of the axis. Obliquity is the angle of its tilt. On Earth one turn of the axis around the pole of our orbit takes about 26,000 years, in the <a href="https://www.soest.hawaii.edu/oceanography/faculty/zeebe_files/Publications/ZeebeKockenESR24.pdf#page=14">opposite direction</a> to the one we’ve tried here.</p>
+              <p>In this thought experiment we keep the tilt at 23.44° and turn the axis once per 365¼-day circular orbit. We begin when the Sun has the declination you chose. The 61 days are Jon’s interval, independent of his dates. We’re showing one way to hold the daylight exactly steady. A season that merely lasted longer would allow many other paths.</p>
+            </div>
+            <p>The chart looks towards the north pole of the ecliptic. We measure the angular distance between the old and new poles on the sphere, and the distance from the new pole to Polaris. Changing latitude changes the length of the day. It leaves those two angles alone.</p>
+          </details>
+        </article>
+        <details class="method">
+          <summary>Where are we standing?</summary>
+          <div class="columns">
+            <p>We’ve made eleven places to observe from, with eighteen viewpoints between them. The sky turns around the same pole at each. In our model the pole is 62° above the northern horizon at Castle Black and only 23½° up at Sunspear. Move east and the same stars reach their highest point earlier.</p>
+            <p>Our coordinates are estimates for an Earth-sized globe, with Oldtown as our zero meridian. We drew on <a href="https://atlasoficeandfireblog.wordpress.com/2016/12/20/a-song-of-lines-and-latitude/">Adam Whitehead’s discussion of latitude</a> and <a href="https://erikholtz.github.io/map_pdfs/Westeros_Map_Outlines_wname.pdf">this outline map of Westeros</a>. Our skylines, sight lines and the exact positions of the observers are reconstructions.</p>
+          </div>
+        </details>
+        <details class="method">
+          <summary>What about the twelve houses of heaven?</summary>
+          <p>Luwin taught Jon their names and who ruled each one.<a class="ref" href="#jon3">2</a> We know eleven constellations by name, but there’s no reason to assume we’re just one name short of a complete set. We have no key matching the <a href="https://awoiaf.westeros.org/index.php/Houses_of_heaven">twelve houses</a> to the figures. We’ve left that question open.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap sources" id="sources" aria-labelledby="sources-title">
+      <div class="section-head">
+        <p class="eyebrow">Westeros.org</p>
+        <h2 id="sources-title">Sources and credits</h2>
+        <p>We’ve cited the viewpoint chapters so you can find the passages in different editions. The account of proposing the chart is our own recollection of working with George on <a href="https://www.westeros.org/Citadel/FAQ/Entry/What_is_The_World_of_Ice_and_Fire"><cite>The World of Ice &amp; Fire</cite></a>.</p>
+      </div>
+      <div class="source-grid">
+        <div>
+          <h3>The books</h3>
+          <p>George R. R. Martin, <cite>A Song of Ice and Fire</cite> and the tales of Dunk and Egg, with the world book by George R. R. Martin, Elio M. García, Jr. and Linda Antonsson.</p>
+          <ol class="citations">
+            <li id="bran7"><cite>A Game of Thrones</cite>, Bran VII. The contents of <a href="https://awoiaf.westeros.org/index.php/Maester_Luwin%27s_turret">Luwin’s turret</a>.</li>
+            <li id="jon3"><cite>A Storm of Swords</cite>, Jon III. The houses, the wanderers, the shared names, the two pairs of names and Ygritte’s omen.</li>
+            <li id="jon4"><cite>A Storm of Swords</cite>, Jon IV. The Sword in the south at dawn.</li>
+            <li id="davos6"><cite>A Storm of Swords</cite>, Davos VI. The Galley, the Lantern and the northern eye.</li>
+            <li id="dunk"><cite>The Sworn Sword</cite>, collected in <cite>A Knight of the Seven Kingdoms</cite>. Dunk’s ride to Standfast and the fire at Wat’s Wood.</li>
+            <li id="queenmaker"><cite>A Feast for Crows</cite>, The Queenmaker. The Moonmaid above Shandystone.</li>
+            <li id="jaime4"><cite>A Storm of Swords</cite>, Jaime IV. The Crown, Stallion, Swan and Moonmaid.</li>
+            <li id="jon7"><cite>A Storm of Swords</cite>, Jon VII. The Stallion or the Horned Lord at the Wall.</li>
+            <li id="bran2"><cite>A Storm of Swords</cite>, Bran II. Bran’s memory of the dragon’s eye.</li>
+            <li id="bran5"><cite>A Clash of Kings</cite>, Bran V. Osha’s directions and the rider’s eye.</li>
+            <li id="jon6"><cite>A Clash of Kings</cite>, Jon VI. The fire on the mountainside and the capture of Ygritte.</li>
+            <li id="sam2"><cite>A Feast for Crows</cite>, Samwell II. The red wanderer at sea.</li>
+            <li id="dance7"><cite>A Dance with Dragons</cite>, Jon VII. The Thief above the trees.</li>
+            <li id="nicol"><cite>The World of Ice &amp; Fire</cite>, The Long Night. Maester Nicol’s <cite>The Measure of the Days</cite>.</li>
+            <li id="measurement"><cite>A Game of Thrones</cite>, Tyrion III and Bran VI. Mormont on the Citadel and Aemon, and Luwin’s offer to teach Bran. <cite>A Storm of Swords</cite>, Bran I and Jon X, on the shortening days.</li>
+            <li id="changing"><cite>A Dance with Dragons</cite>, Bran I and Bran III. The days shorten in the far north.</li>
+          </ol>
+        </div>
+        <div class="background">
+          <h3>The reconstruction</h3>
+          <p>Elio M. García, Jr. and Linda Antonsson for <a href="https://www.westeros.org/">Westeros.org</a>. Thanks to the contributors to <a href="https://awoiaf.westeros.org/index.php/Astronomy"><cite>A Wiki of Ice and Fire</cite></a> for bringing so many of the scattered references together.</p>
+          <p>George’s comments on the shape and possible size of the world come from <a href="https://www.westeros.org/Citadel/SSM/Entry/1206">“Euron and the Globe”</a>, 21 March 2002, in <cite>So Spake Martin</cite>.</p>
+          <h3>The sky</h3>
+          <p>The dome uses 8,795 stars from the <a href="https://heasarc.gsfc.nasa.gov/W3Browse/all/hipparcos.html">Hipparcos</a> and <a href="https://heasarc.gsfc.nasa.gov/W3Browse/all/tycho2.html">Tycho-2</a> catalogues at epoch J2000. Our eleven patterns use 75 distinct stars, with a possible 76th for the higher Crown. The alternative readings bring us to sixteen illustrations.</p>
+          <p>We used <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a> to calculate the shared orbits, identify the constellation containing each star and plot the modern borders. The comparison charts are centred on the figures and turned to show each drawing upright. The dome shows how the figures actually turn in the sky.</p>
+          <h3>Our working paper</h3>
+              <p>In <a class="film" href="../../publication/research/index.html"><cite>A sky for Westeros</cite></a> we try to date the nights in the stories. The <a href="../../publication/research/register.html">registers</a> give the passages and the stars behind the drawings.</p>
+          <h3>The lettering</h3>
+          <p>The Observatory shares its title lettering, <a href="../fonts/OFL-uncialantiqua.txt">Uncial Antiqua</a>, with Westeros.org and <cite>A Wiki of Ice and Fire</cite>. The accompanying typefaces are <a href="../fonts/OFL-alegreya.txt">Alegreya Italic</a> and <a href="../fonts/OFL-marcellus.txt">Marcellus</a>.</p>
+          <p><a href="notices.txt">Catalogue and software licences</a></p>
+        </div>
+      </div>
+    </section>
+    <footer class="close">
+      <div class="wrap">
+        <h2>What do you see?</h2>
+        <p>Perhaps you’ve always known just where to find the Sow. Or you’ve a better idea for those four stars around a golden haze. We’d love to hear what you make of our sky, and where you’d draw the lines differently.</p>
+        <div class="close-links"><a href="../index.html">Explore the sky</a><a href="https://asoiaf.westeros.org/">A Forum of Ice and Fire</a></div>
+      </div>
+    </footer>
+  </main>
+  <footer class="colophon wrap">
+    <a href="https://www.westeros.org/">Westeros.org</a>
+    <a href="#top">Back to the top</a>
+  </footer>
+</body>
+</html>

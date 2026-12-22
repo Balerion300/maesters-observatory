@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+node_modules/
+.env*
+*.eml
+*.mbox
+*.sqlite*
+*.db
+*.log
+*.zip
+.DS_Store
+.vscode/
+.idea/
+trailer/cache/
+my-sky*.json
+private/
+output/playwright/

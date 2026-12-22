@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make your own sky · The Maester’s Observatory</title>
+<link rel="stylesheet" href="dome/fonts/faces.css">
+<link rel="stylesheet" href="model/editor.css">
+<script defer src="dome/catalogue.js"></script>
+<script defer src="dome/model-data.js"></script>
+<script defer src="dome/model.js"></script>
+<script defer src="model/editor.js"></script>
+</head>
+<body>
+<header><div><small>Westeros.org · The Maester’s Observatory</small><h1>Make your own sky</h1></div>
+<nav><button id="open">Open model</button><input id="file" type="file" accept=".json" hidden><button id="save">Save model</button><a href="dome/guide/reader.html" target="_blank" rel="noopener">Guide</a></nav></header>
+<main>
+<aside>
+<label>What would you like to change?<select id="section"><option value="chronology">Dates and hours</option><option value="locations">Lookouts</option><option value="constellations">Constellations</option><option value="illustrations">Illustrations</option><option value="observations">Observation notes</option></select></label>
+<div id="fields"></div>
+<button id="reset">Restore original model</button>
+</aside>
+<section>
+<div class="bar"><label>Start from<select id="scene"></select></label><button id="apply">Preview changes</button><button id="compare">Show original</button><button id="full">Full screen</button></div>
+<p role="status" id="status"></p>
+<div id="frame"></div>
+<p>Choose a setting, then preview your changes. The guide and story notes describe the original sky. Save your model before closing this page. You can reopen it here or share the JSON file.</p>
+</section>
+</main>
+</body></html>

@@ -1,0 +1,57 @@
+{
+  "23": {
+    "name": "Shandystone",
+    "lat": 24,
+    "lon": 17
+  },
+  "26": {
+    "name": "Oldtown",
+    "lat": 26,
+    "lon": 0
+  },
+  "34": {
+    "name": "Standfast",
+    "lat": 34,
+    "lon": 3
+  },
+  "35": {
+    "name": "Dragonstone",
+    "lat": 37,
+    "lon": 18
+  },
+  "39": {
+    "name": "Harrenhal road",
+    "lat": 39,
+    "lon": 9
+  },
+  "40": {
+    "name": "Riverrun",
+    "lat": 40,
+    "lon": 6
+  },
+  "54": {
+    "name": "Winterfell",
+    "lat": 54,
+    "lon": 8
+  },
+  "55": {
+    "name": "The Blackbird",
+    "lat": 55,
+    "lon": 23
+  },
+  "62": {
+    "name": "Castle Black",
+    "lat": 62,
+    "lon": 12
+  },
+  "66": {
+    "name": "Skirling Pass",
+    "lat": 66,
+    "lon": 12
+  },
+  "sunspear": {
+    "name": "Sunspear",
+    "lat": 23.5,
+    "lon": 19
+  }
+}

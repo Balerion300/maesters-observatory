@@ -1,0 +1,40 @@
+/* The illustrated reading edition shares the chart with the offline study. */
+.reader .chronicle .reckoning { margin-bottom: 0; }
+.reader .locality { border-top: 0; }
+.reader .sources { border-top: 1px solid var(--rule); background: var(--deep); }
+.reader .nights .columns { padding-bottom: 0; }
+.reader .paired img { aspect-ratio: 8/5; }
+.reader figure strong {
+  display: block;
+  font: normal clamp(1.42rem, 2.1vw, 1.88rem)/1.23 var(--serif);
+  color: var(--paper);
+  margin-bottom: 8px;
+}
+.reader .paired span { font-size: .875rem; }
+.reader .method {
+  margin-block: 1.5em;
+  border-bottom: 1px solid var(--rule);
+}
+.reader .method summary { color: var(--gold); padding-block: .72em; }
+.reader .explanation { padding-bottom: 1.3em; font: 1rem/1.65 var(--sans); }
+.reader .section-head, .reader h3[id], .reader figure { scroll-margin-block-start: 1rem; }
+.reader #figure { font-size: max(1rem, 1em); }
+.reader .dome-link { font-size: 1rem; }
+.reader .contents a, .reader .layers label, .reader .metrics, .reader .atlas-note, .reader .register p { font-size: max(.875rem, 1em); }
+.reader .register p { line-height: 1.45; }
+.reader .headline h1 { text-wrap: balance; }
+.reader .prose p, .reader .columns p, .reader .readings p { text-wrap: pretty; }
+.reader .columns { align-items: start; }
+.reader .sources .citations { line-height: 1.5; }
+@media (max-width: 580px) {
+  .reader .contents a { font-size: .95rem; }
+  .reader .paired { gap: 1.65rem; }
+  .reader .paired img { margin-bottom: 1rem; }
+  .reader .paired figcaption { font-size: 1rem; line-height: 1.52; }
+}
+@media (max-width: 360px) {
+  .reader .contents a { font-size: .875rem; }
+}
+@media print {
+  .reader .method .explanation { display: block; }
+}

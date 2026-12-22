@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methods · The Maester’s Observatory</title>
+<meta name="description" content="How to repeat the calculations and test a different reading.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#091428">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 0L37 27 64 32 37 37 32 64 27 37 0 32 27 27Z' fill='%23c99447'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../dome/fonts/faces.css">
+<link rel="stylesheet" href="paper.css"><script defer src="paper.js"></script>
+</head><body class="methods" id="top"><a class="skip" href="#begin">Skip to text</a>
+<header class="mast"><nav class="wrap" aria-label="Research">
+      <a class="identity" href="index.html"><svg viewBox="0 0 70 70" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="35" cy="35" r="22.5"/><circle cx="35" cy="35" r="25" stroke-dasharray=".8 3.127"/><path d="M17 17l36 36m0-36L17 53"/><path fill="currentColor" d="M35 2l4.6 28.4L68 35l-28.4 4.6L35 68l-4.6-28.4L2 35l28.4-4.6Z"/><circle cx="35" cy="35" r="4" fill="#162137"/></svg><span>Westeros.org</span></a><div class="pages"><a href="index.html">Paper</a><a href="register.html">Register</a><a aria-current="page" href="methods.html">Methods</a></div>
+      <a class="dome" href="../../dome/visitor.html">Observatory <span aria-hidden="true">↗</span></a>
+      </nav><div class="minor-head wrap"><p class="rubric">A sky for Westeros</p><h1>Methods</h1><p>How to repeat the calculations and test a different reading.</p></div></header><main id="begin"><div class="paper wrap"><nav class="contents" aria-label="In this paper"><span>Contents</span><a href="#evidence">Evidence and dates</a><a href="#calendar">Lunar calculation</a><a href="#composition">Draft witnesses</a><a href="#directions">The geometry</a><a href="#orbits">Shared orbits</a><a href="#repeat">Reproduction</a><button type="button" class="print">Print this paper</button></nav><article><h2 id="evidence">Evidence and dates</h2>
+<p>The <a href="register.html">register</a> assigns an identifier to each observation, even if a single passage supplies several different clues. The gap at 24 preserves the numbering of a discarded conjecture about a conjunction. Empty phase fields mean that the passage is outside the numerical phase test. A record of moonlight, a moonless interval, a reference to a historical event or the name of a star may still matter to a different test.</p>
+<p>Dates follow the <a href="https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8">Timeline worksheet</a>. Month names are labels for an interval calculation. Use ordinary month lengths with 28 days in February. Day zero is the evening of 1 September 299 AC in the phase calculation. Offset 0 means the evening of the listed date, −1 means the preceding evening including the small hours before dawn on the date itself. Both ends of a range are allowed. The dates for Jaime IV, for instance, are five to seven evenings before the entry for Harrenhal. That is a judgement about a multi-day chapter.</p>
+<p>The register draws together references from a much wider set of notes. It is selective. Counting two facets of one scene as two independent measurements would overstate what we know. The earlier report and the rooftop view in <em>Clash</em>, Sansa IV, must share one date correction and keep their two-night separation. A reader who thinks the worksheet dates Sansa’s awakening rather than her evening on the roof can decrease <strong>both</strong> offsets by a day to try that reading.</p>
+<h2 id="calendar">How to measure a lunar fit</h2>
+<p>Take a period <em>P</em> in days, an origin <em>E</em> for a dark moon, a worksheet day <em>d</em>, one allowed evening offset <em>t</em> and a whole-day correction <em>s</em>. Measure the phase in thirtieths of a cycle.</p>
+<div class="equation">phase = 30 × fractional part of ((<i>d</i> + <i>t</i> + <i>s</i> − <i>E</i>) / <i>P</i>)</div>
+
+<p>Try origins every three hours, starting at zero and stopping short of <em>P</em>. At each origin try corrections from −16 to +16 days. For each group take the smallest absolute correction that satisfies one allowed evening for every linked reading. An unchanged date may therefore depend on the precise evening chosen within its chapter.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table"><table class=""><thead><tr><th scope="col">Code</th><th scope="col">Reading</th><th scope="col">Allowed phase units</th></tr></thead><tbody><tr><th scope="row">H</th><td>half</td><td>5.5 to 9.5 or 20.5 to 24.5</td></tr><tr><th scope="row">Q</th><td>first quarter</td><td>5.5 to 9.5</td></tr><tr><th scope="row">L</th><td>last quarter</td><td>20.5 to 24.5</td></tr><tr><th scope="row">B</th><td>dark</td><td>-2 to 2</td></tr><tr><th scope="row">F</th><td>full</td><td>13 to 17</td></tr><tr><th scope="row">A</th><td>nearly full</td><td>11.5 to 18.5</td></tr><tr><th scope="row">G</th><td>filling</td><td>7.5 to 15</td></tr><tr><th scope="row">C</th><td>crescent</td><td>1 to 6 or 24 to 29</td></tr><tr><th scope="row">W</th><td>young crescent</td><td>1 to 6</td></tr><tr><th scope="row">T</th><td>thin crescent</td><td>1 to 4 or 26 to 29</td></tr><tr><th scope="row">Y</th><td>thin young crescent</td><td>1 to 4</td></tr><tr><th scope="row">R</th><td>thin old crescent</td><td>26 to 29</td></tr><tr><th scope="row">V</th><td>waning</td><td>15 to 29</td></tr><tr><th scope="row">J</th><td>bright</td><td>8.5 to 21.5</td></tr></tbody></table></div>
+
+<p><strong>Hits</strong> maximizes the number of unshifted groups. <strong>Within one</strong> maximizes the number needing at most one day each. <strong>Total</strong> minimizes the sum of absolute changes. <strong>Largest</strong> minimizes the biggest single change. Each statistic gets its own best origin. The columns need not describe the same calendar. A total of 48 days could be spread across a number of people travelling in parallel. It is not a request to add 48 days to the length of the story. These are lower bounds within the stated grid and allowed changes. We have imposed no travel times or causal dependencies between separate groups.</p>
+<h3>Tests of the assumptions</h3>
+<ul>
+<li><strong>Reference</strong> uses 29.5 days, close to the ordinary <a href="https://science.nasa.gov/moon/moon-phases/">terrestrial phase cycle</a>. The cutoffs above are our choices for prose descriptions.</li>
+<li><strong>Generous</strong> extends both ends of each interval by 0.75 phase units. It admits either half or either crescent where we originally inferred a direction.</li>
+<li><strong>Shape only</strong> admits either direction with the original widths. It drops the three codes J, G and V, which depend most directly on brightness or direction of change. That leaves 33 groups.</li>
+<li><strong>30 days</strong> and <strong>30.4375 days</strong> change only the recurrence. The latter is 365.25 divided by twelve. Neither changes the month lengths of the worksheet dates.</li>
+</ul>
+<p>For the comparison between books we fit each book separately. For the combined test we give both books one shared origin. For the prediction test we keep every origin minimizing total movement in <em>Clash</em> and count unchanged <em>Storm</em> groups at those same origins. For the omission check we drop each group in turn, refit the others and divide by the number remaining. The resulting endpoints are a sensitivity range, with no sampling probabilities attached.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table"><table class=""><thead><tr><th scope="col">After one omission</th><th scope="col">Groups left</th><th scope="col">Days per remaining group</th></tr></thead><tbody><tr><th scope="row">Game</th><td>6</td><td>2.17 to 3.00</td></tr><tr><th scope="row">Clash</th><td>6</td><td>0.50 to 0.83</td></tr><tr><th scope="row">Storm</th><td>5</td><td>0.00 to 0.60</td></tr><tr><th scope="row">Feast</th><td>2</td><td>0.00 to 5.00</td></tr><tr><th scope="row">Dance</th><td>13</td><td>2.92 to 3.69</td></tr></tbody></table></div>
+
+<h2 id="composition">Which Dance chapters can be placed?</h2>
+<p>The primary comparison uses only the two securely indexed scene counterparts as one group and the other twelve observations as a second. That second group is mixed. The evidence does not justify calling all twelve late. A separate sensitivity exercise fixes the two indexed chapters, assigns five to a provisional later group and tries every allocation of the remaining seven.</p>
+<div class="table-wrap" role="region" aria-label="Source table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Working status</th>
+<th>Published scenes</th>
+<th>Evidence and limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Early counterparts</td>
+<td>Tyrion IV, Daenerys III</td>
+<td>Compare <a href="index.html#drafts">the three partials</a>. The indexes establish the presence and order of related scenes. No witness to the lunar wording has been examined.</td>
+</tr>
+<tr>
+<td>Probably later</td>
+<td>Reek I, Reek II, The Prince of Winterfell</td>
+<td><a href="https://www.westeros.org/Citadel/SSM/Entry/1252">Theon’s status in the 2004 plan</a> and the <a href="https://georgerrmartin.com/spectrapulse-to-feature-dwd-sample-chapter/">later sample chapter</a> are indirect evidence.</td>
+</tr>
+<tr>
+<td>Work attested later</td>
+<td>The Windblown, Epilogue</td>
+<td><a href="https://georgerrmartin.com/notablog/2006/05/13/home-alone-3/">A new viewpoint in Volantis</a> suggests Quentyn. That identification and its bearing on a later scene are inferences. <a href="https://georgerrmartin.com/notablog/2010/06/16/stuff-and-nonsense-2/">Work on the epilogue</a> is explicit.</td>
+</tr>
+<tr>
+<td>Possible early witness</td>
+<td>The Wayward Bride</td>
+<td><a href="https://www.westeros.org/Citadel/SSM/Entry/1332">The Asha report</a> leaves open which scene it was.</td>
+</tr>
+<tr>
+<td>Unplaced</td>
+<td>Bran I, Bran III, Jon VIII</td>
+<td>Early work on those viewpoints, including <a href="https://georgerrmartin.com/notablog/2006/03/28/this-that-and-the-other-thing-2/">revisions to Jon</a>, does not date these passages.</td>
+</tr>
+<tr>
+<td>Unplaced</td>
+<td>Daenerys IV, Daenerys X, Tyrion VII</td>
+<td>The secure matches concern different scenes. Early work on the viewpoint is insufficient to date a moon description.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The full-moon test admits ages 13–17 in a 30-unit cycle. The longest interval between its opposite edges is 3.93 days on a 29½-day clock. The shortest interval between adjacent full windows is 25.57 days. To move from a separation of 19 evenings to the next admissible interval therefore takes at least seven whole days. Two full moons separated by 128 days give a useful comparison. Four cycles are 118 days, so the ten extra days exceed the 3.93-day allowance by just over six days. This pair also needs seven.</p>
+<p>The 128 possible assignments of the seven uncertain witnesses save anywhere from zero to eighteen days relative to one shared origin in <em>Dance</em>. Choosing a partition after looking at the phases could create the pattern under investigation. The main table therefore keeps the two indexed scenes as the only secure early group.</p>
+<h2 id="directions">Directions, twilight and the seasons</h2>
+<p>The sky tests use the same stars as the Observatory, at epoch J2000. Terrestrial catalogue coordinates are a working hypothesis. Observer latitude, longitude and azimuth are in degrees. East longitude is positive from Oldtown. North is azimuth zero. No test in this appendix depends on a painted ridge, tree or tower. We ignore extinction, refraction and observer parallax.</p>
+<p><strong>Fixed stars.</strong> Set <em>N</em> = 360° / 365.25. For the night of index <em>d</em>, derive right ascension from an orbit at longitude <em>Nd</em>, inclined 23.44° to the equator. For longitude λ and local hour <em>h</em> relative to midnight, use the approximate meridian angle α + 180° + (15 + <em>N</em>/24)<em>h</em> − λ<em>N</em>/360. One experiment uses the corresponding terrestrial solar declination. The other holds declination at −20°. Day index zero in this sweep is an orbital reference, independent of civil dates.</p>
+<div class="table-wrap" role="region" aria-label="Source table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Position</th>
+<th>Test applied in bearings.py</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Forest near the Wall</td>
+<td>62° N, 12° E</td>
+<td>Day +81. Sample Sun altitudes −9° to −3° at dawn in 1° steps. Rigel within 10° of south and all seven Sword stars above the horizon.</td>
+</tr>
+<tr>
+<td>Road to Harrenhal</td>
+<td>39° N, 9° E</td>
+<td>Day +56. At the transit of Mu Coronae Borealis the Sun must be at least 12° down and all 29 stars of the High Crown, Stallion, Swan and Moonmaid above the horizon.</td>
+</tr>
+<tr>
+<td>Dragonstone</td>
+<td>37° N, 18° E</td>
+<td>Day +115. Every six minutes from half an hour to two and a half hours after sunset. Require the Sun at least 6° down and the Galley, Lantern and blue eye up.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pursuit.</strong> For this experiment alone the midnight inside the night of 1 September is assigned index 53. Skirling Pass is at 66° N, 12° E. Declination starts at +8° and decreases to −20° over 91 days. The lunar track goes through the trial conjunction on the first night and is inclined 28.6° to the equator with a descending tangent. Use a nominal phase recurrence of 29.5 days. The alternative September–October sequence starts at 0°, uses 20° inclination and a 30.4375-day recurrence, and advances the initial conjunction by one day. In each trial a single lunar track is used throughout. The independently prescribed Sun means that light must be calculated from the actual angle between the two directions.</p>
+<p>We retain the Observatory’s Mars analogue at 1.5237 times the reference orbital radius, a 686.98-day orbit and the sixteenth recurrence of the model year. The planet’s position uses the ordinary orbital Sun. The experimental Sun supplies darkness. For a joint sighting, require a Sun at least 12° down, the planet inside the spherical convex hull of all seven Moonmaid stars, all eight lights above a level horizon, and a rising Moon at least 60% lit. Test each minute from sunset to midnight. The climb may have occupied several hours. Persistence two hours later is an additional check. At the fire we try a departure 144 minutes after sunset and allow 40–60% illumination for half. The novels specify none of these numerical cutoffs.</p>
+<p><strong>Shandystone.</strong> Use the earlier shared clock and the site at 24° N, 17° E. For the illustration the chosen point above the hair is at orbital longitude 187.1° on a track with ascending node 137° and inclination 5.145° to the reference ecliptic. For a unit target <em>u</em> and a unit normal <em>n</em> to another circular orbit, the least possible separation is arcsin(|<em>n</em> · <em>u</em>|). The orbit with node 300° misses by 8.677°. For the alternative, use node 137°, a 27.32166-day <strong>sidereal</strong> revolution and a global longitude adjustment of −4.53925111°. On day 279 the meridian reaches 139.208219° at about 02:55 solar time. The Moon is 48% lit at azimuth 108.70° and altitude 37.45°. The phase recurrence used for the book comparison is a different quantity from this sidereal period.</p>
+<h2 id="orbits">One orbital system</h2>
+<p><a href="stellar.py">Stellar calculations</a> and <a href="comparison.py">comparison of starting dates</a> use <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine 2.1.19</a> in Python. The Observatory and the head-star diagram use its JavaScript implementation. Call GeoVector for the apparent geocentric J2000 direction, with aberration enabled. At the reference midnight use the Sun’s right ascension in place of α in the meridian equation above. Add the same constant to every solar-system right ascension, including the Sun’s, at every instant. Leave declinations and the stellar catalogue alone. This rotates the entire orbital system around the catalogue pole. It preserves angular separations between the moving bodies. The old inclined circles play no part in this calculation.</p>
+<p><strong>Night labels.</strong> The evening of 11 September 299 is zero. Its reference midnight at longitude zero corresponds to 12 October 2035, 00 UT, in the working version, with a rotation of −146°. For night <em>k</em>, local solar hour <em>h</em> relative to midnight and longitude λ, evaluate the bodies at the reference midnight plus <em>k</em> + <em>h</em>/24 − λ/360 days. The local meridian advances at roughly 15.041° per hour. Twilight estimates hold the midnight solar declination for the night. The viewer rounds the time of sunset and sunrise to whole minutes. These are approximate solar clocks. The analogue years are independent of the worksheet’s civil counter.</p>
+<p><strong>Stellar control.</strong> The initial grid is every midnight in 2000 times each whole-degree turn from −180° to +179°. Use the sites in the previous table. No observer gets an independent rotation. At the Wall on +81 require all seven Sword stars above the horizon and Rigel within 10° of south at morning Sun altitude −6°. On +56 require the high jewel to transit with the Sun at least 12° down. The other 28 stars are a further check on the chosen night. On +98 require positive altitude and negative hour angle for every Stallion star at evening Sun altitude −8°. At Dragonstone on +115 require all twelve stars up, Dubhe in the western half of the sky and the Sun below −6° at 96 minutes after geometric sunset. Do not count a twilight altitude that the Sun fails to reach.</p>
+<p>The four scenes leave 1,771 combinations on 109 dates. Changing just Jaime to +57 or +58 leaves 1,760 or 1,749. Hold the orbits in their ordinary orientation and the Sword leaves twelve dates in 2000, none with the Crown. A test of visibility of all seven Moonmaid stars at Skirling Pass before midnight, in 15-minute steps with the Sun at least 12° down, leaves 1,536 of the 1,771. For Bran we compare daylight 14 days either side of +160 and +197 at 65° north. At these declinations daylight increases with solar declination. This is a test of the direction of change at the proposed dates.</p>
+<p><strong>Two centuries.</strong> Use 1 January 1900 through 31 December 2099 inclusive. The long search first considers whole-degree rotations within 15° of the hilt’s meridian passage at the prescribed dawn. This encloses the 10° azimuth allowance at 62° north. Of 354,203 passing combinations, 1,439 have Mars inside the spherical convex hull of the seven Moonmaid stars at the reference midnight. Of those, 1,438 allow a simultaneous view of all seven and Mars in the preceding evening. At five-minute samples from nine hours before midnight to midnight, require the Sun at least 12° down, all eight above a level horizon and Mars still inside. Add a rising Moon at least 60% lit and 569 remain. The directions for this screen interpolate unwrapped daily positions. Individual readings use the ephemeris at the actual hour.</p>
+<p>To allow one missed star scene, the comparison makes a second search. Screen possible Mars positions by the figure’s bounding rectangle with 1° extra for motion between evening and midnight. Test the actual spherical boundary at each sample. This removes the midnight membership requirement and adds one four-scene evening case, none with the 60% Moon. At 55% the four-scene cases number 599 on 67 starting dates. Including three-scene cases gives 1,482 on 165 dates. Pairs with the same starting date have the same phase scores. The extra trial with a half-hour gain retains 580 of the 599. The counts measure our choices of stars, times and thresholds. We searched for a pleasing example after seeing the observations. They are unsuitable for estimating the odds that the author used any particular method.</p>
+<p><strong>The Moon.</strong> A reported percentage uses half of one minus the cosine of the separation of the geocentric Moon and Sun. For the 37 phase groups use the MoonPhase difference of ecliptic longitudes at reference midnight in degrees divided by 12, in place of the uniform 29½-day clock. One turn of the complete system leaves phase unchanged. For each permitted whole-night shift, every observation in a group must satisfy its band on an allowed night. The one- and two-night allowances are independent between groups. They measure sensitivity to uncertain dates. In reading order by book the working sky passes 2/7, 4/7, 3/6, 0/3 and 2/14. For 15 November 2067 the figures are 2/7, 3/7, 5/6, 0/3 and 5/14. None of these scores checks whether a phase is visible from a particular site at the hour in the scene.</p>
+<p><strong>The Thief after the capture.</strong> On the <em>Blackbird</em> at 55° N, 23° E try nights +181 to +205, sampled every six minutes for the first three hours from sunset. Use Mars above the horizon with the Sun at least 9° down. The closest of the 1,438 cases is 46.5° from north. At the grove at 62° N, 12° E sample +230 from eight hours before to eight hours after midnight. Under the same darkness rule eleven cases give both the grove and an early glimpse north of west at sea. Four have a bright rising Moon at the capture, all in 1956. With the Sun only 6° down the four become 61. The time limit at sea and the twilight threshold are interpretations.</p>
+<p><strong>The top of the Moonmaid.</strong> At Shandystone, measure the Moon’s altitude relative to the higher of Porrima and Minelauva. Their separation is 5.97°. For each star the signed lateral angle is arcsin(cos <em>b</em> × sin(<em>A</em> − <em>a</em>)), where <em>b</em> and <em>A</em> are the Moon’s altitude and azimuth and <em>a</em> the star’s azimuth. This is the cross-track angle to the vertical circle through the star. A Moon between the stars in azimuth has zero lateral distance from the span. Otherwise take the smaller absolute lateral angle. The <a href="#directions">illustration test</a> is separate.</p>
+<p>For the comparison near the proposed date, search nights +150 through +190. This wide illustrative bracket begins after <a href="https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&amp;range=A305:I305">Tywin’s death</a> and ends before <a href="https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&amp;range=A347:I347">Cersei’s news</a>. It includes no minimum allowance for couriers. Sample backwards in five-minute steps from three hours before geometric sunrise, requiring the Moon below the horizon at evening Sun altitude −6° and above it at departure. The text gives the sequence of events. We supply the time allowance.</p>
+<div class="table-wrap" role="region" aria-label="Source table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test in the bracket</th>
+<th>Four stellar scenes</th>
+<th>Exactly three</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Moon above either visible head star within twice their separation</td>
+<td>45</td>
+<td>288</td>
+</tr>
+<tr>
+<td>Above both visible stars, within twice their separation of the nearer</td>
+<td>28</td>
+<td>251</td>
+</tr>
+<tr>
+<td>Also at least four of seven stars up</td>
+<td>0</td>
+<td>23</td>
+</tr>
+<tr>
+<td>All seven, within one separation and half a separation laterally</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Counts represent a combination of calibration and departure night, counted once even if several minutes work. The last line adds both an angular and a visibility requirement. The assumed head stars, horizon, margin and number left visible can all be disputed. These numbers include neither atmospheric refraction nor lunar parallax. One star in the March comparison is less than half a degree up. Its visibility is particularly doubtful.</p>
+<p><strong>Counting back.</strong> With −172° throughout, 15 November 2067 plus 248 nights and 13 February 2068 plus 158 nights both give 20 July 2068 at 00 UT. The observation at 02:15 solar time follows that midnight after correction for the longitude of Shandystone. Test every earlier group shift within ±365 nights while leaving that one instant fixed. Preserve the 56, 81, 98 and 115 nights from the capture within the group. The resulting 248-night gap comes from this calculation. No date in the worksheet has been corrected.</p>
+<h3 id="santafe-test">An evening in Santa Fe</h3>
+<p>For <a href="index.html#santafe">the Santa Fe replay</a>, <a href="santafe.py">santafe.py</a> uses 35.68° N, 105.95° W and 2,100 metres elevation as a representative position in the city. Each observation is at 22:00 Mountain Daylight Time, six hours behind Universal Time. The evening of 12 June therefore uses <strong>13 June 1999 at 04:00 UT</strong>. No shift of date or turn of the orbits enters this calculation. The chart holds the stars fixed to show the motion described in the SkyGlobe manual. Each sample has the same civil hour. A sidereal step would be about four minutes shorter.</p>
+<p>The <a href="santafe.csv">table</a> has one line for each of the 61 evenings of May and June. Use the geocentric apparent direction of Mars in the J2000 frame for the angular distance to Spica and the spherical convex hull of the seven pins. This boundary joins the outermost stars. It can include empty space between them. The painted outline plays no part. The plate coordinates reuse the guide’s gnomonic projection and rotation. The program checks all seven stars against the published drawing. Keep the date fixed and use the actual Earth observer for the apparent, airless altitudes and azimuths. For the stars, rotate the catalogue vectors to the equator and equinox of date. We have not modelled local lights, cloud, the terrain or proper motion since J2000.</p>
+<p>For the comparison on 12 June use <a href="https://ssd.jpl.nasa.gov/api/horizons.api?format=text&amp;COMMAND=%27499%27&amp;OBJ_DATA=%27NO%27&amp;MAKE_EPHEM=%27YES%27&amp;EPHEM_TYPE=%27OBSERVER%27&amp;CENTER=%27coord%40399%27&amp;COORD_TYPE=%27GEODETIC%27&amp;SITE_COORD=%27-105.95%2C35.68%2C2.1%27&amp;START_TIME=%271999-06-13%2004%3A00%27&amp;STOP_TIME=%271999-06-13%2004%3A01%27&amp;STEP_SIZE=%271m%27&amp;QUANTITIES=%271%2C4%2C9%27&amp;CSV_FORMAT=%27YES%27&amp;ANG_FORMAT=%27DEG%27">NASA JPL Horizons</a> with target Mars (499), geodetic centre on Earth (399), longitude −105.95°, latitude +35.68°, height 2.1 km, quantity 4 and no atmospheric refraction. Its answer is 196.416569° clockwise from north, 42.648505° above the horizon. Astronomy Engine gives 196.411455° and 42.650969°. The agreement checks the placement of Mars alone. It says nothing about the identity of the Thief.</p>
+<p>For a second check compare the <a href="https://ssd.jpl.nasa.gov/api/horizons.api?format=text&amp;COMMAND=%27301%27&amp;OBJ_DATA=%27NO%27&amp;MAKE_EPHEM=%27YES%27&amp;EPHEM_TYPE=%27OBSERVER%27&amp;CENTER=%27coord%40399%27&amp;COORD_TYPE=%27GEODETIC%27&amp;SITE_COORD=%27-105.95%2C35.68%2C2.1%27&amp;START_TIME=%271999-06-01%2004%3A00%27&amp;STOP_TIME=%271999-06-01%2006%3A00%27&amp;STEP_SIZE=%271h%27&amp;QUANTITIES=%274%2C10%27&amp;CSV_FORMAT=%27YES%27&amp;ANG_FORMAT=%27DEG%27">Moon on 31 May</a> at 22:00 and 00:00 local time. At 04:00 and 06:00 UT on 1 June its centre was 4.28° and 22.51° up in Horizons. Its apparent illuminated fraction at 04:00 was about 96.52%. Our corresponding estimate is 96.51%. Compute the fraction from the angle at the Moon between the Sun and the observer, using topocentric vectors. For evenings with the Moon above the horizon the chart reports its altitude at 22:00 and again at midnight, two hours later. The source table includes both readings every night.</p>
+<p>The <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vSQJj1MMr--OsVmCUiIEyWV7jwoBDnFTbA5-1sVbDcZTjUYmKmmuN0ruPApPUEdo98EglqhiKHKRNYJ/pubhtml?gid=189047050&amp;single=true">July 1999 reader index</a> lists two Jon headings, starting at manuscript pp. 95 and 279, and ends with an Arya heading at p. 456. The Cushing Library lists <a href="https://findingaids.library.tamu.edu/index.php/rnw6-9hd6-t5gn">pp. 401–500</a> and <a href="https://findingaids.library.tamu.edu/index.php/f8p3-wshz-fbfn">501–574</a> in box 114, folders 9 and 10 (US TxAM-C C000004-S0001-B0114-F0009 and F0010). The catalogue and index tell us where to look for material missing from the list. We have not examined the manuscript pages. An earlier dated witness to the actual sentence would bear directly on the suggestion of a spring 1999 influence.</p>
+<p>In the separate unrotated two-century comparison, the 2,308 dates for the Sword put the reference midnight for the capture between 29 June and 11 July. The midnight Sun at 66° north is only 0.75° to 1.82° below the horizon. At the adopted sunset on +98, all seven stars of the Stallion lose altitude over the following half hour. These results depend on the assigned stars, place and intervals. They do not require a strict reading of “overhead” for Jaime.</p>
+<h2 id="repeat">Reproduction</h2>
+<p>Keep the supplied directory structure. From the directory containing this page run the following commands. No network connection or original books are required for these checks.</p>
+<pre><code class="language-text">python -B moon.py --check
+python -B moon.py --mode generous
+python -B moon.py --mode shape
+python -B moon.py --period 30.4375
+python -B bearings.py
+python -B sky.py
+</code></pre>
+<p>For the shared orbital calculation, install NumPy 1.26.4 and astronomy-engine 2.1.19 in a compatible Python environment, such as Python 3.11. The following calculations then run offline. The last two include the long searches.</p>
+<pre><code class="language-text">python -B stellar.py
+python -B comparison.py
+python -B santafe.py --check
+python -B stellar.py --centuries
+python -B comparison.py --all
+</code></pre>
+<p>To test an alternative date, copy <a href="passages.csv">passages.csv</a> under another name and retain the original identifiers. Edit the copy and pass its filename with <code>python -B moon.py --input alternative.csv</code>. The built-in checks describe the original readings. A new interpretation may legitimately give other results. The <a href="register.html#drawings">drawing register</a> and <a href="stars.csv">star table</a> let you compare each landmark against the charts before trying different stars.</p>
+<div class="downloads"><a href="../output/pdf/a-sky-for-westeros.pdf" download>Illustrated paper<i>PDF</i></a><a href="passages.csv" download>Passage register<i>CSV</i></a><a href="stars.csv" download>Star assignments<i>CSV</i></a><a href="references.bib" download>Bibliography<i>BIB</i></a><a href="moon.py" download>Lunar comparison<i>PY</i></a><a href="bearings.py" download>Stellar directions<i>PY</i></a><a href="sky.py" download>Two night skies<i>PY</i></a><a href="stellar.py" download>Stellar chronology<i>PY</i></a><a href="comparison.py" download>The 200-year search<i>PY</i></a><a href="santafe.py" download>Santa Fe calculations<i>PY</i></a><a href="santafe.csv" download>61 evenings<i>CSV</i></a><a href="paper.md" download>Paper source<i>MD</i></a></div></article></div></main><footer class="end"><div class="wrap"><a class="identity" href="https://www.westeros.org/"><svg viewBox="0 0 70 70" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="35" cy="35" r="22.5"/><circle cx="35" cy="35" r="25" stroke-dasharray=".8 3.127"/><path d="M17 17l36 36m0-36L17 53"/><path fill="currentColor" d="M35 2l4.6 28.4L68 35l-28.4 4.6L35 68l-4.6-28.4L2 35l28.4-4.6Z"/><circle cx="35" cy="35" r="4" fill="#162137"/></svg><span>Westeros.org</span></a>
+    <p>Research for <i>The Maester’s Observatory</i><br>Working paper · 22 December 2026</p>
+    <a href="#top">Back to the top ↑</a></div></footer></body></html>

@@ -1,0 +1,113 @@
+drawing,key,landmark,star,hip,region,plate_order
+Shadowcat,cat,Eye,Denebola,57632,Leo,1
+Shadowcat,cat,Shoulder,Zosma,54872,Leo,2
+Shadowcat,cat,Front paw,ν Virginis,57380,Virgo,3
+Shadowcat,cat,Tucked paw,ρ Leonis,51624,Leo,4
+Shadowcat,cat,Haunch,Algieba,50583,Leo,5
+Shadowcat,cat,Hock,Regulus,49669,Leo,6
+Shadowcat,cat,Back paw,Subra,47508,Leo,7
+Shadowcat,cat,Tail root,Adhafera,50335,Leo,8
+Shadowcat,cat,Tail arch,Rasalas,48455,Leo,9
+Shadowcat,cat,Tail curl,Alterf,46750,Leo,10
+Sword of the Morning,sword,Pommel,Rigel,24436,Orion,1
+Sword of the Morning,sword,Grip,τ Orionis,24674,Orion,2
+Sword of the Morning,sword,Low quillon,Cursa,23875,Eridanus,3
+Sword of the Morning,sword,High quillon,Hatysa,26241,Orion,4
+Sword of the Morning,sword,Left edge,Alnilam,26311,Orion,5
+Sword of the Morning,sword,Right edge,Mintaka,25930,Orion,6
+Sword of the Morning,sword,Point,Betelgeuse,27989,Orion,7
+Crone’s Lantern,lantern,Left rivet,Segin,8886,Cassiopeia,1
+Crone’s Lantern,lantern,Right rivet,Ruchbah,6686,Cassiopeia,2
+Crone’s Lantern,lantern,Right foot,θ Persei,12777,Perseus,3
+Crone’s Lantern,lantern,Left foot,γ Persei,14328,Perseus,4
+Sow,sow,Snout,Alula Australis,55203,Ursa Major,1
+Sow,sow,Eye,Alula Borealis,55219,Ursa Major,2
+Sow,sow,Ear,55 Ursae Majoris,55266,Ursa Major,3
+Sow,sow,Rump,ψ Ursae Majoris,54539,Ursa Major,4
+Sow,sow,Hind hoof,Tania Australis,50801,Ursa Major,5
+Sow,sow,Forehoof,Praecipua,53229,Leo Minor,6
+Ghost,ghost,Hood,β Comae Berenices,64394,Coma Berenices,1
+Ghost,ghost,Right sleeve,Al Dafirah,60742,Coma Berenices,2
+Ghost,ghost,Left sleeve,Diadem,64241,Coma Berenices,3
+Ghost,ghost,Frayed hem,11 Comae Berenices,60202,Coma Berenices,4
+Ghost,ghost,Fold,23 Comae Berenices,61394,Coma Berenices,5
+Ghost,ghost,Clasp,31 Comae Berenices,62763,Coma Berenices,6
+Moonmaid,maid,Fingertips,Spica,65474,Virgo,1
+Moonmaid,maid,Sleeve,Heze,66249,Virgo,2
+Moonmaid,maid,Hair,Minelauva,63090,Virgo,3
+Moonmaid,maid,Eye,Porrima,61941,Virgo,4
+Moonmaid,maid,Train,Syrma,69701,Virgo,5
+Moonmaid,maid,Hem,Kang,69427,Virgo,6
+Moonmaid,maid,Clasp,θ Virginis,64238,Virgo,7
+Stallion,stallion,Eye,η Herculis,81833,Hercules,1
+Stallion,stallion,Mane,π Herculis,84380,Hercules,2
+Stallion,stallion,Elbow,ζ Herculis,81693,Hercules,3
+Stallion,stallion,Withers,ε Herculis,83207,Hercules,4
+Stallion,stallion,Hind hoof,Kornephoros,80816,Hercules,5
+Stallion,stallion,Tail root,Sarin,84379,Hercules,6
+Stallion,stallion,Tail plume,μ Herculis,86974,Hercules,7
+Horned Lord,lord,Staff tip,η Herculis,81833,Hercules,1
+Horned Lord,lord,Antler,π Herculis,84380,Hercules,2
+Horned Lord,lord,Staff,ζ Herculis,81693,Hercules,3
+Horned Lord,lord,Buckle,ε Herculis,83207,Hercules,4
+Horned Lord,lord,Leading boot,Kornephoros,80816,Hercules,5
+Horned Lord,lord,Hem,Sarin,84379,Hercules,6
+Horned Lord,lord,Cloak,μ Herculis,86974,Hercules,7
+Ice Dragon,ice,Dragon’s eye,Polaris,11767,Ursa Minor,1
+Ice Dragon,ice,Crest,Yildun,85822,Ursa Minor,2
+Ice Dragon,ice,Wing joint,ε Ursae Minoris,82080,Ursa Minor,3
+Ice Dragon,ice,Tail root,ζ Ursae Minoris,77055,Ursa Minor,4
+Ice Dragon,ice,Tail ridge,η Ursae Minoris,79822,Ursa Minor,5
+Ice Dragon,ice,Outer coil,Pherkad,75097,Ursa Minor,6
+Ice Dragon,ice,Lower coil,Kochab,72607,Ursa Minor,7
+Ice Dragon & rider,rider,Rider’s eye,Polaris,11767,Ursa Minor,1
+Ice Dragon & rider,rider,Cloak,Yildun,85822,Ursa Minor,2
+Ice Dragon & rider,rider,Wing rib,ε Ursae Minoris,82080,Ursa Minor,3
+Ice Dragon & rider,rider,Tail root,ζ Ursae Minoris,77055,Ursa Minor,4
+Ice Dragon & rider,rider,Tail ridge,η Ursae Minoris,79822,Ursa Minor,5
+Ice Dragon & rider,rider,Outer coil,Pherkad,75097,Ursa Minor,6
+Ice Dragon & rider,rider,Lower coil,Kochab,72607,Ursa Minor,7
+Galley,ship,Pennant,Dubhe,54061,Ursa Major,1
+Galley,ship,Bow,Merak,53910,Ursa Major,2
+Galley,ship,Bow oar,Phecda,58001,Ursa Major,3
+Galley,ship,Forward rail,Megrez,59774,Ursa Major,4
+Galley,ship,Midship rail,Alioth,62956,Ursa Major,5
+Galley,ship,Aft rail,Mizar,65378,Ursa Major,6
+Galley,ship,Stern oar,Alkaid,67301,Ursa Major,7
+Swan,swan,Tail,Deneb,102098,Cygnus,1
+Swan,swan,Shoulder,Sadr,100453,Cygnus,2
+Swan,swan,Eye,Albireo,95947,Cygnus,3
+Swan,swan,Far wing,Fawaris,97165,Cygnus,4
+Swan,swan,Near wing,Aljanah,102488,Cygnus,5
+Swan,swan,Longest feather,ζ Cygni,104732,Cygnus,6
+Swan,swan,Neck,η Cygni,98110,Cygnus,7
+King’s Crown,crown,Right fleur-de-lis,θ Coronae Borealis,76127,Corona Borealis,1
+King’s Crown,crown,Right rim,Nusakan,75695,Corona Borealis,2
+King’s Crown,crown,Lower band,Alphecca,76267,Corona Borealis,3
+King’s Crown,crown,Centre jewel,γ Coronae Borealis,76952,Corona Borealis,4
+King’s Crown,crown,Inner band,δ Coronae Borealis,77512,Corona Borealis,5
+King’s Crown,crown,Left rim,ε Coronae Borealis,78159,Corona Borealis,6
+King’s Crown,crown,Left fleur-de-lis,ι Coronae Borealis,78493,Corona Borealis,7
+Cradle,cradle,Bedpost,θ Coronae Borealis,76127,Corona Borealis,1
+Cradle,cradle,Rocker tip,Nusakan,75695,Corona Borealis,2
+Cradle,cradle,Right foot,Alphecca,76267,Corona Borealis,3
+Cradle,cradle,Rocker base,γ Coronae Borealis,76952,Corona Borealis,4
+Cradle,cradle,Rocker,δ Coronae Borealis,77512,Corona Borealis,5
+Cradle,cradle,Left foot,ε Coronae Borealis,78159,Corona Borealis,6
+Cradle,cradle,Hood,ι Coronae Borealis,78493,Corona Borealis,7
+High Crown,high-crown,Inner lily,θ Coronae Borealis,76127,Corona Borealis,1
+High Crown,high-crown,Right lily,Nusakan,75695,Corona Borealis,2
+High Crown,high-crown,Lower band,Alphecca,76267,Corona Borealis,3
+High Crown,high-crown,Centre jewel,γ Coronae Borealis,76952,Corona Borealis,4
+High Crown,high-crown,Inner band,δ Coronae Borealis,77512,Corona Borealis,5
+High Crown,high-crown,Left rim,ε Coronae Borealis,78159,Corona Borealis,6
+High Crown,high-crown,Left lily,ι Coronae Borealis,78493,Corona Borealis,7
+High Crown,high-crown,High jewel,μ Coronae Borealis,76307,Corona Borealis,8
+Hanging Cradle,hanging-cradle,Hood,θ Coronae Borealis,76127,Corona Borealis,1
+Hanging Cradle,hanging-cradle,Right knot,Nusakan,75695,Corona Borealis,2
+Hanging Cradle,hanging-cradle,Head,Alphecca,76267,Corona Borealis,3
+Hanging Cradle,hanging-cradle,Base,γ Coronae Borealis,76952,Corona Borealis,4
+Hanging Cradle,hanging-cradle,Rim,δ Coronae Borealis,77512,Corona Borealis,5
+Hanging Cradle,hanging-cradle,Foot,ε Coronae Borealis,78159,Corona Borealis,6
+Hanging Cradle,hanging-cradle,Bedpost,ι Coronae Borealis,78493,Corona Borealis,7
+Hanging Cradle,hanging-cradle,Hanging ring,μ Coronae Borealis,76307,Corona Borealis,8

@@ -1,0 +1,100 @@
+id,book,viewpoint,sheet_row,sheet_date,phase,evening_offset,group,note
+1,AGOT,Jon IV,49,298-09-10,H,0,1,"Half on Sam’s first training night, before the later fortnight. No branch given."
+2,AGOT,Jon V,79,298-11-06,,0,,"Moonlit ride. Full again is a future benchmark, not a phase report."
+3,AGOT,Catelyn VI,59,298-09-28,C,0,3,"Horns reflected at the Gates, still visible higher up. Overnight ascent to row 60."
+4,AGOT,Tyrion VI,70,298-10-17,H,0,4,Half rising above mountains after supper and stars. Ridgeline and hour unknown.
+5,AGOT,Eddard XIII,73,298-10-23,G,-1:0,5,Low and filling toward full on the way to Robert. Direction clearer than fraction.
+6,AGOT,Catelyn IX,96,299-01-02,W,0,6,Horns at evenfall over the river. Prefer young.
+7,AGOT,Catelyn X,101,299-01-09,,0,,Moonlight at stream and on armor. Shadows under cover. No phase.
+8,AGOT,Jon IX,114,299-01-26,F,0,8,"Full at stables on departure, before his return."
+9,AGOT,Daenerys IX,111,299-01-22,,0,,Starry and moonless near Drogo. Exclude the earlier dream.
+10,ACOK,Tyrion I,121,299-02-10,,prior,,Crescent in recollection of the kingsroad. Arrival only a terminus.
+11,ACOK,Sansa II,127,299-03-03,,0,,Only a sliver of light falls on Dontos’s cheek. The shape of the disc is unspecified. The lunar worksheet calls the chapter Sansa I.
+12,ACOK,Tyrion VI,144,299-05-05,B,0,12,Shagga thinks black at feast after Cleos leaves. Qualified.
+13,ACOK,Arya V,130,299-03-15,T,-1:0,13,"Thin sliver between clouds after dusk, before returning to companions and capture."
+14,ACOK,Tyrion X,168,299-08-11,H,0,14,Half in garden after curfew. No compulsory branch.
+15,ACOK,Sansa IV,180,299-09-03,B,-2,15,A dark Moon is reported two nights before the rooftop scene. Both references belong to one date group with entry 47.
+16,ACOK,Theon IV,169,299-08-15,H,-1,16,"Window before first light, earlier than search and ruse. Night beginning previous evening."
+17,ASOS,Jaime II,199,299-09-29,H,0,17,High half at midnight after leaving inn. Earlier brightness is a forecast.
+18,ASOS,Prologue,219,299-11-01,B,-1:0,18,Chett expects black tonight. Horns later in snow. Label may date attack.
+19,ASOS,Jaime IV,232,299-11-13,C,-7:-5,19,Crescent between the loss of Jaime’s hand (row 222) and the arrival at Harrenhal. The five to seven nights allowed for subsequent events are an estimate.
+20,ASOS,Arya VII,242,299-11-24,L,-1,20,Half with east already pink before attack. Prefer last quarter.
+21,ASOS,Samwell III,262,299-12-17,,prior,,Full in retrospective or generic statement on forest darkness after row 253. At village birds block sight.
+22,AFFC,The Prophet,241,299-11-19,C,0,22,"Hammerhorn long after dark on news day, before coastal return and summons."
+23,ASOS,Jon VI,263,299-12-17,V,-1:0,23,Waning by Mole’s Town before dawn arrival. Distinct from attack in row 264.
+25,ASOS,Davos VI,273,300-01-04,Q,0,25,A half moon during the evening escape from Dragonstone. The evening favors first quarter. His view is partly clouded.
+26,AFFC,The Drowned Man,299,300-01-30,,later,,The Prophet announces assembly after renewal. Gathering phase not described. Compare row 241.
+27,AFFC,Cersei III,320,300-02-15,,0,,A hunter’s moon at the burning of the tower. Treating the epithet as a precise full moon would be an extra assumption.
+28,ADWD,Tyrion IV,344,300-03-17,F,-1,28,"Full over mast before dawn, before the day’s work and approach to Ny Sar."
+29,ADWD,Daenerys III,332,300-02-25,F,0,29,Full on Xaro’s feast terrace. Two morning transitions before galleas gone.
+30,ADWD,Daenerys IV,346,300-03-21,H,0,30,Half over garden on Daario’s return. Evening favors waxing. Separate later murder count row 363.
+31,ADWD,The Windblown,356,300-04-07,Q,0,31,"Half just after sunset at first camp on march, before mission two days later. Battle recollected."
+32,ADWD,Tyrion VIII,382,300-05-10,,later,,"Swollen near Valyria after storm, several scenes into voyage, before row 396. Glow identified separately."
+33,ADWD,Tyrion VII,373,300-05-01,V,0,33,"Waning at lodgings after Benerro, before next day’s talk."
+34,AFFC,Cat of the Canals,376,300-05-04,B,0,34,A black moon is confirmed at the temple. The previous night and the length of service offer a check. See entry 52.
+35,ADWD,Jon VII,371,300-04-30,,-1,,Return from row 370 until nearly dawn with gaps in cloud and no guiding Moon.
+36,AFFC,Jaime VII,389,300-05-20,,prior,,"Jaime infers moonless escape before surrender, after row 381 negotiations. Jaime VI proposed assault is different."
+37,ADWD,Reek II,355,300-04-05,C,0,37,"Sickle after capture, before riders sent next morning and van three days later."
+38,ADWD,The Wayward Bride,369,300-04-25,A,0,38,"Almost full at shutters, moonlight through withdrawal to predawn fight."
+39,ADWD,The Prince of Winterfell,402,300-06-14,C,0,39,"Crescent during walk to ceremony. Army’s arrival is recalled later, no firm same-day statement."
+40,ADWD,Jon VIII,406,300-06-18,L,-1,40,"Half before dawn, silver light on Val. Full is rendezvous plan. Compare 53."
+41,ADWD,Epilogue,416,300-06-28,F,0,41,Full in broken cloud before Kevan dies.
+42,AGOT,Prologue,6,297-06-03,H,0,42,Half rising as stars appear. Later fully risen refers to ascent.
+43,ADWD,Bran I,326,300-02-18,W,0,43,Sliver of crescent emerging at nightfall. Horns again in wolf perspective.
+44,AFFC,Jaime III,348,300-03-23,W,0,44,"Horned over first camp at Hayford, before the rain. Prefer evening branch."
+45,ADWD,Bran III,351,300-03-27,T,0,45,Opening thin crescent. Repeated sequence analyzed separately. No moonlight down in caves.
+46,ADWD,Daenerys X,456,300-07-31,R,1,46,Two nights of rising Moon then crescent near second dawn. Assumes row marks opening.
+47,ACOK,Sansa IV,180,299-09-03,Y,0,15,Thin crescent obscured by smoke after godswood. Wakes bleeding next morning. Coupled with 15.
+48,ACOK,Jon VI,188,299-09-11,J,0,48,"Ascending Moon and bright light during ascent. Capture before dawn, release after. Brightness cut experimental."
+49,ACOK,Jon VIII,198,299-09-28,H,-1,49,Fire as Sun sinks and Moon rises. Retrospect interrupts. Half on ride before cave. Duel next day.
+50,ADWD,Reek I,329,300-02-20,F,0,50,Full rising in east in yard at nightfall. Earlier failed escape with Kyra remembered.
+51,ADWD,Reek III,397,300-06-02,,0,,Moon rising over Barrowton after march plan. row 407 is inconsistent with row 402.
+52,AFFC,Cat of the Canals,376,300-05-04,,-1,,A sliver on the preceding night favors the first dark night. Already represented by entry 34.
+53,ADWD,Jon X,452,300-08-13,,0,,Horns herald wildlings. No full disc in scene despite Timeline gloss.
+54,ACOK,Jon IV,162,299-07-05,,0,,Moonless after dark at Fist. Earlier comparison of comet brightness with Moon need not imply it is up.
+55,ASOS,Jon III,247,299-12-01,,0,,Clear moonless last evening. Cave followed by dawn row 248. Thief association refers back to 48.
+56,ASOS,Jon VII,264,299-12-18,,0,,Moonlight during attack and on Ygritte. Phase unknown.
+57,ASOS,Sansa V,272,300-01-01,,0,,Amethysts in moonlight during the escape. This cannot date a conjunction.
+58,ASOS,Bran IV,275,300-01-06,,0,,Moonlight through Nightfort roof. Half-moon is size comparison for well opening.
+59,ACOK,Prologue,116,299-02-01,,past,,New Moon of Davos’s historical relief run. No date from Cressen’s present.
+60,AFFC,The Queenmaker,324,300-02-17,,-1,,"Rising after stars, crowns Moonmaid at departure, several hours riding before daylight ambush. Label dates injury."
+61,AGOT,Jon V,79,298-11-06,,0,,Midnight visit supplies a time check on the earlier ride in 2.
+62,ASOS,Tyrion II,215,299-10-28,,0,,Moon peeping over walls at arranged meeting. Local obstruction and hour uncertain.
+63,ACOK,Arya X,197,299-09-26,,0,,"Waits for Moon to rise during escape. Row describes a chapter, not a timed rise."
+64,AFFC,The Iron Captain,297,300-01-29,,0,,Clouds cross Moon before assembly. Does not determine renewal.
+65,ADWD,The Turncloak,410,300-06-20,,0,,Moonrise unseen through snow. Narrative can assert a hidden Moon.
+66,ADWD,Jon I,325,300-02-17,,0,,Wolf experience and waking Moon in cloud. No dated phase.
+67,ADWD,Jon VI,360,300-04-12,,0,,Light and silhouette at Wall. Memory of Ygritte’s hair is separate.
+68,ADWD,Victarion,431,300-07-10,,0,,Silver over fleet. No fraction.
+69,ASOS,Jon I,209,299-10-15,,0,,Moon clears trees. Hound episode six days earlier limits compression of captive journey.
+70,AFFC,Brienne IV,350,300-03-25,,later,,Overcast evening and later visible rise during burial belong to different stages.
+71,ACOK,Sansa VIII,196,299-09-18,,0,,Moonlit hairnet in godswood after battle. No shape.
+72,ACOK,Bran V,159,299-06-27,,teaching,,Osha teaches Bran to find north using the blue star in the rider’s eye. She gives no dated bearing.
+73,ASOS,Bran II,236,299-11-15,,recurring,,Bran follows the blue eye of the dragon north and credits Osha. Compare the rider in entry 72.
+74,ASOS,Jon V,255,299-12-08,,0,,When the clouds break Jon finds the Ice Dragon and turns north from Queenscrown.
+75,ASOS,Samwell III,262,299-12-17,,prior,,Samwell can follow the tail on clear nights going toward the Wall from the north. This gives a route cue. It does not fix a southern pole.
+76,ASOS,Jon III,247,299-12-01,,memory,,Jon recalls two traditions for the Crown and Stallion and mentions the seven wanderers. Ygritte recalls the Thief on the night of entry 48.
+77,ASOS,Jon IV,248,299-12-02,,-1,,"White hilt south at pink dawn leaving cave, before ladder and later midnight summit."
+78,ASOS,Jaime IV,232,299-11-13,,as 19,,"The Crown is overhead. Jaime also sees the Stallion, Swan and part of the Moonmaid. The preceding attempt to take a sword began in the morning."
+79,ASOS,Davos VI,273,300-01-04,,0,,"Westbound Galley, Lantern quartet surrounding golden haze, blue eye north. Only eye clearly assigned a compass point."
+80,AFFC,Samwell II,338,300-03-02,,later,,"Northward glimpse of stars and Thief from Blackbird after further storms, before row 354. A bit of Moon is a hope."
+81,AFFC,The Queenmaker,324,300-02-17,,-1,,White Nymeria against milky fleet before 60. No direction or uniquely identified star.
+82,ADWD,Jon VII,371,300-04-30,,-1,,Jon sees the red Thief through the branches and remembers Ygritte’s rule. The current position relative to the Moonmaid is unspecified.
+83,AFFC,Arya I,336,300-03-01,,dawn,,Two apparent stars at dawn resolve as Titan’s eyes. Exclude.
+84,AGOT,Daenerys X,112,299-01-23,,0,,First light low in east at evening is red comet. Separate moving object.
+85,ACOK,Prologue,116,299-02-01,,0,,Comet at dawn and visible by day. White raven gives seasonal context.
+86,ACOK,Jon I,135,299-03-20,,0,,Mormont’s Torch called wanderer and identified as comet. Daylight visibility reported.
+87,ACOK,Daenerys I,115,299-01-27,,journey,,Following comet gives a direction of travel without measured bearings. See row 133 and row 142.
+88,ADWD,Tyrion VII,373,300-05-01,,0,,Familiar stars in Volantis at dusk. No catalogue or direction given for particular shape.
+89,ADWD,Tyrion VIII,382,300-05-10,,as 32,,"Only brightest stars west. Northeastern glow attributed to Valyria, not dawn."
+90,ADWD,Jon XI,454,300-08-14,,0,,First stars east at twilight. No named group. Generic fading east in row 263 also weak.
+91,ACOK,Jon VII,190,299-09-12,,day,,Weirwood dream after release. Possible overlap with crypts row 169 to row 202. No common date stamp.
+92,ADWD,Daenerys X,456,300-07-31,,earlier,,"Moon rises at first sleep and comes up after sunset next day. Check sequence against 46, not simultaneous dusk crescent."
+93,ADWD,The King’s Prize,438,300-07-20,,0,,"Stragglers arrive well past moonrise. Earlier Sun, Moon and stars lost in snow. No timed horizon crossing."
+94,AGOT,Jon IX,114,299-01-26,,0,,Companions discuss finding south by stars and trouble with clouds. General navigation on the escape night.
+95,ACOK,Theon VI,200,299-09-30,,prior,,Evening stars and Dothraki lore during siege. No named group or direction.
+96,ADWD,The Blind Girl,390,300-05-21,,recurring,,Starlight and moonlight on snow belong to nights before waking blind. Distinguish later singing to evening stars.
+97,AFFC,Samwell V,391,300-05-21,,0,,Dusk and evening stars at Oldtown. Later bleeding star is part of a prophecy.
+98,ASOS,Jon VII,264,299-12-18,,0,,The Stallion climbs as stars emerge. Jon remembers Ygritte’s name for it. The later moonlit view of Ygritte belongs to another moment.
+99,ADWD,Bran I,326,300-02-18,,recurring,,Bran notices the days seeming shorter one after another on the northern journey.
+100,ADWD,Bran III,351,300-03-27,,later,,Days shorten and nights lengthen as time passes in the cave. The sentence has no precise date within this extended chapter.

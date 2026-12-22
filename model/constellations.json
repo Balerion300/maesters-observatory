@@ -1,0 +1,588 @@
+{
+  "lantern": {
+    "southron": "Crone’s Lantern",
+    "freeFolk": "Crone’s Lantern",
+    "stars": [
+      {
+        "index": 237,
+        "hip": 8886,
+        "label": "Segin"
+      },
+      {
+        "index": 110,
+        "hip": 6686,
+        "label": "Ruchbah"
+      },
+      {
+        "index": 573,
+        "hip": 12777,
+        "label": "θ Per"
+      },
+      {
+        "index": 157,
+        "hip": 14328,
+        "label": "γ Per"
+      }
+    ],
+    "lines": [
+      [
+        0,
+        1,
+        2,
+        3,
+        0
+      ]
+    ]
+  },
+  "swan": {
+    "southron": "The Swan",
+    "freeFolk": "The Swan",
+    "stars": [
+      {
+        "index": 18,
+        "hip": 102098,
+        "label": "Deneb"
+      },
+      {
+        "index": 64,
+        "hip": 100453,
+        "label": "Sadr"
+      },
+      {
+        "index": 184,
+        "hip": 95947,
+        "label": "Albireo"
+      },
+      {
+        "index": 154,
+        "hip": 97165,
+        "label": "Fawaris"
+      },
+      {
+        "index": 88,
+        "hip": 102488,
+        "label": "Aljanah"
+      },
+      {
+        "index": 212,
+        "hip": 104732,
+        "label": "ζ Cyg"
+      },
+      {
+        "index": 461,
+        "hip": 98110,
+        "label": "η Cyg"
+      }
+    ],
+    "lines": [
+      [
+        0,
+        1,
+        6,
+        2
+      ],
+      [
+        3,
+        1,
+        4,
+        5
+      ]
+    ]
+  },
+  "maid": {
+    "southron": "Moonmaid",
+    "freeFolk": "Moonmaid",
+    "stars": [
+      {
+        "index": 14,
+        "hip": 65474,
+        "label": "Spica"
+      },
+      {
+        "index": 248,
+        "hip": 66249,
+        "label": "Heze"
+      },
+      {
+        "index": 262,
+        "hip": 63090,
+        "label": "Minelauva"
+      },
+      {
+        "index": 271,
+        "hip": 61941,
+        "label": "Porrima"
+      },
+      {
+        "index": 559,
+        "hip": 69701,
+        "label": "Syrma"
+      },
+      {
+        "index": 620,
+        "hip": 69427,
+        "label": "Kang"
+      },
+      {
+        "index": 795,
+        "hip": 64238,
+        "label": "θ Vir"
+      }
+    ],
+    "lines": [
+      [
+        2,
+        3,
+        6,
+        0
+      ],
+      [
+        6,
+        1,
+        4,
+        5,
+        6
+      ]
+    ]
+  },
+  "sword": {
+    "southron": "Sword of the Morning",
+    "freeFolk": "Sword of the Morning",
+    "stars": [
+      {
+        "index": 6,
+        "hip": 24436,
+        "label": "Rigel"
+      },
+      {
+        "index": 316,
+        "hip": 24674,
+        "label": "τ Ori"
+      },
+      {
+        "index": 126,
+        "hip": 23875,
+        "label": "Cursa"
+      },
+      {
+        "index": 122,
+        "hip": 26241,
+        "label": "Hatysa"
+      },
+      {
+        "index": 29,
+        "hip": 26311,
+        "label": "Alnilam"
+      },
+      {
+        "index": 72,
+        "hip": 25930,
+        "label": "Mintaka"
+      },
+      {
+        "index": 8,
+        "hip": 27989,
+        "label": "Betelgeuse"
+      }
+    ],
+    "lines": [
+      [
+        0,
+        1,
+        4,
+        6,
+        5,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ]
+  },
+  "cat": {
+    "southron": "Shadowcat",
+    "freeFolk": "Shadowcat",
+    "stars": [
+      {
+        "index": 60,
+        "hip": 57632,
+        "label": "Denebola"
+      },
+      {
+        "index": 94,
+        "hip": 54872,
+        "label": "Zosma"
+      },
+      {
+        "index": 542,
+        "hip": 57380,
+        "label": "ν Vir"
+      },
+      {
+        "index": 414,
+        "hip": 51624,
+        "label": "ρ Leo"
+      },
+      {
+        "index": 71,
+        "hip": 50583,
+        "label": "Algieba"
+      },
+      {
+        "index": 21,
+        "hip": 49669,
+        "label": "Regulus"
+      },
+      {
+        "index": 290,
+        "hip": 47508,
+        "label": "Subra"
+      },
+      {
+        "index": 267,
+        "hip": 50335,
+        "label": "Adhafera"
+      },
+      {
+        "index": 451,
+        "hip": 48455,
+        "label": "Rasalas"
+      },
+      {
+        "index": 717,
+        "hip": 46750,
+        "label": "Alterf"
+      }
+    ],
+    "lines": [
+      [
+        0,
+        1,
+        4,
+        7,
+        8,
+        9
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        4,
+        5,
+        6
+      ]
+    ]
+  },
+  "sow": {
+    "southron": "The Sow",
+    "freeFolk": "The Sow",
+    "stars": [
+      {
+        "index": 688,
+        "hip": 55203,
+        "label": "Alula Australis"
+      },
+      {
+        "index": 279,
+        "hip": 55219,
+        "label": "Alula Borealis"
+      },
+      {
+        "index": 1210,
+        "hip": 55266,
+        "label": "55 UMa"
+      },
+      {
+        "index": 172,
+        "hip": 54539,
+        "label": "ψ UMa"
+      },
+      {
+        "index": 182,
+        "hip": 50801,
+        "label": "Tania Australis"
+      },
+      {
+        "index": 404,
+        "hip": 53229,
+        "label": "Praecipua"
+      }
+    ],
+    "lines": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ]
+  },
+  "ghost": {
+    "southron": "Ghost",
+    "freeFolk": "Ghost",
+    "stars": [
+      {
+        "index": 658,
+        "hip": 64394,
+        "label": "β Com"
+      },
+      {
+        "index": 758,
+        "hip": 60742,
+        "label": "Al Dafirah"
+      },
+      {
+        "index": 786,
+        "hip": 64241,
+        "label": "Diadem"
+      },
+      {
+        "index": 1171,
+        "hip": 60202,
+        "label": "11 Com"
+      },
+      {
+        "index": 1224,
+        "hip": 61394,
+        "label": "23 Com"
+      },
+      {
+        "index": 1474,
+        "hip": 62763,
+        "label": "31 Com"
+      }
+    ],
+    "lines": [
+      [
+        2,
+        5,
+        0,
+        1
+      ],
+      [
+        5,
+        4,
+        3
+      ]
+    ]
+  },
+  "ship": {
+    "southron": "The Galley",
+    "freeFolk": "The Galley",
+    "stars": [
+      {
+        "index": 36,
+        "hip": 54061,
+        "label": "Dubhe"
+      },
+      {
+        "index": 79,
+        "hip": 53910,
+        "label": "Merak"
+      },
+      {
+        "index": 83,
+        "hip": 58001,
+        "label": "Phecda"
+      },
+      {
+        "index": 229,
+        "hip": 59774,
+        "label": "Megrez"
+      },
+      {
+        "index": 33,
+        "hip": 62956,
+        "label": "Alioth"
+      },
+      {
+        "index": 69,
+        "hip": 65378,
+        "label": "Mizar"
+      },
+      {
+        "index": 38,
+        "hip": 67301,
+        "label": "Alkaid"
+      }
+    ],
+    "lines": [
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        3
+      ]
+    ]
+  },
+  "ice": {
+    "southron": "Ice Dragon",
+    "freeFolk": "Ice Dragon & rider",
+    "stars": [
+      {
+        "index": 46,
+        "hip": 11767,
+        "label": "Polaris"
+      },
+      {
+        "index": 743,
+        "hip": 85822,
+        "label": "Yildun"
+      },
+      {
+        "index": 637,
+        "hip": 82080,
+        "label": "ε UMi"
+      },
+      {
+        "index": 690,
+        "hip": 77055,
+        "label": "ζ UMi"
+      },
+      {
+        "index": 1522,
+        "hip": 79822,
+        "label": "η UMi"
+      },
+      {
+        "index": 178,
+        "hip": 75097,
+        "label": "Pherkad"
+      },
+      {
+        "index": 54,
+        "hip": 72607,
+        "label": "Kochab"
+      }
+    ],
+    "lines": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        3
+      ]
+    ]
+  },
+  "crown": {
+    "southron": "King’s Crown",
+    "freeFolk": "The Cradle",
+    "stars": [
+      {
+        "index": 605,
+        "hip": 76127,
+        "label": "θ CrB"
+      },
+      {
+        "index": 343,
+        "hip": 75695,
+        "label": "Nusakan"
+      },
+      {
+        "index": 67,
+        "hip": 76267,
+        "label": "Alphecca"
+      },
+      {
+        "index": 433,
+        "hip": 76952,
+        "label": "γ CrB"
+      },
+      {
+        "index": 1010,
+        "hip": 77512,
+        "label": "δ CrB"
+      },
+      {
+        "index": 600,
+        "hip": 78159,
+        "label": "ε CrB"
+      },
+      {
+        "index": 1547,
+        "hip": 78493,
+        "label": "ι CrB"
+      }
+    ],
+    "lines": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ]
+  },
+  "horse": {
+    "southron": "The Stallion",
+    "freeFolk": "The Horned Lord",
+    "stars": [
+      {
+        "index": 278,
+        "hip": 81833,
+        "label": "η Her"
+      },
+      {
+        "index": 198,
+        "hip": 84380,
+        "label": "π Her"
+      },
+      {
+        "index": 152,
+        "hip": 81693,
+        "label": "ζ Her"
+      },
+      {
+        "index": 458,
+        "hip": 83207,
+        "label": "ε Her"
+      },
+      {
+        "index": 125,
+        "hip": 80816,
+        "label": "Kornephoros"
+      },
+      {
+        "index": 192,
+        "hip": 84379,
+        "label": "Sarin"
+      },
+      {
+        "index": 260,
+        "hip": 86974,
+        "label": "μ Her"
+      }
+    ],
+    "lines": [
+      [
+        6,
+        5,
+        4,
+        2,
+        0,
+        1,
+        3,
+        2
+      ]
+    ]
+  }
+}

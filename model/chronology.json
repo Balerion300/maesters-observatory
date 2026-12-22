@@ -1,0 +1,22 @@
+{
+  "reference": "2035-10-12",
+  "rotation": -146,
+  "offsets": {
+    "thief": 0,
+    "crown": 56,
+    "morning": 81,
+    "stallion": 98,
+    "smuggler": 115,
+    "queenmaker": 158,
+    "sam": 193
+  },
+  "hours": {
+    "thief": "19:00",
+    "second": "21:00",
+    "morning": "08:16",
+    "stallion": "16:27",
+    "smuggler": "18:44",
+    "moon": "20:00",
+    "sam": "21:15"
+  }
+}
