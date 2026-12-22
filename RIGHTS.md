@@ -5,14 +5,16 @@ These grants cover only the contributions Elio M. García, Jr. and Linda Antonss
 | Original contribution | Terms |
 | --- | --- |
 | Software, scripts, tests, model structure, original numerical settings and registration points | [MIT](LICENSE). Retain the copyright and permission notice. |
-| Constellation drawings in `dome/plates/` and their reproductions in `dome/guide/figures/` and the guide | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en). Credit the authors, link the licence and indicate changes. When sharing an adaptation, use the same or a compatible licence for the adapted artwork. |
+| Original landscape designs and surface patterns in `dome/workshop/` and `trailer/`, rendered panoramas in `dome/horizons/`, constellation drawings in `dome/plates/` and their reproductions in `dome/guide/figures/` and the guide | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en). Credit the authors, link the licence and indicate changes. When sharing an adaptation, use the same or a compatible licence for the adapted artwork. |
 | Original documentation, guide prose, research text, diagrams and observation summaries including `model/observations.json` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en). Credit the authors, link the licence and indicate changes. |
 
 Example for a modified drawing — “Moonmaid, adapted from *The Maester’s Observatory* by Elio M. García, Jr. and Linda Antonsson, [Westeros.org](https://www.westeros.org/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Colours and star placement changed.” Include the original source link when available.
 
-## Before public distribution
+## Scope and provenance
 
-This edition is private. Confirm redistribution terms for the Hipparcos-derived data before publishing. The ESA credit alone does not establish those terms. Review the setting-specific artwork and landscape designs against their source material. Landscape artwork, baked panoramas and branding are reserved pending review. Third-party material retains its own terms throughout, including in the PDF, generated data and comparison figures.
+The [lookout notes](dome/lookouts.md) identify the literary sources and our interpretations. We built the scenery from procedural models and rendered the 18 views locally. MIT covers the software used to build the views. CC BY-SA 4.0 covers our original visual contributions. Neither grant extends to the underlying fictional setting, third-party material or Westeros.org branding.
+
+ESA’s Karen O’Flaherty described the Hipparcos data as public domain and requested acknowledgement in a [reply reproduced in Debian’s public archive](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=174456). This is a historical statement about the data, not a licence for ESA publications or imagery. This application uses the [Hipparcos Catalogue (ESA, 1997)](https://hipparcos-tools.cosmos.esa.int/HIPcatalogueSearch.html). Tycho-2 and the D3-Celestial reference sample retain their separate notices.
 
 ## Sources
 

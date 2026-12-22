@@ -1,4 +1,5 @@
 Star positions and magnitudes from Tycho-2 and Hipparcos (ESA, 1997), J2000. Milky Way density from Tycho-2 star counts.
+ESA Hipparcos catalogue access: https://hipparcos-tools.cosmos.esa.int/HIPcatalogueSearch.html
 The Tycho-2 Catalogue is distributed without a licence note. In 2015 its
 lead author, Erik Høg, agreed to the BSD-2-Clause licence below, proposed
 for the catalogue and its modified forms (format conversion, combination

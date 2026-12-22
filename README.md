@@ -77,4 +77,4 @@ This is a candidate for review before any public release. The [rights inventory]
 
 ## Credits and reuse
 
-Elio M. García, Jr. and Linda Antonsson of Westeros.org made this reconstruction with the help of OpenAI’s Astra 6.3. The original software and model parameters use [MIT](LICENSE), original constellation art uses [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and original editorial work uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [scope and exceptions](RIGHTS.md) before reusing assets.
+Elio M. García, Jr. and Linda Antonsson of Westeros.org made this reconstruction with the help of OpenAI’s Astra 6.3. The original software and model parameters use [MIT](LICENSE), original constellation and landscape art uses [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and original editorial work uses [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [scope and exceptions](RIGHTS.md) before reusing assets.
