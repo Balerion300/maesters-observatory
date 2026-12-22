@@ -142,7 +142,7 @@ We could, of course, start with Arianne. The view we liked best came **90 nights
 
 The Sword points south a little earlier in the morning than we’d expected. Jaime’s Crown is another matter. Our extra jewel passes overhead in broad daylight. We tried all 360 whole degrees of rotation with this starting date and couldn’t get the four scenes to agree.
 
-Keep Arianne fixed and move the earlier scenes as a group. Within a year either way, all four star scenes and Mars in the Moonmaid agree for eleven possible starts, **90 to 100 nights earlier**. Add a rising Moon at least half lit at the capture and only the 90-night change survives. We arrive back at 15 November 2067. That accounts for the earlier scenes by making the gap to Dorne 248 nights long. It leaves us to find room for three extra months in the story.
+We then kept Arianne’s sky and tried moving the earlier scenes together by as much as a year either way. Eleven starting dates gave us all four star scenes and the Thief in the Moonmaid, all 90 to 100 nights earlier. If the Moon was rising and at least half lit when Jon took Ygritte captive, only **15 November 2067** would do. We were back where we started. We’d need **248 nights instead of 158** between Jon’s capture of Ygritte and Arianne’s departure. We can’t see where we’d find another three months in the story, so we don’t think this works.
 
 ### What Bran tells us
 
@@ -240,9 +240,9 @@ There’s also the question of revision. George has [written about the difficult
 
 We were particularly struck by how well the lunar observations in *A Clash of Kings* and *A Storm of Swords* agree with one another. We could fit all thirteen groups of observations to a single lunar calendar by moving the proposed dates no more than two days apiece. Allowing ourselves the same latitude with *A Feast for Crows* and *A Dance with Dragons*, we could fit only ten of seventeen.
 
-We wonder how much the writing of *Feast* and *Dance* in fits and starts over so many years, with all the rewriting and rearranging of chapters, might have had to do with this. We’d be happier venturing an opinion if we had more than three dates for *Feast*. And giving the two *Dance* chapters we could trace back to early drafts of *Feast* a calendar of their own didn’t improve the result.
+How much of the difference might be due to George having written *Feast* and *Dance* in fits and starts over so many years, with all the rewriting and rearranging of chapters? We have only three dates for *Feast*. And giving the two *Dance* chapters we could trace back to early drafts of *Feast* a calendar of their own didn’t improve the result.
 
-We have too few observations of the positions of the stars in the later books to make the same comparison. George could have paid quite close attention to the night sky without ever having kept a calendar of the phases of the Moon. Our proposed dates may be wrong, we may have misunderstood a passage, or George may simply have wanted a full moon on a particular night.
+We could often reconcile what the characters saw over a run of chapters. In *Clash* and *Storm* we could follow the Moon quite closely through both books. By *Feast* and *Dance* we had a good deal more difficulty. When we worked backwards from the view we liked best at Shandystone, for instance, the Thief was nowhere near the Moonmaid on the night Jon captured Ygritte. We have too few accounts of the positions of the stars in the last two books to say whether the same holds true of the constellations. George may well have paid close attention to the night sky without keeping a calendar of the phases of the Moon. Our dates may be wrong, or George may simply have wanted a full moon on a particular night.
 
 There is one example we found particularly intriguing.
 
