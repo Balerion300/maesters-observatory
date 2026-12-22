@@ -30,7 +30,7 @@ The experiment begins with one assumption. Give Westeros the stars of our own sk
 
 ## Try one calendar
 
-[Start at the pass](dome/index.html#thief) and follow the dates. The working sky uses the night of 11 September 299 as night zero, the positions for 12 October 2035 at 00 UT as a reference and the same −146° turn about the north pole for the Sun, Moon and all seven planets. The [first model](dome/index.html#first-thief) preserves the earlier experiment with long nights. The [Shandystone chart](publication/research/index.html#headstars) lets you compare the same crowning under two different counts, inspect the actual head stars and move the hour and night.
+[Start at the pass](dome/index.html#thief) and follow the dates. The working sky uses the night of 11 September 299 as night zero, the positions for 12 October 2035 at 00 UT as a reference and the same −146° turn about the north pole for the Sun, Moon and all seven wanderers. The [first model](dome/index.html#first-thief) preserves the earlier experiment with long nights. The [Shandystone chart](publication/research/index.html#headstars) lets you compare the same crowning under two different counts, inspect the actual head stars and move the hour and night.
 
 ## Repeating the work
 

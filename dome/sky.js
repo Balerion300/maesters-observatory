@@ -2620,8 +2620,8 @@
       if (!availableLight(id)) continue;
       const faint = byId[id].faint, guide = !watches.hidden || face.value === id;
       // The unmarked view shows a pinprick for Uranus under a dark sky.
-      // Neptune needs magnification or a deliberate request to locate it.
-      if (faint && !guide && (twi > 0.08 || (id === 'w7' && fov > 25))) continue;
+      // Show Vesta without a guide only near naked-eye brightness.
+      if (faint && !guide && (twi > 0.08 || (id === 'w7' && wanderingSky.vestaMagnitude(lightAt(id)) > 6))) continue;
       const { v, light } = lightAt(id);
       if (!check(v)) continue;
       const [x, y] = proj(v);
@@ -3584,7 +3584,7 @@
     }
     if (face.value === 'wandering') {
       const above = planets.filter(({ id }) => dot(lightAt(id).v, vert) > 0).length;
-      desc = above + ' of ' + planets.length + ' planets above horizon';
+      desc = above + ' of ' + planets.length + ' wanderers above horizon';
     }
     if (face.value === 'fire') desc = 'West · Wat’s Wood';
     if (face.value === 'dome') desc = 'Zenith · ' + dirs[mod(round(az / 45) + 4, 8)] + ' up';

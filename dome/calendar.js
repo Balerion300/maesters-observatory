@@ -7,6 +7,15 @@ const stellarSky = (() => {
   const R = Math.PI / 180, turn = modelClock.rotation * R;
   const c = Math.cos(turn), s = Math.sin(turn);
   const reference = Astronomy.MakeTime(new Date(modelClock.reference+'T00:00:00.000Z')).ut;
+  // Astronomy Engine has no asteroid ephemeris. Use a fixed osculating
+  // ellipse near the reference year and subtract Earth's EQJ vector.
+  function vestaVector(ut) {
+    const time = Astronomy.MakeTime(ut);
+    const [x,y,z] = wanderingSky.vesta(time.tt - (Date.UTC(2035,9,12)-Date.UTC(2000,0,1,12))/86400000);
+    const earth = Astronomy.HelioVector('Earth',time);
+    return {x:x-earth.x, y:y*Math.cos(eps)-z*Math.sin(eps)-earth.y,
+      z:y*Math.sin(eps)+z*Math.cos(eps)-earth.z};
+  }
   const origin = Date.UTC(299, 8, 11);
   const months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
   // The pole of the reference ecliptic in the rotated J2000 frame. Used only
@@ -27,7 +36,7 @@ const stellarSky = (() => {
     if (!cache || !Number.isFinite(day)) throw Error('Invalid stellar clock input');
     if (cache.has(day)) return cache.get(day);
     const body = wanderingSky.byId[id];
-    const { x, y, z } = Astronomy.GeoVector(body.earth, reference + day, true);
+    const { x, y, z } = id === 'w7' ? vestaVector(reference + day) : Astronomy.GeoVector(body.earth, reference + day, true);
     const dx = c * x - s * y, dy = s * x + c * y;
     const distance = Math.hypot(dx, dy, z);
     const v = [dx / distance, dy / distance, z / distance];

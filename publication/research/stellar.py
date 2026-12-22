@@ -20,7 +20,7 @@ GROUPS = dict(Sword=SWORD, Stallion=HORSE, Lantern=LANTERN, Galley=SHIP,
 HAIR = orbit(187.1,137,5.145)
 EPOCH = ae.Time.Make(2035,10,12,0,0,0).ut
 TURN = -146
-BODIES = ('Sun','Moon','Mercury','Venus','Mars','Jupiter','Saturn','Uranus','Neptune')
+BODIES = ('Sun','Moon','Mercury','Venus','Mars','Jupiter','Saturn','Uranus','Vesta')
 POSITIONS = ((0,'skirling',-5),(0,'skirling',-3),(56,'road',-3-31/60),
              (81,'wildwood',8+16/60),(98,'wildwood',-7-33/60),
              (115,'dragonstone',-5-16/60),(115,'dragonstone',-4),
@@ -310,7 +310,24 @@ def vectors():
         t=EPOCH+day+hour/24-SITES[site][1]/360
         vectors=[]
         for body_name in BODIES:
-            v=ae.GeoVector(getattr(ae.Body,body_name),ae.Time(t),True)
+            if body_name=='Vesta':
+                # Horizons solution 36, heliocentric elements at 2035-10-12 TDB.
+                time=ae.Time(t)
+                e=.0906992141924087
+                M=np.radians(288.4159292210482+.2716619886421782*(time.tt-EPOCH))
+                E=M
+                for _ in range(7): E=M+e*np.sin(E)
+                def rotate(v,axis,angle):
+                    i,j,k=np.roll(np.arange(3),-axis)
+                    a=np.radians(angle)
+                    v[j],v[k]=np.cos(a)*v[j]-np.sin(a)*v[k],np.sin(a)*v[j]+np.cos(a)*v[k]
+                xyz=2.361113144241816*np.array([np.cos(E)-e,np.sqrt(1-e*e)*np.sin(E),0])
+                for axis,angle in [(2,151.0581096238156),(0,7.139676838155897),(2,103.6016956724077),(0,23.43929111)]:
+                    rotate(xyz,axis,angle)
+                earth=ae.HelioVector(ae.Body.Earth,time)
+                v=ae.Vector(*(xyz-[earth.x,earth.y,earth.z]),time)
+            else:
+                v=ae.GeoVector(getattr(ae.Body,body_name),ae.Time(t),True)
             vectors.append([round(x,10) for x in (v.x*cos(TURN)-v.y*sin(TURN),
                                                 v.x*sin(TURN)+v.y*cos(TURN),v.z)])
         result.append([round(t-EPOCH,12),vectors])

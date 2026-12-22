@@ -1,4 +1,4 @@
-// Seven planetary Wanderers, the Sun and the Moon. This is an imagined year, not a calendar
+// Seven Wanderers, the Sun and the Moon. This is an imagined year, not a calendar
 // date. t = 0 puts the Sun at 280° and the red wanderer in the Moonmaid.
 // The starting longitudes are staging choices. No Faith names are implied.
 // Lengths in AU, angles in degrees, periods in mean solar days.
@@ -44,10 +44,11 @@ const wanderingSky = (() => {
     red: (t) => plane((160.89 + (t * 360) / 686.98) * R, 49.56 * R, 1.85 * R).map((x) => x * 1.5237),
     w4: orbit(5.202887, 0.04838624, 1.30439695, 100.47390909, 14.72847983, 212, 3034.74612775),
     w5: orbit(9.53667594, 0.05386179, 2.48599187, 113.66242448, 92.59887831, 350, 1222.49362201),
-    // Use the table's J2000 mean longitudes as starting points for the two
-    // faintest bodies. No change of epoch or phase for the earlier orbits.
+    // Use the table's J2000 mean longitude for Uranus.
     w6: orbit(19.18916464, 0.04725744, 0.77263783, 74.01692503, 170.95427630, 313.23810451, 428.48202785),
-    w7: orbit(30.06992276, 0.00859048, 1.77004347, 131.78422574, 44.96476227, -55.12002969, 218.45945325),
+    // JPL Horizons, 4 Vesta (#36), Sun-centred J2000 ecliptic, 2035-10-12 00 TDB.
+    w7: orbit(2.361113144241816, .0906992141924087, 7.139676838155897,
+      103.6016956724077, 254.6598052962233, 543.0757345172715, .2716619886421782 * 36525),
   };
   const planets = [
     { id: 'w1', earth: 'Mercury', tone: '#b8d2eb', power: 0.15 },
@@ -56,7 +57,7 @@ const wanderingSky = (() => {
     { id: 'w4', earth: 'Jupiter', tone: '#ffddac', power: 1470 },
     { id: 'w5', earth: 'Saturn', tone: '#ead88d', power: 2500 },
     { id: 'w6', earth: 'Uranus', tone: '#ade5e3', power: 311, faint: true },
-    { id: 'w7', earth: 'Neptune', tone: '#9abaff', power: 270, faint: true },
+    { id: 'w7', earth: 'Vesta', tone: '#f0dbc2', power: 0.065, faint: true },
   ];
   const lights = [
     { id: 'sol', earth: 'Sun', tone: '#ffd28b' },
@@ -84,5 +85,11 @@ const wanderingSky = (() => {
     const light = (byId[id].power * max(0, diffuse)) / (r * distance) ** 2;
     return { v: sky(direction), lit: (1 + cosPhase) / 2, distance, r, light };
   }
-  return { planets, lights, byId, measure, at, month, year };
+  // Approximate asteroid H-G visual magnitude, using JPL H=3.25 and G=0.32.
+  function vestaMagnitude({r, distance, lit}) {
+    const t = sqrt((1 - lit) / max(lit, 1e-12));
+    const phase = .68 * Math.exp(-3.33 * t**.63) + .32 * Math.exp(-1.87 * t**1.22);
+    return 3.25 + 5 * Math.log10(r * distance) - 2.5 * Math.log10(phase);
+  }
+  return { vesta: tracks.w7, vestaMagnitude, planets, lights, byId, measure, at, month, year };
 })();
