@@ -469,14 +469,18 @@ def body():
     prose('desktop',5)
     end('From 1 January 1900 to 31 December 2099. One midnight per date. No turn about the pole.')
 
-    head(16,'santafe',parts['santafe'][0],'XV   /   12 June 1999',11.12)
+    head(16,'writing',parts['writing'][0],'XV   /   Writing the novels',11.85)
+    prose('writing',1,2,3,4,5,6,7)
+    end('The comparison uses a 29½-day lunar cycle and the proposed dates in the Timeline.')
+
+    head(17,'santafe',parts['santafe'][0],'XVI   /   12 June 1999',11.12)
     prose('santafe',1,2)
     santa_fe()
     prose('santafe',4,5,6,7)
     prose('santafe',8,pt=10.4,color=GRAY)
     end('The red point marks Mars on 12 June. The detail enlarges the area by the Moonmaid’s fingertips.')
 
-    head(17,'checks','Testing the assumptions','Appendix   /   Reading the numbers',11.52)
+    head(18,'checks','Testing the assumptions','Appendix   /   Reading the numbers',11.52)
     paragraph('The worksheet date is the starting label for a scene. For events before dawn, count the previous evening. In a chapter spanning several days we sometimes allow a range. Try an origin for the dark moon every three hours, then find the smallest whole-day movement, in either direction up to sixteen days, that would satisfy each date group.')
     h3('How much does the reading of a phase matter?')
     settings=[moon.analysis(chapters,*p) for p in moon.SETTINGS.values()]
@@ -489,7 +493,7 @@ def body():
     paragraph('The full register, individual phase codes, assumptions about the skies, program files and further comparisons accompany the browser edition.',pt=10.6,color=GRAY)
     end('The calculations use the supplied passage and stellar data. No book files are needed.')
 
-    head(18,'sources','Sources and acknowledgements','Reference   /   Westeros.org',11.02)
+    head(19,'sources','Sources and acknowledgements','Reference   /   Westeros.org',11.02)
     prose('sources',2,3)
     h3('The chronology')
     prose('sources',6)

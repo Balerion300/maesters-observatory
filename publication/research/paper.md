@@ -230,9 +230,25 @@ There is a test of the simplest version of the idea. Set the location and enter 
 
 The trouble starts before we ask how high Jaime’s Crown ought to be. Those dates put Jon at the pass near midsummer. At local midnight the Sun is less than 2° below the horizon. On night +98 all seven stars of the Stallion are already descending at sunset. These tests assume our stars, latitudes and intervals. Our 2067 sky also takes a turn of 172° about the pole. Enter that November date alone and Mars would be in a different part of the sky.
 
+## How did George keep track of the sky? {#writing}
+
+One possibility that occurred to us in the course of this project is that George may occasionally have drawn on what he could see in the night sky when he was writing. He needn’t have consulted an astronomical program, though several were available to him by the time he was writing *A Clash of Kings* and *A Storm of Swords*.
+
+Suppose George spent a week writing two or three chapters about a particular character, and a week or so passed for the character as well. A glance at the Moon might have served him well enough. But suppose six months went by before George got back to the character, for whom only a night had passed?
+
+There’s also the question of revision. George has [written about the difficulties of establishing the chronology](https://georgerrmartin.com/notablog/2011/05/19/talking-about-the-dance/) of the novels. Moving a chapter past another character’s chapter needn’t affect the Moon at all. But suppose a journey that originally took a fortnight came to take a week. How likely would any of us be to remember that we’d described the Moon at both ends of the journey?
+
+We were particularly struck by how well the lunar observations in *A Clash of Kings* and *A Storm of Swords* agree with one another. We could fit all thirteen groups of observations to a single lunar calendar by moving the proposed dates no more than two days apiece. Allowing ourselves the same latitude with *A Feast for Crows* and *A Dance with Dragons*, we could fit only ten of seventeen.
+
+Given the considerably longer and more complicated histories of the writing of those two books, we wonder whether the two things might be related. There are reasons to hesitate. *A Game of Thrones* gave us difficulties as well. We have only three groups of observations in *Feast*, and we found no appreciable improvement when we gave the two chapters in *Dance* we could most confidently trace back to the early drafts of *Feast* a lunar calendar of their own.
+
+We have too few observations of the positions of the stars in the later books to make the same comparison. George could have paid quite close attention to the night sky without ever having kept a calendar of the phases of the Moon. Our proposed dates may be wrong, we may have misunderstood a passage, or George may simply have wanted a full moon on a particular night.
+
+One evening sky in particular caught our attention. It was the sky over Santa Fe in the spring of 1999.
+
 ## The view from Santa Fe {#santafe}
 
-Suppose we close the program and step outside. On [12 June 1999](https://westeros.org/Citadel/SSM/Entry/Measuring_Time/), Martin answered a reader’s question about how the people of Westeros counted their years. What could someone have seen that evening from [Santa Fe, his home since 1979](https://georgerrmartin.com/notablog/2022/04/07/bayonne-goes-hollywood/)?
+On [12 June 1999](https://westeros.org/Citadel/SSM/Entry/Measuring_Time/), Martin answered a reader’s question about how the people of Westeros counted their years. What could someone have seen that evening from [Santa Fe, his home since 1979](https://georgerrmartin.com/notablog/2022/04/07/bayonne-goes-hollywood/)?
 
 At ten that evening, look a little west of south, about halfway up the sky. There, less than two degrees apart, were a red planet and a blue-white star. Mars and Spica. Place our drawing of the Moonmaid over those seven stars and **the Thief is in the Moonmaid**, just by her fingertips.
 

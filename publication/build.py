@@ -260,7 +260,7 @@ def essay(key,md,widgets,note=''):
     toc.extend(re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>',source))
     shorter={'sky':'Whose sky?', 'bearings':'Dating by the stars','moonmaid':'The Moonmaid','pursuit':'Seventeen days',
              'year':'Seven nights', 'choices':'Which year?', 'dorne':'Arianne’s crown', 'backwards':'Counting backwards',
-             'desktop':'Old planetariums', 'santafe':'Santa Fe in 1999', 'orbits':'Shared orbits','moon':'The lunar evidence','drafts':'Reordering the chapters','sources':'Sources and methods',
+             'desktop':'Old planetariums', 'writing':'How George might have worked', 'santafe':'Santa Fe in 1999', 'orbits':'Shared orbits','moon':'The lunar evidence','drafts':'Reordering the chapters','sources':'Sources and methods',
              'evidence':'Evidence and dates','calendar':'Lunar calculation','composition':'Draft witnesses',
              'directions':'The geometry','repeat':'Reproduction'}
     anchors=''.join(f'<a href="#{tag}">{shorter.get(tag,name)}</a>' for tag,name in toc)
