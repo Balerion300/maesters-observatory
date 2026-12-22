@@ -1,18 +1,18 @@
 ## Which stars belong to Westeros? {#sky}
 
-In *A Storm of Swords*, Jon Snow can remember the name Ygritte gave the Stallion well enough to wonder which name to use when he sees it again. The reader learns something quite precise. **Two people can agree about which stars make a figure and disagree about what the figure is.** We can draw two pictures and test whether the same points carry both. The books give us the two names. We chose the seven points in Hercules. [Jon III](register.html#r76) and [Jon VII](register.html#r98) are the passages to compare.
+What would a maester make of our night sky? For that matter, what would Ygritte make of it? In *A Storm of Swords* ([Jon III](register.html#r76) and [Jon VII](register.html#r98)) we learn that the stars Jon Snow knows as the Stallion are familiar to Ygritte as the Horned Lord. We wondered whether we could draw both figures using the same stars. We settled on seven in Hercules.
 
-That distinction runs through the whole reconstruction. Suppose that a maester looking out of his turret could see our stars. Start with the positions of 8,795 stars in the Observatory’s J2000 catalogue. Keep them fixed relative to one another. Give people in different parts of the world the freedom to connect them differently. Then try to account for the directions, changes of name and times of night in the books.
+We’ve long thought that if we could look up from Winterfell we’d recognise a good many of the stars. We’d have rather more trouble recognising the constellations. For the Observatory we took the positions of 8,795 stars from our own sky and tried to work out which of them might make up the figures George describes, bearing in mind where and when his characters see them.
 
-George R. R. Martin once [allowed that his world might be a little larger than ours](https://www.westeros.org/Citadel/SSM/Entry/1206). That tells us nothing about the identity of its stars. The shared sky is the premise of this experiment.
+George R. R. Martin once [allowed that his world might be a little larger than ours](https://www.westeros.org/Citadel/SSM/Entry/1206). Whether the stars are the same is another question. For the purposes of this exercise we’ve assumed they are.
 
 ### Three ways to draw a figure
 
-**Borrow an outline.** The seven principal stars of the Little Dipper make a serviceable Ice Dragon. Polaris already does the job that matters most, marking north. We have given it the conspicuous blue light described in the novels. That colour belongs to the illustration.
+**The Ice Dragon.** We hardly had to do anything to the Little Dipper. Its seven principal stars give us the dragon, with Polaris conveniently placed to serve as the eye and to guide travellers north. We did have to make it blue.
 
-**Turn it round.** Our Shadowcat looks out of Denebola, the star at the tail of Leo. The cat faces the other way and puts a forepaw on Nu Virginis. The Sword of the Morning crosses another boundary. Six stars in Orion supply most of the sword, with Cursa in Eridanus making one arm of its crossguard.
+**The Shadowcat and the Sword.** We turned Leo round. Denebola, at the tip of the lion’s tail, became the Shadowcat’s eye. One forepaw rests on Nu Virginis. For the Sword of the Morning we took six stars from Orion and borrowed Cursa from Eridanus for one end of the crossguard.
 
-**Make room for two.** Take the familiar seven stars of the Big Dipper for the Galley. Five other stars in Ursa Major and one in Leo Minor suffice for the Sow. The two drawings have no star in common. A modern constellation is an [area of the sky](https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx). A figure drawn by joining stars can fit within it, straddle its boundary or share it with another figure.
+**The Galley and the Sow.** There’s room in Ursa Major for most of two Westerosi constellations. We gave the Galley the seven stars of the Big Dipper. Five others, together with a sixth in Leo Minor, make up the Sow. The two have no stars in common. It helps to remember that astronomers now use “constellation” for an [area of the sky](https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx), however many figures one might draw in it.
 
 <!-- plates -->
 
@@ -20,25 +20,25 @@ Eleven patterns give us sixteen drawings, with 75 different stars and a possible
 
 ### Whose eye?
 
-In [*A Clash of Kings*, Bran V](register.html#r72), Osha tells Bran to use the blue eye of the rider. In [*A Storm of Swords*, Bran II](register.html#r73), Bran remembers her instruction as the eye of the dragon. It is tempting to assign the two readings to different traditions. The difficulty is that both lead back to Osha. We give visitors a choice of drawings. The point that carries the eye stays put.
+In [*A Clash of Kings*, Bran V](register.html#r72), Osha tells Bran to find the blue eye of the rider. In [*A Storm of Swords*, Bran II](register.html#r73), Bran remembers her telling him to look for the eye of the dragon. We’d have been inclined to put this down to a difference between the free folk and the people south of the Wall, except that in both instances Bran’s authority is Osha. We’ve illustrated both versions. The eye is Polaris either way.
 
-Elsewhere [Jon turns north from Queenscrown](register.html#r74), [Samwell remembers how the tail can guide him](register.html#r75), and [Davos takes his bearings at sea](register.html#r79). The recurrence matters. The landmark serves people on different journeys, including travellers heading in opposite directions. The same star is visible on so many nights that it tells us very little about the date.
+[Jon turns north from Queenscrown](register.html#r74), [Samwell remembers how the tail can guide him](register.html#r75), and [Davos takes his bearings at sea](register.html#r79). It’s a useful star for a traveller and of very little use to anyone trying to date the journey. At these latitudes Polaris is above the horizon every night of the year.
 
 ## Can the stars date a chapter? {#bearings}
 
-Consider the run from [Jon III](register.html#r76) to [Jon IV](register.html#r77) to [Jaime IV](register.html#r78) in *A Storm of Swords*. Jon remembers the names he and Ygritte compared. At dawn the Sword of the Morning hangs in the south. The very next published chapter gives Jaime the Crown overhead, with the Stallion, Swan and part of the Moonmaid in view. Later [Davos VI](register.html#r79) adds a Galley, a Lantern and the northern eye.
+We thought we might do rather better with three chapters in *A Storm of Swords*. In [Jon III](register.html#r76) Jon recalls comparing names for the stars with Ygritte. In [Jon IV](register.html#r77) he sees the Sword of the Morning in the south at dawn. In [Jaime IV](register.html#r78) the Crown is overhead and Jaime can see the Stallion, the Swan and part of the Moonmaid. Later, in [Davos VI](register.html#r79), we have the Galley, the Lantern and the blue eye.
 
-That seems a great deal of information. How much does it tell us about the interval between Jon’s dawn and Jaime’s night?
+On the chronology we’ve used, Jaime’s night comes **25 nights before** Jon’s dawn. Could we have worked that out from the stars?
 
-We took the dates from the [Timeline worksheet](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8) as one proposed ordering of events. For this trial we allowed seven nights between Jaime’s sky and his arrival at Harrenhal. Measured from the encounter in the Frostfangs, that puts Jaime’s sky on day +56, Jon’s dawn on +81 and Davos’s escape on +115. We tried each of 365 starting positions in the year, with the Moon and the wanderers left out. Every test used a level horizon.
+We took our dates from the [Timeline worksheet](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8), a chronology compiled by readers. Counting from Jon’s capture of Ygritte and allowing Jaime seven nights to reach Harrenhal gives us Jaime on night +56, Jon on +81 and Davos on +115. We tried 365 starting dates twice, once with long winter nights and once with ordinary seasons. We assumed a level horizon and considered only the stars.
 
 <!-- bearings -->
 
-With long nights, every one of the 36 starting positions that suited the Sword also suited Jaime and Davos. Move Jaime’s night anywhere from ten days earlier to ten days later. Do the same for Davos, independently. **All 441 pairs of changes leave the same 36 possibilities.** This agreement could not tell us which of those dates to choose.
+In winter any of the 36 starting dates that suited Jon suited Jaime and Davos as well. We could move Jaime’s night ten days either way and do the same, quite independently, for Davos. **All 441 combinations gave us the same 36 dates.** Jaime’s night could just as well have been fifteen or thirty-five nights before Jon’s dawn.
 
-Keep the ordinary orientation of Earth’s orbit in this first experiment and no pair of changes works. Our two trials keep the annual advance of the stars. One lets the Sun’s declination vary as on Earth. The other holds it at 20° south, giving the northern observers long nights. The latter is a device for exploring a magical season. It does not explain the origin of the seasons.
+For our long winter nights we kept the Sun 20° south of the celestial equator while the stars rose a little earlier each night as usual. When we let the hours of daylight vary as they do on Earth we couldn’t find a date that suited all three men. We make no attempt here to explain the seasons in Westeros.
 
-### A jewel we supplied
+### How high is overhead?
 
 At the assumed road latitude of 39° north, the highest star in the familiar seven-star arc of Corona Borealis reaches 82.4°. We can get almost exactly to the zenith by adding Mu Coronae Borealis as a high jewel. That success owes a good deal to our choice of star and latitude. Even the requirement that the jewel pass directly overhead is ours. In *The Sworn Sword*, Dunk’s glimpse of a Crown partly lost in smoke in the west belongs to a different generation, place and hour.
 
@@ -46,25 +46,25 @@ At the assumed road latitude of 39° north, the highest star in the familiar sev
 
 ## The Thief and the Moonmaid {#moonmaid}
 
-The most useful constraint on our Moonmaid comes from two scenes hundreds of leagues apart. [Ygritte associates the Thief with the Moonmaid](register.html#r76) on the night Jon took her captive. In [*A Feast for Crows*, The Queenmaker](register.html#r60), the Moon crowns the Moonmaid above Shandystone. A convincing choice must bring both a wandering light and the Moon near the same figure.
+Two scenes set hundreds of leagues apart helped us decide where to look for the Moonmaid. [Ygritte later tells Jon that the Thief was in the Moonmaid](register.html#r76) the night he took her captive. In [*A Feast for Crows*, The Queenmaker](register.html#r60), the Moon crowns the Moonmaid above Shandystone. We needed a constellation that both the Moon and a planet could visit.
 
 That is how Virgo came into the picture. Spica marks the fingertips. Minelauva marks the hair. The region lies close enough to the apparent path of the Sun for the Moon and planets to visit it. There is a lovely earthly comparison in [NASA’s photograph of Mars, Spica and the eclipsed Moon in April 2014](https://science.nasa.gov/image-article/apod-2014-april-16-spica-mars-and-eclipsed-moon/).
 
-We read the seven wanderers as seven planets, counting the Sun and the Moon separately. The red wanderer sacred to the Smith serves as our Thief. Mars is our analogue. We leave the other six unnamed in the sky. One difficulty with this reading is visibility. On Earth [Neptune needs optical aid and Uranus is difficult to see](https://science.nasa.gov/neptune/neptune-facts/). And when [Samwell looks north from the *Blackbird*](register.html#r80), it matters whether his description places the Thief in the north as well. Our first model puts it to the south. The working chronology brings it just north of west.
+We’ve assumed that the seven wanderers are seven planets in addition to the Sun and Moon. We’ve taken the Thief to be the red wanderer sacred to the Smith and identified him with Mars. We’ve left the other six unnamed. There’s an obvious difficulty with our interpretation. On Earth [Neptune needs optical aid and Uranus is difficult to see](https://science.nasa.gov/neptune/neptune-facts/). There’s another if, when [Samwell looks north from the *Blackbird*](register.html#r80), we understand him to be looking towards the Thief. In the sky we’ve adopted for the Observatory, Mars is only a little north of west.
 
 ### What the picture at Shandystone can prove
 
-The story view was composed to show the Moon crowning the figure. We chose both a point above the hair and a lunar path that reaches it. Could changing the date alone put the Moon there on the **separate, shared orbit** of the earlier chronology experiment?
+At Shandystone we knew just where we wanted the Moon when we drew the Moonmaid. We arranged the view accordingly. Could we get the same effect simply by choosing another night in our first model of the Moon’s orbit?
 
-The closest that orbit ever comes to the chosen point is 8.68°. With a different plane and a single change of starting longitude throughout the experiment, model day 279 at about 02:55 reproduces the direction of the Moon and the orientation of the stars in the picture. The Moon is now 48% lit, against nearly 98% in the illustration. Jaime still lacks his crescent. We shall return to Dorne with a different question about what someone looking up from the ruins might see.
+We couldn’t. The Moon never came closer than 8.68° to the point we’d picked above her hair. Changing the orientation of its orbit and its starting position gave us much the same view at 02:55 on day 279 of that experiment, except that the Moon was 48% lit instead of nearly 98%. We’ll come back to just what Arianne might have meant by “crowned”.
 
 [Calculate the angular limit](sky.py) · [See the Moonmaid in the guide](../../dome/guide/index.html#moonmaid)
 
-## A sky for seven nights {#year}
+## Seven nights in Westeros {#year}
 
-Put the [capture of Ygritte](register.html#r48) on the evening of **11 September 299**. At seven o’clock the Moon is climbing over Skirling Pass. By nine the red Thief and all seven stars of the Moonmaid stand clear of the mountains. Eighty-one evenings later, wait for the first light of dawn north of the Wall. The white hilt of the Sword of the Morning hangs within a quarter of a degree of due south.
+For the Observatory we wanted to follow the Moon and the wanderers from night to night. The compilers of the Timeline put the [capture of Ygritte](register.html#r48) on **11 September 299**. At seven that evening the Moon is climbing over Skirling Pass. By nine the Thief and all seven stars of the Moonmaid have cleared the mountains. Eighty-one nights later, at dawn, the hilt of the Sword of the Morning is within a quarter of a degree of due south.
 
-To make that sky we borrowed the positions of the Sun, the Moon and seven planets at midnight UT on **12 October 2035**. We turned the nine bodies together through 146° toward decreasing right ascension about the north pole. We left the stars where they were. From then on the same turn applies at every instant. If we want a crescent for Jaime or a half moon for Davos, we have to take our chances with the Moon we have.
+Where did we get the sky for 11 September 299? We borrowed the positions of the Sun, Moon and planets from **12 October 2035** at midnight Universal Time. To get the stars we wanted at the right hours we shifted the whole solar system 146° west about the celestial pole, leaving the stars in place. We applied the same shift every night. Having done so, we couldn’t give Jaime a thinner crescent without changing everyone else’s sky as well.
 
 | Night | Lookout and local solar time | What we see |
 | --- | --- | --- |
@@ -76,59 +76,59 @@ To make that sky we borrowed the positions of the Sun, the Moon and seven planet
 | [+158](../../dome/index.html#queenmaker) | Shandystone, 03:02 | A bright Moon is up. Both head stars are below the horizon. |
 | [+193](../../dome/index.html#sam) | The *Blackbird*, 21:15 | The Thief shines 12° north of west beside the sail. |
 
-We count the night by the evening on which it begins. Jon sees the Sword on leaving the cave. The climb and his midnight on top of the Wall come later. Sam’s night is an example within a voyage. These are our latitudes, our horizons and a reader’s chronology. A chapter title supplies none of those numbers.
+We date each night by the evening on which it begins. Jon sees the Sword on leaving the cave, well before he climbs the Wall. We’ve picked one night during Sam’s voyage to illustrate his view. The dates and the latitudes are estimates.
 
-### Which witness helps most?
+### Which observations narrow the choice?
 
-For a check we left the Moon and planets out. On each of the 366 starting dates in 2000, try each whole degree of rotation. The Sword at dawn leaves 6,188 of 131,760 combinations. The Crown overhead in darkness leaves 2,325. Insist that the Stallion be climbing as the stars come out and **1,771 remain, spread over 109 dates**. Davos’s stars work in every one.
+We tried each day of the leap year 2000 and all 360 whole degrees of rotation. Of 131,760 possible combinations, 6,188 put the Sword in the south at dawn. Of these, 2,325 also put the Crown overhead after dark. Requiring the Stallion to be rising at dusk left **1,771 combinations on 109 dates**. In every one of them Davos could see his stars.
 
-The order matters. Ask about the Crown last, and Jaime eliminates just 64 of 1,835 possibilities. Leave out the Stallion instead and we have 2,325 to choose from. Leave out the Sword and we have 14,710. Jon’s two observations do most of the work.
+Much depends on the Sword. Without it we’d have 14,710 possibilities. Without the Stallion we’d have 2,325. Without the Crown we’d have 1,835, only 64 more than we had with it. For all the detail in Jaime’s description, it’s Jon who gives us the best indication of the time of year.
 
-Now try Jaime on 6, 7 and 8 November, seven, six and five nights before his [arrival at Harrenhal](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A232:I232). All 29 stars clear the roadside trees each time. The Moon goes from **38% lit to 48% to 58%**. The first is nearest to a crescent, though outside our narrow band. By the third night the Moon is gibbous. Here the Moon can distinguish evenings that the stars leave open.
+The Moon is another matter. We tried Jaime’s view on 6, 7 and 8 November, seven, six and five nights before his [arrival at Harrenhal](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A232:I232). All 29 stars clear the trees on all three nights. The Moon is **38%, 48% and 58%** lit respectively. Even the first crescent is rather broad for our liking. By the third night the Moon is gibbous.
 
-## A year to suit the books? {#choices}
+## Could we find a year that fits? {#choices}
 
-We tried **73,049 starting midnights** from 1900 through 2099. We chose the range. Nothing in the story points to those centuries. A year below stands for a particular arrangement of moving lights. It carries no implication about when George R. R. Martin wrote a chapter.
+We very much doubt that George sat down with a planetarium program and kept track of the sky day by day as he wrote the books. But we thought it might be fun to try it ourselves. If the stars of Westeros are our stars, is there a year in which almost everything the characters describe falls into place? We tried **73,049 starting dates** from 1900 through 2099. We allowed ourselves one turn of the solar system against the stars at the outset.
 
-| Reference midnight | Turn | Four scenes | Fixed dates | Within one night | Within two |
+| Starting date on Earth | Turn | Star scenes matched | Dates unchanged | Within one night | Within two |
 | --- | --- | --- | --- | --- | --- |
 | 26 Sept 1956 | −139° | 4 | 12 | 16 | 17 |
 | 21 Oct 1988 | −159° | 4 | 13 | 14 | 18 |
 | 12 Oct 2035 | −146° | 4 | 11 | 15 | 17 |
 | 15 Nov 2067 | −172° | 4 | 15 | 21 | 24 |
-| 13 Feb 2068 | −172° | 0 | 12 | 15 | 20 |
+| 13 Feb 2068 (Arianne) | −172° | 0 | 12 | 15 | 20 |
 
-The last three columns count how many of [37 lunar groups](#moon) come within their phase windows. Each group can move independently by the stated allowance. Moving the two linked Sansa readings together counts once. These are upper limits on agreement. We have yet to make the horses travel, send the ravens and fit the stars on any altered nights.
+Each date stands for the night Jon captured Ygritte. We checked the Sword, Crown, Stallion and Davos’s stars. The last three columns show how many of the [37 lunar groups](#moon) fit if we keep the proposed dates or move each by a night or two either way. We haven’t checked whether all the journeys would still be possible. The last row shows what happens if we start with Arianne in Dorne and work backwards.
 
-The Observatory uses 2035. We liked its combination of Sansa’s thin Moon, the capture, a dark night at the Fist and the Sword almost due south. The night of [Jon’s last fire with Qhorin](register.html#r49) fares badly. Two hours after sunset on +16 the Moon is only 12% lit and below the horizon. Davos gets 34% illumination. A scene can look persuasive even when it misses a detail.
+We chose 2035 for the Observatory because it gave us Sansa’s thin crescent, a bright Moon at Skirling Pass, a dark night at the Fist and the Sword almost due south. At [Jon’s last fire with Qhorin](register.html#r49), however, the Moon is only 12% lit and has set by two hours after sunset.
 
-### The case for 2067
+### Why 2067?
 
-Keep all four star scenes, Mars inside the Moonmaid and a bright rising Moon at capture. Define bright as 60% lit and the best lunar result is **13 of 37**, on 21 October 1988. Lower that threshold to 55% and 15 November 2067 gives **15 of 37**. In the latter sky at 18:30 the Moon is climbing, 58% illuminated. Jaime gets a 29% crescent. At Davos’s hour the Moon is likewise 29% lit, well short of half. A phase close enough to fall inside a window at midnight need not look right at the hour of the scene.
+If we want the Thief in the Moonmaid, all four star scenes and a rising Moon at least 55% lit when Jon captures Ygritte, **15 November 2067** does particularly well. The Moon is 58% lit at 18:30. We could account for **15 of the 37** lunar groups, or **24** within two nights. Insist on 60% at the capture and 1988 does best, with 13 on the proposed dates. In 2067 Jaime gets a 29% crescent, but Davos gets 29% as well, when we’d expected a half moon.
 
-Dropping any one of the four star tests does nothing to improve the 15. Even dropping every test of the stars and planets gives a maximum of **18 of 37** for unaltered dates. And the Stallion in 2067 is just reaching its highest point. Require all seven stars to be higher half an hour later and a different example, 6 October 1909, leads with 14.
+Do we think George set his computer to November 2067? We’d be very surprised if he did. For one thing, without our 172° turn Mars would be in quite the wrong part of the sky. Even leaving the stars and planets out of it, the best we can do for the Moon on the proposed dates is **18 out of 37**.
 
-The 1956 example earns its place for another reason. It gives [Jon a glimpse of Mars through the trees](register.html#r82) on +230 with the Sun 9° down. But the Moon is full and above the horizon. Sansa’s Moon becomes 94% lit. Among the 1,438 evening fits in our first search, none puts Mars within 45° of north for Sam in the first three hours after sunset. His glance at the sky allows some latitude. A compass bearing would allow rather less.
+Starting in September 1956 gives [Jon a glimpse of Mars through the trees](register.html#r82) on night +230, but the Moon is full and Sansa’s earlier crescent is 94% lit. Sam gave us more trouble. Of the 1,438 skies that let Jon see Mars in the Moonmaid, none put it within 45° of north in the first three hours after sunset on the nights we tried for Sam.
 
-## Start with Arianne {#dorne}
+## What did Arianne see? {#dorne}
 
-What if the Moon need only stand above the stars that mark the Moonmaid’s head? The word “crowned” suggests a relation that an observer could recognise. Arianne has never seen our drawing. [Porrima and Minelauva](register.html#drawings), the eye and the hair, are almost 6° apart. We can use that distance as a scale.
+We’d been rather literal about the Moon crowning the Moonmaid. Wouldn’t the Moon anywhere a little above her head do as well? For comparison, the stars we chose for her eye and hair, [Porrima and Minelauva](register.html#drawings), are about 6° apart.
 
-[Row 324](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A324:I324) gives the day Myrcella is hurt. We put the departure on the preceding night, +158, and allow three hours before sunrise for part of the ride. The chapter gives no precise departure time. In all 1,439 settings that passed the four star tests and put Mars in the Moonmaid at the reference midnight, even our old point over the hair remains at least 9.7° below the horizon at that hour.
+[Row 324](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A324:I324) of the Timeline gives the day Myrcella is hurt. We put Arianne’s departure on the preceding night, +158, and allowed three hours for riding before sunrise. We had 1,439 skies that matched all four star scenes and put Mars in the Moonmaid at midnight on the night of the capture (one fewer if we required Jon to see them that evening). In all of them the point we’d picked just above the Moonmaid’s hair was still at least 9.7° below the horizon when we wanted Arianne to leave.
 
 <!-- headstars -->
 
-In the 2067 sky, wait eight nights and let the riders leave later. On +166, at 04:33, the Moon is some 5° almost directly above Minelauva. Only three of the seven stars have risen. There is about an hour until sunrise. On +220 the Moon stands 10° above Porrima with the whole figure in view. On +248, at 02:15, it stands **3.8° above Minelauva, less than 0.3° to one side**. There are still three hours to sunrise.
+How long would Arianne have to wait? In our 2067 example, eight nights later, at 04:33, the Moon is about 5° above Minelauva. Only three of the seven stars have risen and there’s barely an hour until sunrise. On night +220 all seven are visible, with the Moon 10° above Porrima. On **night +248**, at 02:15, the Moon is **3.8° above Minelauva** and less than 0.3° to one side. There are still three hours until sunrise.
 
-That last sky would make a lovely illustration. The story pays for it. The evening is now 17 May. On the worksheet, [Cersei V](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A347:I347) already brings news of Sylva Santagar’s betrothal on 22 March. [The Princess in the Tower](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A374:I374) connects the match with the aftermath of the adventure. Shifting only the Dornish departure into May would put the consequence before its cause.
+Unfortunately, by then Cersei has already heard of a betrothal brought about by the very expedition Arianne is about to undertake. Night +248 is 17 May. The Timeline puts [Cersei V](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A347:I347), with its news of Sylva Santagar’s betrothal, on 22 March. [The Princess in the Tower](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A374:I374) tells us how the match came about.
 
-### A smaller price in March
+### Could Arianne have left in March?
 
-Start instead on 22 November 1956 and turn the orbits 161° westward. This is a different 1956 sky from the one in the table. On the night beginning **12 March**, +182, Porrima is 12° up at 02:21, with the Moon 5° above it and less than 2° to the side. Four stars clear a level horizon. An hour later all seven are up. That leaves about two hours before sunrise. The cost comes at Castle Black. All seven stars of the Stallion are descending at our adopted twilight.
+We tried another starting date in 1956, 22 November this time, with a turn of 161° west. On the night beginning **12 March**, +182, Porrima is 12° up at 02:21 and the Moon is 5° above it, less than 2° to one side. Four stars are above the horizon. An hour later all seven are up, with two hours to go until sunrise. The difficulty with this version is back at Castle Black. By dusk the Stallion is already descending.
 
 ## Counting backwards from the crown {#backwards}
 
-Suppose the beautiful alignment on +248 really does fix the hour. Set the night of **16 February** to that sky and count backwards by the worksheet’s 158 nights. The Earth midnight we must use for the capture moves from 15 November 2067 to **13 February 2068**. We keep the 172° turn. Every other observation follows the same clock.
+We could, of course, start with Arianne. The view we liked best came **90 nights too late**, on night +248 instead of +158. To give her that view on **16 February** without altering the interval between her departure and Jon’s capture of Ygritte, we had to start the whole calculation 90 days later, on **13 February 2068** instead of 15 November 2067. We kept the 172° turn. What did that do to the other scenes?
 
 | Witness | Start with Jon | Start with Arianne |
 | --- | --- | --- |
@@ -140,7 +140,7 @@ Suppose the beautiful alignment on +248 really does fix the hour. Set the night 
 | Sam | Mars north of west | Mars below the horizon in the test window |
 | Bran | Days growing longer | Days growing shorter |
 
-The Sword is a near miss. A little earlier in the morning it does point south. There is little a change of hour can do for Jaime. The star reaches the zenith in broad daylight. Even allowing every whole degree of rotation at this new start gives no solution for the four stellar scenes together.
+The Sword points south a little earlier in the morning than we’d expected. Jaime’s Crown is another matter. Our extra jewel passes overhead in broad daylight. We tried all 360 whole degrees of rotation with this starting date and couldn’t get the four scenes to agree.
 
 Keep Arianne fixed and move the earlier scenes as a group. Within a year either way, all four star scenes and Mars in the Moonmaid agree for eleven possible starts, **90 to 100 nights earlier**. Add a rising Moon at least half lit at the capture and only the 90-night change survives. We arrive back at 15 November 2067. That accounts for the earlier scenes by making the gap to Dorne 248 nights long. It leaves us to find room for three extra months in the story.
 
@@ -148,7 +148,7 @@ Keep Arianne fixed and move the earlier scenes as a group. Within a year either 
 
 In [*Dance*, Bran I](register.html#r99) and [Bran III](register.html#r100), the days grow shorter. Compare the day lengths a fortnight before and after the worksheet labels of +160 and +197 at 65° north. In **all 1,771** matches in our one-year star test they grow longer across both intervals. In the 2035 example daylight increases from 11.9 hours on +160 to 16.1 on +197. Counting from Arianne gives 19.0 and 14.9 hours instead.
 
-Bran III spans weeks. We cannot put a date to the sentence within it. What makes this such a useful check is that it asks about the direction of change. We can leave every reference to the Moon aside and still have a problem with the seasons.
+Bran III covers several weeks, so we can’t date the observation precisely. We do know which way the length of the day ought to be changing. Even if we disregard the Moon altogether, we still have to account for Bran.
 
 ## Seventeen days in the Frostfangs {#pursuit}
 
@@ -156,45 +156,45 @@ How long after meeting Ygritte did Jon kill Qhorin Halfhand? The [relevant rows 
 
 <!-- pursuit -->
 
-One apparent difficulty with these chapters has already fallen away. [Sansa IV](register.html#r47) gives us a thin crescent. Jon VI gives us a bright, rising Moon. The novels specify neither a nearly full disc for Jon nor an interval of four days between the two views. The worksheet labels here are eight days apart, 3 and 11 September.
+We’d wondered how Sansa could see a thin crescent in [Sansa IV](register.html#r47) and Jon a bright rising Moon only four days later in *Jon VI*. On checking, we found the Timeline puts these scenes **eight** days apart, on 3 and 11 September. Nor does a bright Moon have to be nearly full.
 
 The four dates divide 51 days into three equal parts. The cells contain dates entered as values. For the fight, the explanation in H198 is simply “Many days have passed.” The reference to two weeks in I209 sits beside the **subsequent** journey to Mance, with the endpoints unspecified. Equal spacing suggests interpolation. We have no note from the compilers establishing how they chose it. An [earlier reconstruction by SerMountainGoat](https://www.sermountaingoat.co.uk/timeline/info/timeline_asoiaf.txt) assigns twelve days to the first interval.
 
-The books give us an order of events and some unusually useful joins. After the climb and the capture comes a dawn release. Qhorin’s reference to that morning allows Jon’s dream later the same day. An overnight ride leads to Dalbridge and the horn. Ebben leaves at moonrise. The loss of the mare, Stonesnake’s parting and further nights alone have to fit before the last fire. Jon’s recollection in *A Storm of Swords*, Jon II, ties Qhorin’s orders to the night before he died. See also *A Clash of Kings*, [Jon VI](register.html#r48), [VII](register.html#r91) and [VIII](register.html#r49).
+How much time do we actually need? Jon frees Ygritte at dawn and could have his dream later that day, judging by Qhorin’s reference to that morning. They ride through the night. We have to allow for Dalbridge, the horn, Ebben’s departure at moonrise, the loss of the mare, Stonesnake’s parting and the nights Jon and Qhorin spend alone. Jon’s recollection in *A Storm of Swords*, Jon II, puts Qhorin’s orders on the night before he died. See *A Clash of Kings*, [Jon VI](register.html#r48), [VII](register.html#r91) and [VIII](register.html#r49).
 
-### An alternative that keeps the rest of the journey
+### Could they have done it in eleven days?
 
-Move the climb two nights later, to **13 September**, and the duel four days earlier, to **24 September**. That puts eleven days between the two dates. Count to the last fire on the evening of the 23rd and the interval is ten nights from the start of the climb, nine days from the date of the release. Actual capture could fall after midnight. The later dates for Mance and the Fist stay where they were.
+We wanted to see whether we could improve the fit for the Moon without changing the later dates for Mance and the Fist. We moved the climb two nights later, to **13 September**, and the duel four days earlier, to **24 September**. That gives us eleven days. Jon and Qhorin’s last fire on the evening of the 23rd comes ten nights after the climb began and nine days after Jon released Ygritte.
 
-In the autumn experiment, a rising bright Moon, the Thief and all seven stars of the Moonmaid can share the dark sky at 66° north between 20:52 and 21:52 on the 13th. At 21:00 the Moon is 90% lit and just 5.4° up. Two hours later it is still 5.1° up. The 14th and 15th also work. The 13th leaves more time for the pursuit. On this particular autumn track the 11th fails even with a level horizon.
+For this experiment we went back to an earlier model of an autumn sky. At 66° north on 13 September, Jon could see the rising Moon, the Thief and all seven stars of the Moonmaid together between 20:52 and 21:52. At nine the Moon is 90% lit and only 5.4° above the horizon. The 14th and 15th would do as well, but leave less time for the pursuit. In this model the 11th won’t do, even with a level horizon.
 
-There is a price to pay. On the 16th, when we have Ebben leaving, the Moon crosses a level horizon about 28 minutes before sunset. At the final fire it is already about 5° up and climbing at sunset. It is nearly half lit when we put the riders on their way. If the scene requires the disc to cross the horizon after dark, this version has a problem. The books give us no measured height for the ridge.
+The difficulty is Ebben’s departure at moonrise. On the 16th the Moon rises about 28 minutes before sunset. On the night of the last fire it’s already 5° above the horizon at sunset. A ridge could delay the first sight of the Moon, but we have no way of knowing by how much.
 
-**Seventeen days can also work elsewhere.** A second trial changes the orbit and gives 22 September to 9 October. To keep the 15 October arrival, the hound’s attack on Ghost six days earlier now has to happen on the very first night with Rattleshirt. [*Storm*, Jon I](register.html#r69) makes that an expensive choice. We prefer the eleven-day interval as a working reconstruction. The exercise does not fix a unique date.
+We could also get **seventeen days** by changing the orbit and putting the pursuit between 22 September and 9 October. To reach Mance on 15 October, the hound would have to attack Ghost on Jon’s first night with Rattleshirt, six days before their arrival. Given what we read in [*Storm*, Jon I](register.html#r69), we prefer the eleven days. We wouldn’t insist on them.
 
-These date labels use the online Timeline’s calendar. The Observatory’s earlier paired views place Jon’s two observations 61 model days apart. In the autumn trial the evenings of 13 September and 1 December are 79 nights apart. The stellar year keeps 11 September and the full 81 nights to that same December evening. Dawn follows on 2 December. [Reproduce the two autumn trials](sky.py).
+We’ve tried three different intervals between Jon’s capture of Ygritte and the night before he sees the Sword at dawn on 2 December. Our earliest reconstruction allowed 61 nights. The September dates we’ve just tried give us 79 nights from 13 September to 1 December. The Observatory follows the Timeline here, starting on 11 September, **81 nights** before 1 December. [Reproduce the two autumn trials](sky.py).
 
 ## Do the later books agree less often? {#moon}
 
-First decide what the passage tells us. Moonlight on a face seldom fixes the phase. A promised meeting at the full moon need not take place on the night described. An observation before dawn usually belongs to the evening **before** the date assigned to a chapter. Those distinctions remove quite a few apparent contradictions.
+How much can we tell about the Moon from a description of moonlight on someone’s face? Very little, as a rule. A promise to meet at the full moon tells us when two people intend to meet, but seldom what the Moon looks like as they make their arrangements. We also had to remember to count a sighting before dawn with the previous evening.
 
 The [passage register](register.html) gives 99 short notes on the five novels. Some concern navigation, recollections, comparison or weather. We took 38 lunar readings into the calculation. Two concern the same sequence in [Sansa IV](register.html#r15) in *A Clash of Kings*. The report from two nights earlier and the [later view from the roof](register.html#r47) have to move together. That leaves **37 date groups**.
 
-For each book, slide a repeating lunar calendar past the proposed dates and look for the best agreement. A full moon gets a window of about four days. A half moon can usually be either quarter. Where the time of night favours one quarter, we can insist on that reading or relax it. The table lets you change these decisions.
+For each book we tried a lunar month of 29½ days, varying the date of the new moon to see how many passages we could account for. We allowed about four days for a full moon. A half moon could be waxing or waning, though the hour sometimes tells us which. The table shows what happens if we relax these assumptions.
 
 <!-- fit -->
 
-**The most coherent run is from *A Clash of Kings* into *A Storm of Swords*.** On a 29½-day cycle the seven *Clash* groups can all be brought within one day, the six *Storm* groups within two. With one lunar calendar for both books the least combined movement is eight days. Giving each book its own starting point also costs eight. Fit *Clash* alone and the tied best calendars already accommodate four or five of the six *Storm* groups without moving them.
+**The closest agreement was between *A Clash of Kings* and *A Storm of Swords*.** Taken separately, all seven dates in *Clash* fit within a day and all six in *Storm* within two. We then added up the number of days we’d had to move each date, counting a day earlier and a day later as two days’ adjustment. The smallest total was eight days. To our surprise, we got the same total using a single lunar calendar for both books.
 
-*Dance* is harder. On the same test, the smallest total movement is 48 days across 14 groups. Leave any single group out and the remaining thirteen still cost at least 38 days. In *Feast*, removing [Cat of the Canals](register.html#r34) leaves two groups that agree without any move. With so little evidence, one reading can change our impression of an entire book.
+For *A Dance with Dragons* we had to move fourteen dates a total of 48 days. No single passage accounts for the difficulty. Leave out any one and the other thirteen still require at least 38 days’ adjustment. We’d hesitate to draw much of a conclusion about *A Feast for Crows*. Leave out [Cat of the Canals](register.html#r34) and the two remaining dates agree without any adjustment at all.
 
-That makes a steady decline from book to book a poor description. *A Game of Thrones* is harder to fit than either of the next two books. Nor are these observations an independent check on the author. The [workbook includes a lunar worksheet](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=11#gid=11). Some proposed dates may already reflect what the Moon was doing. We are measuring the agreement between **these readings, these dates and a chosen lunar cycle**.
+It would be a mistake to say that George grew steadily less careful about the Moon. *A Game of Thrones* gave us more trouble than either *Clash* or *Storm*. There’s another consideration. The [workbook includes a lunar worksheet](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=11#gid=11). If the compilers used the Moon to date a chapter, we can hardly cite the agreement of the Moon with that date as independent evidence of George’s care.
 
 ## What changed when Feast became two books? {#drafts}
 
 There is a particularly suggestive sequence in *A Dance with Dragons*. Reek goes out into the yard at the Dreadfort. Two chapters later Tyrion is awake on the *Shy Maid*. Two chapters after that Daenerys takes Xaro out onto the terrace. **Each sees a full moon.** In published order the Timeline labels are [20 February](register.html#r50), [17 March](register.html#r28) and [25 February](register.html#r29). Tyrion sees his Moon before dawn, so we count it with the evening of 16 March.
 
-The order of two of those scenes changed during composition. Moving one chapter past another viewpoint can leave the interval within the story untouched. The following page numbers come from a reader’s indexes of the Cushing drafts. They identify predecessors of published chapters. They do not establish when the sentences describing the Moon were written.
+Had George originally intended the three scenes to take place on the same night? We know that two of the chapters changed places. The table gives the page numbers of their predecessors in a reader’s indexes of the drafts at the Cushing Library. We don’t yet know whether either passage mentioned the Moon at that stage.
 
 | Partial manuscript | Earlier in the draft | Later in the draft | Entries between |
 | --- | --- | --- | --- |
@@ -202,37 +202,37 @@ The order of two of those scenes changed during composition. Moving one chapter 
 | [January 2004](https://docs.google.com/spreadsheets/d/e/2PACX-1vSQJj1MMr--OsVmCUiIEyWV7jwoBDnFTbA5-1sVbDcZTjUYmKmmuN0ruPApPUEdo98EglqhiKHKRNYJ/pubhtml?gid=1917198264&single=true) | Daenerys, p. 720 | Tyrion, p. 791 | Two |
 | [June 2004](https://docs.google.com/spreadsheets/d/e/2PACX-1vSQJj1MMr--OsVmCUiIEyWV7jwoBDnFTbA5-1sVbDcZTjUYmKmmuN0ruPApPUEdo98EglqhiKHKRNYJ/pubhtml?gid=0&single=true) | Daenerys, p. 656 | Tyrion, p. 816 | Six |
 
-Both scenes were therefore represented before the division of *Feast*. The assigned evenings are nineteen days apart, too far apart for one full moon and too close for successive ones. With our fairly broad definition of full, at least seven days of combined movement would bring the two into agreement. A comparison pair with evidence of later work, Reek I and the Epilogue, also costs seven days.
+Tyrion IV and Daenerys III were both represented in the drafts before George divided *Feast*. On the proposed chronology their full moons are nineteen nights apart, too far apart for the same full moon and too close for successive ones. We’d have to move the two dates a total of at least seven days to reconcile them. We got the same figure for two chapters on which there’s evidence of later work, Reek I and the Epilogue.
 
 ### Does an earlier calendar help?
 
-Let Tyrion IV and Daenerys III share a separate lunar calendar from the other twelve groups in *Dance*. The two cost seven days, the rest 41. **Seven plus 41 is still 48.** One extra date can stay unchanged if that is the aim, but the largest required move is still eight days. With more generous phase windows the separate calendar saves three days. This is a small and sensitive effect.
+We wondered if George had been working to a different calendar when he wrote the earlier chapters. Giving Tyrion IV and Daenerys III a lunar calendar of their own made no difference to the total. The pair still required seven days’ adjustment and the rest another 41. We could leave one more date unchanged, but the largest adjustment was still eight days. With more generous phase allowances we saved three days.
 
-[The Wayward Bride](register.html#r38) is a possible third early witness. A [May 2005 convention report](https://www.westeros.org/Citadel/SSM/Entry/1332) mentions an Asha chapter. It supplies neither the setting nor the phase. At the other end, [Martin discussed Theon’s place in the plan in 2004](https://www.westeros.org/Citadel/SSM/Entry/1252) and [reported work on the epilogue in June 2010](https://georgerrmartin.com/notablog/2010/06/16/stuff-and-nonsense-2/). Work on a viewpoint and work on a particular sentence are different kinds of evidence. The [methods appendix](methods.html#composition) identifies all fourteen groups and records which chapters remain unassigned.
+[The Wayward Bride](register.html#r38) may give us a third early chapter. A [May 2005 convention report](https://www.westeros.org/Citadel/SSM/Entry/1332) mentions an Asha chapter without identifying the scene. We also know that [George discussed Theon’s place in the plan in 2004](https://www.westeros.org/Citadel/SSM/Entry/1252) and [reported work on the epilogue in June 2010](https://georgerrmartin.com/notablog/2010/06/16/stuff-and-nonsense-2/). These reports don’t tell us when he wrote a particular sentence. The [methods appendix](methods.html#composition) lists all fourteen groups.
 
 ### What would decide it?
 
-Martin described [repeated changes in chapter order in July 1999](https://www.westeros.org/Citadel/SSM/Entry/Chronology), while writing the very stretch of the series that fits best here. His [account of the split and the Meereenese knot](https://georgerrmartin.com/notablog/2011/05/19/talking-about-the-dance/) explains how chronology and point of view complicated the later work. An image could have survived after the interval between two scenes changed. A reader’s proposed dates could also have separated scenes meant to be contemporary. The resemblance could be coincidental.
+In July 1999, while writing *A Storm of Swords*, George [described how often he changed the order of chapters](https://www.westeros.org/Citadel/SSM/Entry/Chronology). His [account of the split and the Meereenese knot](https://georgerrmartin.com/notablog/2011/05/19/talking-about-the-dance/) gives some idea of the difficulties he faced later on. A description of the Moon might have survived a change in the interval between two scenes. Or the compilers of the Timeline may have put two scenes weeks apart that George meant to take place on the same night.
 
 The best next comparison is very specific. In the October 2003 partial, check the opening of the *Shy Maid* chapter on p. 583 and the terrace scene in the following chapter, pp. 608–633. Then compare both passages with the later partials and with print. The [Cushing catalogue](https://findingaids.library.tamu.edu/index.php/informationobject/browse?levels=235&media=print&page=61&repos=478&sf_culture=es&sort=relevance&sortDir=desc&topLod=0) places these pages in box 104, folder 4, reference US TxAM-C C000004-S0001-B0104-F0004. We consulted the indexes and catalogue. The manuscript pages remain to be checked.
 
-A phase altered when the interval changed would be much better evidence of deliberate timekeeping than two chapters sitting next to one another. Until then, the strongest case for close attention lies in the recurring names, traditions and uses of the stars. How closely Martin followed a calendar, or whether he ever consulted a star chart, remains open.
+What we’d particularly like to find is an instance in which George changed the phase of the Moon when he changed the number of days between two scenes. That would tell us rather more about how he kept track of time than the order in which the chapters appear.
 
 ## A planetarium on the desk {#desktop}
 
-Could a novelist in the late 1990s have watched Mars move among the stars on a home computer? One could have done it with two fingers. The [manual for Mark Haney’s SkyGlobe 3.5](https://www.abandonwaredos.com/docawd.php?idg=3796&sf=skyglobemanual.txt&sg=Skyglobe+3.5&st=manual) dates from 1992. On a DOS computer, Shift and R together advanced the display one sidereal day at a time. The stars stayed nearly still on the screen. The planets drifted past them.
+Had George wanted to check the sky on a particular date while writing *A Clash of Kings* or *A Storm of Swords*, how easily could he have done so? Quite easily, it turns out. The [manual for Mark Haney’s SkyGlobe 3.5](https://www.abandonwaredos.com/docawd.php?idg=3796&sf=skyglobemanual.txt&sg=Skyglobe+3.5&st=manual) dates from 1992. Anyone with a DOS computer could have followed Mars from one night to the next.
 
-In 1994 the *Los Angeles Times* reported that [Redshift](https://www.latimes.com/archives/la-xpm-1994-08-26-ls-31307-story.html) sold for about $50 for Windows and Mac. Pick a date and a vantage point and set the planets in motion. In early 1998 John Walker put together [Your Sky](https://www.fourmilab.ch/yoursky/credits.html), a [web planetarium](https://www.fourmilab.ch/yoursky/) that draws charts for a chosen place and date. A [September 1999 review of Starry Night Deluxe](https://www.wap.org/journal/starrynight/starrynight.html) describes setting a distant date and running time in either direction. A [review of Starry Night Backyard](https://tidbits.com/2000/08/07/up-up-and-away-with-starry-night-backyard/) the following August explains how to advance by single steps.
+The *Los Angeles Times* reviewed [Redshift](https://www.latimes.com/archives/la-xpm-1994-08-26-ls-31307-story.html) for Windows and the Mac in 1994. In early 1998 John Walker created [Your Sky](https://www.fourmilab.ch/yoursky/credits.html), a [web planetarium](https://www.fourmilab.ch/yoursky/) that draws a chart for any place and date. A [September 1999 review of Starry Night Deluxe](https://www.wap.org/journal/starrynight/starrynight.html) and a [review of Starry Night Backyard](https://tidbits.com/2000/08/07/up-up-and-away-with-starry-night-backyard/) the following August describe how to follow the sky forwards or backwards in time.
 
-Martin [recalled writing in WordStar on a DOS machine](https://georgerrmartin.com/notablog/2011/02/17/the-social-media/). In [June 1999 he discussed how the positions of celestial bodies could mark a year](https://westeros.org/Citadel/SSM/Entry/Measuring_Time/). We know of no statement by him that he used a planetarium for the novels.
+George has [recalled writing in WordStar on a DOS machine](https://georgerrmartin.com/notablog/2011/02/17/the-social-media/). In [June 1999 he discussed how the positions of celestial bodies could mark a year](https://westeros.org/Citadel/SSM/Entry/Measuring_Time/). We know of no occasion on which he’s said he used a planetarium program in writing the novels.
 
-There is a test of the simplest version of the idea. Set the location and enter the date. **Leave the orbits in their ordinary orientation.** Of our 73,049 starting midnights, 2,308 give the southern Sword at the prescribed dawn. None of those also gives Jaime the high jewel overhead in darkness 25 nights earlier. All 2,308 give Davos his stars.
+We’d allowed ourselves to turn the solar system relative to the stars. What if we’d simply entered a date and a place, as George might have done? Of the 73,049 dates we tried, 2,308 put the Sword in the south at dawn. Every one gave Davos his stars. **None** put the jewel of Jaime’s Crown overhead after dark 25 nights earlier.
 
-The trouble starts before we ask how high Jaime’s Crown ought to be. Those dates put Jon at the pass near midsummer. At local midnight the Sun is less than 2° below the horizon. On night +98 all seven stars of the Stallion are already descending at sunset. These tests assume our stars, latitudes and intervals. Our 2067 sky also takes a turn of 172° about the pole. Enter that November date alone and Mars would be in a different part of the sky.
+Perhaps we’re asking too much of Jaime’s “overhead”. Even if we leave the Crown out altogether, those 2,308 dates put Jon in the pass near midsummer, with the Sun less than 2° below the horizon at midnight. And 98 nights later all seven stars of the Stallion are already descending at sunset. Of course, we chose the stars, estimated the latitudes and adopted a chronology George has never supplied us with.
 
 ## How did George keep track of the sky? {#writing}
 
-One possibility that occurred to us in the course of this project is that George may occasionally have drawn on what he could see in the night sky when he was writing. He needn’t have consulted an astronomical program, though several were available to him by the time he was writing *A Clash of Kings* and *A Storm of Swords*.
+It’s one thing to work out what the sky ought to look like on a particular night in Westeros. It’s quite another to step outside in Santa Fe, see something rather striking and find a use for it in the chapter one happens to be writing. We’ve wondered whether George may occasionally have done just that.
 
 Suppose George spent a week writing two or three chapters about a particular character, and a week or so passed for the character as well. A glance at the Moon might have served him well enough. But suppose six months went by before George got back to the character, for whom only a night had passed?
 
@@ -240,27 +240,27 @@ There’s also the question of revision. George has [written about the difficult
 
 We were particularly struck by how well the lunar observations in *A Clash of Kings* and *A Storm of Swords* agree with one another. We could fit all thirteen groups of observations to a single lunar calendar by moving the proposed dates no more than two days apiece. Allowing ourselves the same latitude with *A Feast for Crows* and *A Dance with Dragons*, we could fit only ten of seventeen.
 
-Given the considerably longer and more complicated histories of the writing of those two books, we wonder whether the two things might be related. There are reasons to hesitate. *A Game of Thrones* gave us difficulties as well. We have only three groups of observations in *Feast*, and we found no appreciable improvement when we gave the two chapters in *Dance* we could most confidently trace back to the early drafts of *Feast* a lunar calendar of their own.
+We wonder how much the writing of *Feast* and *Dance* in fits and starts over so many years, with all the rewriting and rearranging of chapters, might have had to do with this. We’d be happier venturing an opinion if we had more than three dates for *Feast*. And giving the two *Dance* chapters we could trace back to early drafts of *Feast* a calendar of their own didn’t improve the result.
 
 We have too few observations of the positions of the stars in the later books to make the same comparison. George could have paid quite close attention to the night sky without ever having kept a calendar of the phases of the Moon. Our proposed dates may be wrong, we may have misunderstood a passage, or George may simply have wanted a full moon on a particular night.
 
-One evening sky in particular caught our attention. It was the sky over Santa Fe in the spring of 1999.
+There is one example we found particularly intriguing.
 
 ## The view from Santa Fe {#santafe}
 
-On [12 June 1999](https://westeros.org/Citadel/SSM/Entry/Measuring_Time/), Martin answered a reader’s question about how the people of Westeros counted their years. What could someone have seen that evening from [Santa Fe, his home since 1979](https://georgerrmartin.com/notablog/2022/04/07/bayonne-goes-hollywood/)?
+On [12 June 1999](https://westeros.org/Citadel/SSM/Entry/Measuring_Time/), George answered a reader’s question about how the people of Westeros counted their years. Out of curiosity we looked up what he might have seen that evening from [Santa Fe, his home since 1979](https://georgerrmartin.com/notablog/2022/04/07/bayonne-goes-hollywood/).
 
-At ten that evening, look a little west of south, about halfway up the sky. There, less than two degrees apart, were a red planet and a blue-white star. Mars and Spica. Place our drawing of the Moonmaid over those seven stars and **the Thief is in the Moonmaid**, just by her fingertips.
+At ten o’clock Mars and Spica were less than two degrees apart, a little west of south and about halfway up the sky. In our drawing Spica marks the Moonmaid’s fingertips. **The Thief was in the Moonmaid.**
 
 <!-- santafesky -->
 
-It was quite a show that spring. The [Abrams Planetarium’s January calendar](https://www.kasonline.org/primefocus/1999/PF0199.pdf#page=7) had drawn attention to a second meeting of Mars and Spica in June. [SkyEye’s guide for June](https://www.obliquity.com/skyeye/archive/1999/jun1999.html) told readers when to look. Our closest ten o’clock sample falls on 8 June in New Mexico, already 9 June in Universal Time.
+The [Abrams Planetarium’s January calendar](https://www.kasonline.org/primefocus/1999/PF0199.pdf#page=7) had drawn attention to a second meeting of Mars and Spica in June. [SkyEye’s guide for June](https://www.obliquity.com/skyeye/archive/1999/jun1999.html) told readers when to look. Of the evenings we tried at ten o’clock, the closest approach was on 8 June in New Mexico, already 9 June in Universal Time.
 
-The coincidence is less singular than the date makes it sound. At ten every evening from **5 May to 20 June**, 47 evenings in succession, Mars falls inside the boundary drawn around our seven stars. The Sun is more than 12° below the horizon and all seven stars are up. Visibility would depend on the weather and the lights of the city.
+George would have had plenty of opportunities to see them, weather permitting. At ten every evening from **5 May to 20 June**, 47 evenings in succession, Mars was within the outline formed by our seven stars. All seven were above the horizon and the Sun was more than 12° below it.
 
-Try **31 May**. At the same hour Mars stood almost due south, 1.95° from Spica. To the southeast a nearly full Moon was rising, 4.3° up. By midnight it was 22.5° up. The bright climbing Moon and the Thief could share a real evening sky over New Mexico. Skirling Pass at our chosen 66° north would have had barely any darkness.
+The evening we particularly liked was **31 May**. At ten Mars was almost due south, 1.95° from Spica. A nearly full Moon was rising in the southeast, just 4.3° above the horizon. By midnight it was 22.5° up. There we had both the Thief in the Moonmaid and Jon’s bright, climbing Moon. At the latitude we’ve given Skirling Pass it would scarcely have been dark.
 
-The answer tells us neither where Martin was that night nor when he wrote [Ygritte’s recollection in *A Storm of Swords*, Jon III](register.html#r76). The [July 1999 partial](https://findingaids.library.tamu.edu/index.php/f8p3-wshz-fbfn) survives. The [available chapter index](https://docs.google.com/spreadsheets/d/e/2PACX-1vSQJj1MMr--OsVmCUiIEyWV7jwoBDnFTbA5-1sVbDcZTjUYmKmmuN0ruPApPUEdo98EglqhiKHKRNYJ/pubhtml?gid=189047050&single=true) stops before its end and cannot date the line. We chose the stars and the planet. We cannot say whether Martin ever noticed the pairing.
+Did George see it? We’ve no idea. We don’t even know when he wrote [Ygritte’s recollection in *A Storm of Swords*, Jon III](register.html#r76). The [July 1999 partial](https://findingaids.library.tamu.edu/index.php/f8p3-wshz-fbfn) survives, but the [available chapter index](https://docs.google.com/spreadsheets/d/e/2PACX-1vSQJj1MMr--OsVmCUiIEyWV7jwoBDnFTbA5-1sVbDcZTjUYmKmmuN0ruPApPUEdo98EglqhiKHKRNYJ/pubhtml?gid=189047050&single=true) breaks off before the end of the manuscript. And it was we who decided that the Thief was Mars and chose the stars of the Moonmaid.
 
 [Check Mars in JPL Horizons](https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27499%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27coord%40399%27&COORD_TYPE=%27GEODETIC%27&SITE_COORD=%27-105.95%2C35.68%2C2.1%27&START_TIME=%271999-06-13%2004%3A00%27&STOP_TIME=%271999-06-13%2004%3A01%27&STEP_SIZE=%271m%27&QUANTITIES=%271%2C4%2C9%27&CSV_FORMAT=%27YES%27&ANG_FORMAT=%27DEG%27) or [repeat the comparison](methods.html#santafe-test). At 04:00 UT on 13 June, Horizons gives an altitude of 42.65° and a bearing of 196.42°. The Observatory’s independent calculation agrees to within 0.01° in both coordinates.
 
