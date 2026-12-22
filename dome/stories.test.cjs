@@ -158,6 +158,16 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
     assert.equal(await loc('[data-choice=site]').inputValue(), site);
     assert.equal(await loc('[data-study], [data-trial-panel], [data-book], #wn-watches').count(), 0);
     assert.equal(await loc('#story-note').isVisible(),false);
+    if (key === 'morning' || key === 'stallion') {
+      const expected = key === 'morning' ? ['07:16','08:16','08:46'] : ['16:07','16:27','16:57'];
+      for (const n of [0,2,1]) {
+        await tap('[data-story-times] button:nth-child('+(n+1)+')');
+        assert.equal(await loc('output').innerText(),expected[n]);
+        const scene = await read(fig);
+        assert.deepEqual(scene.stars,[],expected[n]);
+        assert.equal(scene.all,true,expected[n]);
+      }
+    }
     if (key === 'thief' || key === 'sam') {
       assert.equal(c.label,'The Thief');
       assert.equal(c.inView,true,tag);

@@ -368,7 +368,7 @@ def body():
     tab(['Reference date','Turn','Stars','Fixed dates','Within one','Within two'],[
         ['26 Sept 1956','-139°','4 / 4',12,16,17],['21 Oct 1988','-159°','4 / 4',13,14,18],
         ['12 Oct 2035','-146°','4 / 4',11,15,17],['15 Nov 2067','-172°','4 / 4',15,21,24],
-        ['13 Feb 2068','-172°','0 / 4',12,15,20]],(.223,.111,.111,.187,.18,.188),23)
+        ['13 Feb 2068','-172°','1 / 4',12,15,20]],(.223,.111,.111,.187,.18,.188),23)
     prose('choices',3,4,5,6,7,8)
     end('The four scenes are the Sword, the Crown, the rising Stallion and the stars at Dragonstone.')
 

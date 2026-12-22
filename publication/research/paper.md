@@ -28,7 +28,7 @@ In [*A Clash of Kings*, Bran V](register.html#r72), Osha tells Bran to find the 
 
 In *A Storm of Swords*, Jon recalls Ygritte’s names for the stars in [Jon III](register.html#r76) and sees the Sword in the south at dawn in [Jon IV](register.html#r77). In [Jaime IV](register.html#r78) the Crown is overhead. Jaime also sees the Stallion, the Swan and part of the Moonmaid. In [Davos VI](register.html#r79) we have the Galley, the Lantern and the blue eye.
 
-The Timeline puts Jaime’s night **25 nights before** Jon’s dawn. Could we have worked that out from the stars? In the Observatory the Sword’s hilt is almost due south at dawn. An hour earlier it’s 16° east of south, an hour later 16° west. We allowed 10° either way. Would Jon have been quite so particular?
+The Timeline puts Jaime’s night **25 nights before** Jon’s dawn. Could we have worked that out from the stars? We first took “south” to mean within 10° of due south. Yet an hour before our chosen dawn the hilt is 16° east of south. We doubt Jon would have made the distinction.
 
 On the [Timeline worksheet](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8) compiled by readers, we counted from Jon’s capture of Ygritte. Allowing Jaime seven nights to reach Harrenhal put him on night +56, Jon on +81 and Davos on +115. We tried 365 starting dates with long winter nights and again with ordinary seasons, considering only stars above a level horizon.
 
@@ -78,11 +78,11 @@ Where did we get the sky for 11 September 299? We borrowed the positions of the 
 
 We date each night by the evening on which it begins. Jon sees the Sword on leaving the cave, well before he climbs the Wall. We’ve picked one night during Sam’s voyage to illustrate his view. The dates and the latitudes are estimates.
 
-### Which observations narrow the choice?
+### What did Jon mean by south?
 
-We tried each day of the leap year 2000 and all 360 whole degrees of rotation. Of 131,760 possible combinations, 6,188 put the Sword in the south at dawn. Of these, 2,325 also put the Crown overhead after dark. Requiring the Stallion to be rising at dusk left **1,771 combinations on 109 dates**. In every one of them Davos could see his stars.
+We’ve taken Jon to mean anywhere from south-southeast to south-southwest, **22½° either way**. We’ve also allowed an hour either side of the times we chose for the Sword at dawn and the Stallion at dusk, provided there’s still twilight. We kept Jaime’s and Davos’s hours as before.
 
-Of the four scenes, Jon’s dawn narrows the choice most. Without it we’d have 14,710 possibilities. Without the Stallion we’d have 2,325 and without the Crown 1,835. Much of that apparent precision comes from what we’ve decided to call dawn.
+We tried every day of 2000 and all 360 whole degrees of rotation. Of 131,760 combinations, **5,146** suited all four scenes. With our original 10° allowance and fixed hours we’d found only **1,771**. Over two centuries, adding the Thief and the rising Moon at Skirling Pass gave us **92 possible starting dates** instead of 67.
 
 The Moon is another matter. We tried Jaime’s view on 6, 7 and 8 November, seven, six and five nights before his [arrival at Harrenhal](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A232:I232). All 29 stars clear the trees on all three nights. The Moon is **38%, 48% and 58%** lit respectively. Even the first crescent is rather broad for our liking. By the third night the Moon is gibbous.
 
@@ -96,9 +96,9 @@ We very much doubt that George sat down with a planetarium program and kept trac
 | 21 Oct 1988 | −159° | 4 | 13 | 14 | 18 |
 | 12 Oct 2035 | −146° | 4 | 11 | 15 | 17 |
 | 15 Nov 2067 | −172° | 4 | 15 | 21 | 24 |
-| 13 Feb 2068 (Arianne) | −172° | 0 | 12 | 15 | 20 |
+| 13 Feb 2068 (Arianne) | −172° | 1 | 12 | 15 | 20 |
 
-Each date stands for the night Jon captured Ygritte. We checked the Sword, Crown, Stallion and Davos’s stars. The last three columns show how many of the [37 lunar groups](#moon) fit if we keep the proposed dates or move each by a night or two either way. We haven’t checked whether all the journeys would still be possible. The last row shows what happens if we start with Arianne in Dorne and work backwards.
+Each date stands for the night Jon captured Ygritte. The wider allowances gave us more skies to choose from, but no better agreement with the Moon. The last three columns show how many of the [37 lunar groups](#moon) fit if we keep the proposed dates or move each by a night or two either way. We haven’t checked whether all the journeys would still be possible. The last row shows what happens if we start with Arianne in Dorne and work backwards.
 
 We chose 2035 for the Observatory because it gave us Sansa’s thin crescent, a bright Moon at Skirling Pass, a dark night at the Fist and the Sword almost due south. At [Jon’s last fire with Qhorin](register.html#r49), however, the Moon is only 12% lit and has set by two hours after sunset.
 
@@ -108,13 +108,13 @@ If we want the Thief in the Moonmaid, all four star scenes and a rising Moon at 
 
 Do we think George set his computer to November 2067? We’d be very surprised if he did. For one thing, without our 172° turn Mars would be in quite the wrong part of the sky. Even leaving the stars and planets out of it, the best we can do for the Moon on the proposed dates is **18 out of 37**.
 
-Starting in September 1956 gives [Jon a glimpse of Mars through the trees](register.html#r82) on night +230, but the Moon is full and Sansa’s earlier crescent is 94% lit. Sam gave us more trouble. Of the 1,438 skies that let Jon see Mars in the Moonmaid, none put it within 45° of north in the first three hours after sunset on the nights we tried for Sam.
+Starting in September 1956 gives [Jon a glimpse of Mars through the trees](register.html#r82) on night +230, but the Moon is full and Sansa’s earlier crescent is 94% lit. Sam gave us more trouble. Of the 1,438 skies in our stricter evening test, none put it within 45° of north in the first three hours after sunset on the nights we tried for Sam.
 
 ## What did Arianne see? {#dorne}
 
-We’d been rather literal about the Moon crowning the Moonmaid. Wouldn’t the Moon anywhere a little above her head do as well? For comparison, the stars we chose for her eye and hair, [Porrima and Minelauva](register.html#drawings), are about 6° apart.
+How close would the Moon have to be for Arianne to think it crowned the Moonmaid? We allowed twice the distance between [Porrima and Minelauva](register.html#drawings), the stars we chose for her eye and hair, or about 12°.
 
-[Row 324](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A324:I324) of the Timeline gives the day Myrcella is hurt. We put Arianne’s departure on the preceding night, +158, and allowed three hours for riding before sunrise. We had 1,439 skies that matched all four star scenes and put Mars in the Moonmaid at midnight on the night of the capture (one fewer if we required Jon to see them that evening). In all of them the point we’d picked just above the Moonmaid’s hair was still at least 9.7° below the horizon when we wanted Arianne to leave.
+[Row 324](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A324:I324) dates Myrcella’s wounding. We put Arianne’s departure on the preceding night, +158. In none of our **1,087** skies did the Moon crown the Moonmaid with three hours left to ride before sunrise. Allow two hours and five put the Moon above both head stars, though fewer than four stars of the figure were visible.
 
 <!-- headstars -->
 
@@ -140,9 +140,9 @@ We could, of course, start with Arianne. The view we liked best came **90 nights
 | Sam | Mars north of west | Mars below the horizon in the test window |
 | Daylight in our model at Bran’s location | Days growing longer | Days growing shorter |
 
-The Sword points south a little earlier in the morning than we’d expected. Jaime’s Crown is another matter. Our extra jewel passes overhead in broad daylight. We tried all 360 whole degrees of rotation with this starting date and couldn’t get the four scenes to agree.
+At 190.9° the Sword is south by our reckoning, though just outside our original 10° allowance. Jaime’s Crown passes overhead in broad daylight. We tried all 360 turns and couldn’t get the four scenes to agree.
 
-We then kept Arianne’s sky and tried moving the earlier scenes together by as much as a year either way. Eleven starting dates gave us all four star scenes and the Thief in the Moonmaid, all 90 to 100 nights earlier. If the Moon was rising and at least half lit when Jon took Ygritte captive, only **15 November 2067** would do. We were back where we started. We’d need **248 nights instead of 158** between Jon’s capture of Ygritte and Arianne’s departure. We can’t see where we’d find another three months in the story, so we don’t think this works.
+We kept Arianne’s view and moved the earlier scenes together by up to a year either way. With the Thief in the Moonmaid and a rising Moon at least 55% lit, we had to start **88 to 90 nights earlier**, or 107 to 118 nights earlier. Our stricter test gave us only 90. Even the shortest interval leaves **246 nights instead of 158** between Jon’s capture of Ygritte and Arianne’s departure. We can’t see where we’d find another three months in the story.
 
 ### What about Bran?
 
@@ -226,9 +226,9 @@ The *Los Angeles Times* reviewed [Redshift](https://www.latimes.com/archives/la-
 
 George has [recalled writing in WordStar on a DOS machine](https://georgerrmartin.com/notablog/2011/02/17/the-social-media/). In [June 1999 he discussed how the positions of celestial bodies could mark a year](https://westeros.org/Citadel/SSM/Entry/Measuring_Time/). We know of no occasion on which he’s said he used a planetarium program in writing the novels.
 
-We’d allowed ourselves to turn the solar system relative to the stars. What if we’d simply entered a date and a place, as George might have done? Of the 73,049 dates we tried, 2,308 put the Sword in the south at dawn. Every one gave Davos his stars. **None** put the jewel of Jaime’s Crown overhead after dark 25 nights earlier.
+We’d allowed ourselves to turn the solar system relative to the stars. What if we’d simply entered a date and a place, as George might have done? Of 73,049 dates, 2,308 passed our stricter test for the Sword in the south at dawn. Every one gave Davos his stars. **None** put the jewel of Jaime’s Crown overhead after dark 25 nights earlier.
 
-Perhaps we’re asking too much of Jaime’s “overhead”. Even if we leave the Crown out altogether, those 2,308 dates put Jon in the pass near midsummer, with the Sun less than 2° below the horizon at midnight. And 98 nights later all seven stars of the Stallion are already descending at sunset. Of course, we chose the stars, estimated the latitudes and adopted a chronology George has never supplied us with.
+Even allowing Jon an hour either way and 22½° for south, we found no unturned sky that suited all four scenes. Those 2,308 dates in the stricter test put Jon in the pass near midsummer, with the Sun less than 2° below the horizon at midnight. And 98 nights later all seven stars of the Stallion are already descending at sunset. Of course, we chose the stars, estimated the latitudes and adopted a chronology George has never supplied us with.
 
 ## How did George keep track of the sky? {#writing}
 

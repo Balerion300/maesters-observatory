@@ -671,18 +671,26 @@
     },
     morning: {
       name: 'Jon', caption: 'The Sword', title: 'The Sword of the Morning',
+      moments: [-60, 0, 30].map(delta => {
+        const hour = stellarTrials.morning.hour + delta / 60;
+        return [timeString(hour * 60), 'south', hour];
+      }),
       source: 'A Storm of Swords, Jon IV', when: 'Haunted forest at dawn',
       note: 'Before the climb, Jon looks south over the Wall. Find the bright white star in the Sword’s hilt, just above the ice. We chose Rigel.',
       why: 'Why this hour?',
-      timing: 'At 08:16 Rigel hangs almost due south. Dawn already lights the sky, though the Sun won’t rise until 09:33. We put the climb 81 nights after Jon took Ygritte captive, following a chronology pieced together by readers.',
+      timing: 'Jon says south. We’ve allowed anything from south-southeast to south-southwest. Try the earlier view to see Rigel east of south, then the later one to see it west of south. We’ve allowed an hour either way, provided it still looks like dawn.',
       reading: 'jon', link: 'From the pass to the Wall',
     },
     stallion: {
       name: 'Jon', caption: 'The Stallion', title: 'The Stallion',
+      moments: [-20, 0, 30].map(delta => {
+        const hour = stellarTrials.stallion.hour + delta / 60;
+        return [timeString(hour * 60), 'east', hour];
+      }),
       source: 'A Storm of Swords, Jon VII', when: 'King’s Tower at dusk',
       note: 'Look southeast from the King’s Tower. Jon watches the Stallion climb. Under Sky, choose Free folk to see the Horned Lord in the same seven stars.',
       why: 'Why so early?',
-      timing: 'The Sun sets at 14:58 on the short day we chose. By 16:27 all seven stars in our horse have cleared the roofs. Jon tells us the Stallion is rising. We chose the hour and the stars in Hercules.',
+      timing: 'We’ve allowed an hour either way for dusk. On this short winter day the Sun sets at 14:58. Much earlier than 16:07 it’s still rather light for the fainter stars. Watch how the seven stars climb above the roofs.',
       reading: 'nights', link: 'How the length of a night changes',
     },
     jaime: {
@@ -736,7 +744,7 @@
     stop();
     clock = clamp(minuteAt(hour),0,observer.length);
     overview = 'sky';
-    look(view,instant);
+    look(view,instant || story === 'morning' || story === 'stallion');
   }
   function storyTimes() {
     const bar = q('[data-story-times]');
@@ -749,8 +757,8 @@
         const b = document.createElement('button');
         b.type = 'button';
         b.textContent = title;
-        b.title = timeString(hour*60) + ' · ' + title;
-        b.setAttribute('aria-label', title + ' at ' + timeString(hour*60));
+        b.title = title === timeString(hour*60) ? title : timeString(hour*60) + ' · ' + title;
+        b.setAttribute('aria-label', title === timeString(hour*60) ? title : title + ' at ' + timeString(hour*60));
         b.onclick = () => storyStep(n);
         return b;
       }));
@@ -800,7 +808,7 @@
   function frameStory() {
     stop();
     const scene = storyViews[story];
-    if (scene.moments) return storyStep(0,true);
+    if (scene.moments) return storyStep(story === 'morning' || story === 'stallion' ? 1 : 0,true);
     clock = clamp(scene.minute ?? openingMinute(),0,observer.length);
     overview = 'sky';
     look(scene.face || observer.trial.view, true);
@@ -3491,7 +3499,7 @@
     // Centre the subject and keep some of the skyline on a narrow phone.
     const portrait = clamp((1.1 - w / max(1, usableHeight)) / 0.66, 0, 1);
     if (story === 'dunk' && key === 'west') return [289, 24, 61 + 23 * portrait];
-    if (observer.stellar && sceneKey() === 'morning' && key === 'south') return [180, 26, 48 + 23 * portrait];
+    if (observer.stellar && sceneKey() === 'morning' && key === 'south') return [180 + (story === 'morning' ? clamp(clock - minuteAt(stellarTrials.morning.hour), -60, 60) * 0.26 : 0), 26, 48 + 23 * portrait];
     if (observer.stellar && sceneKey() === 'stallion' && key === 'east') return [128, 40, 78 + 22 * portrait];
     if (observer.stellar && site.value === 'queenmaker' && key === 'south') {
       const [a,e] = bearing(lightAt('luna').v);
