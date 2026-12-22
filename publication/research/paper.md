@@ -114,7 +114,7 @@ Starting in September 1956 gives [Jon a glimpse of Mars through the trees](regis
 
 How close would the Moon have to be for Arianne to think it crowned the Moonmaid? We allowed twice the distance between [Porrima and Minelauva](register.html#drawings), the stars we chose for her eye and hair, or about 12°.
 
-[Row 324](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A324:I324) dates Myrcella’s wounding. We put Arianne’s departure on the preceding night, +158. In none of our **1,087** skies did the Moon crown the Moonmaid with three hours left to ride before sunrise. Allow two hours and five put the Moon above both head stars, though fewer than four stars of the figure were visible.
+In [*A Feast for Crows*, The Queenmaker](register.html#r60), Myrcella complains that she’s tired “after several hours in the saddle”. Only later does the eastern sky turn red. We took “several” to mean at least **three hours**. Counting to sunrise rather than first light gives them a little longer. On the night before [Myrcella’s wounding](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A324:I324) (+158), none of our **1,087** skies suited Arianne. Even allowing just **two hours** for the ride, only five put the Moon above both head stars. At most three of the seven stars were up.
 
 <!-- headstars -->
 
