@@ -4,7 +4,7 @@ What would a maester make of our night sky? For that matter, what would Ygritte 
 
 We’ve long thought that if we could look up from Winterfell we’d recognise a good many of the stars. We’d have rather more trouble recognising the constellations. For the Observatory we took the positions of 8,795 stars from our own sky and tried to work out which of them might make up the figures George describes, bearing in mind where and when his characters see them.
 
-George R. R. Martin once [allowed that his world might be a little larger than ours](https://www.westeros.org/Citadel/SSM/Entry/1206). Whether the stars are the same is another question. For the purposes of this exercise we’ve assumed they are.
+George R. R. Martin once [allowed that his world might be a little larger than ours](https://www.westeros.org/Citadel/SSM/Entry/1206). We’ve assumed we’d see our stars there. Trying to date the events of the novels by them is almost certainly an exercise in futility. For one thing, even if we’ve guessed which stars Jon saw at dawn, what time did the sun come up that morning? Given the seasons in Westeros, we haven’t the faintest idea. Still, we thought it would be an interesting way to pass the time.
 
 ### Three ways to draw a figure
 
@@ -26,17 +26,17 @@ In [*A Clash of Kings*, Bran V](register.html#r72), Osha tells Bran to find the 
 
 ## Can the stars date a chapter? {#bearings}
 
-We thought we might do rather better with three chapters in *A Storm of Swords*. In [Jon III](register.html#r76) Jon recalls comparing names for the stars with Ygritte. In [Jon IV](register.html#r77) he sees the Sword of the Morning in the south at dawn. In [Jaime IV](register.html#r78) the Crown is overhead and Jaime can see the Stallion, the Swan and part of the Moonmaid. Later, in [Davos VI](register.html#r79), we have the Galley, the Lantern and the blue eye.
+In *A Storm of Swords*, Jon recalls Ygritte’s names for the stars in [Jon III](register.html#r76) and sees the Sword in the south at dawn in [Jon IV](register.html#r77). In [Jaime IV](register.html#r78) the Crown is overhead. Jaime also sees the Stallion, the Swan and part of the Moonmaid. In [Davos VI](register.html#r79) we have the Galley, the Lantern and the blue eye.
 
-On the chronology we’ve used, Jaime’s night comes **25 nights before** Jon’s dawn. Could we have worked that out from the stars?
+The Timeline puts Jaime’s night **25 nights before** Jon’s dawn. Could we have worked that out from the stars? In the Observatory the Sword’s hilt is almost due south at dawn. An hour earlier it’s 16° east of south, an hour later 16° west. We allowed 10° either way. Would Jon have been quite so particular?
 
-We took our dates from the [Timeline worksheet](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8), a chronology compiled by readers. Counting from Jon’s capture of Ygritte and allowing Jaime seven nights to reach Harrenhal gives us Jaime on night +56, Jon on +81 and Davos on +115. We tried 365 starting dates twice, once with long winter nights and once with ordinary seasons. We assumed a level horizon and considered only the stars.
+On the [Timeline worksheet](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8) compiled by readers, we counted from Jon’s capture of Ygritte. Allowing Jaime seven nights to reach Harrenhal put him on night +56, Jon on +81 and Davos on +115. We tried 365 starting dates with long winter nights and again with ordinary seasons, considering only stars above a level horizon.
 
 <!-- bearings -->
 
 In winter any of the 36 starting dates that suited Jon suited Jaime and Davos as well. We could move Jaime’s night ten days either way and do the same, quite independently, for Davos. **All 441 combinations gave us the same 36 dates.** Jaime’s night could just as well have been fifteen or thirty-five nights before Jon’s dawn.
 
-For our long winter nights we kept the Sun 20° south of the celestial equator while the stars rose a little earlier each night as usual. When we let the hours of daylight vary as they do on Earth we couldn’t find a date that suited all three men. We make no attempt here to explain the seasons in Westeros.
+For winter we kept the Sun 20° south of the celestial equator while the stars rose a little earlier each night as usual. With ordinary seasons we couldn’t find a date that suited all three men.
 
 ### How high is overhead?
 
@@ -82,7 +82,7 @@ We date each night by the evening on which it begins. Jon sees the Sword on leav
 
 We tried each day of the leap year 2000 and all 360 whole degrees of rotation. Of 131,760 possible combinations, 6,188 put the Sword in the south at dawn. Of these, 2,325 also put the Crown overhead after dark. Requiring the Stallion to be rising at dusk left **1,771 combinations on 109 dates**. In every one of them Davos could see his stars.
 
-Much depends on the Sword. Without it we’d have 14,710 possibilities. Without the Stallion we’d have 2,325. Without the Crown we’d have 1,835, only 64 more than we had with it. For all the detail in Jaime’s description, it’s Jon who gives us the best indication of the time of year.
+Of the four scenes, Jon’s dawn narrows the choice most. Without it we’d have 14,710 possibilities. Without the Stallion we’d have 2,325 and without the Crown 1,835. Much of that apparent precision comes from what we’ve decided to call dawn.
 
 The Moon is another matter. We tried Jaime’s view on 6, 7 and 8 November, seven, six and five nights before his [arrival at Harrenhal](https://docs.google.com/spreadsheets/d/1ZsY3lcDDtTdBWp1Gx6mfkdtZT6-Gk0kdTGeSC_Dj7WM/edit?gid=8#gid=8&range=A232:I232). All 29 stars clear the trees on all three nights. The Moon is **38%, 48% and 58%** lit respectively. Even the first crescent is rather broad for our liking. By the third night the Moon is gibbous.
 
@@ -148,7 +148,7 @@ We then kept Arianne’s sky and tried moving the earlier scenes together by as 
 
 In [*A Dance with Dragons*, Bran I](register.html#r99), the days seem to Bran to be getting shorter. In [Bran III](register.html#r100), as the weeks pass in the cave, the nights grow longer. In the Observatory, at the dates we’ve given these chapters, the days are getting longer. If we work backwards from Arianne’s view at Shandystone, they get shorter. Does that give us any reason to prefer the second set of dates?
 
-We don’t think so. We’ve borrowed our stars from Earth, but in calculating the hours of daylight we’ve also borrowed the way the length of the day varies over the course of a year. Given what we know of the seasons in Westeros, we’d be very reluctant to date a chapter on that assumption.
+We don’t think so. We’ve assumed that the hours of daylight vary over the year as they do on Earth. If we’re doubtful about that assumption for Bran, we have to be just as doubtful about it for Jon. It affects where we put the Sword at dawn, whether the Stallion is still rising at dusk and how much of the Moonmaid Arianne can see before sunrise.
 
 ## Seventeen days in the Frostfangs {#pursuit}
 
@@ -242,7 +242,7 @@ We were particularly struck by how well the lunar observations in *A Clash of Ki
 
 How much of the difference might be due to George having written *Feast* and *Dance* in fits and starts over so many years, with all the rewriting and rearranging of chapters? We have only three dates for *Feast*. And giving the two *Dance* chapters we could trace back to early drafts of *Feast* a calendar of their own didn’t improve the result.
 
-We could often reconcile what the characters saw over a run of chapters. In *Clash* and *Storm* we could follow the Moon quite closely through both books. By *Feast* and *Dance* we had a good deal more difficulty. When we worked backwards from the view we liked best at Shandystone, for instance, the Thief was nowhere near the Moonmaid on the night Jon captured Ygritte. We have too few accounts of the positions of the stars in the last two books to say whether the same holds true of the constellations. George may well have paid close attention to the night sky without keeping a calendar of the phases of the Moon. Our dates may be wrong, or George may simply have wanted a full moon on a particular night.
+We could often reconcile what the characters saw over a run of chapters. In *Clash* and *Storm* we could follow the Moon quite closely through both books. By *Feast* and *Dance* we had a good deal more difficulty. When we worked backwards from the view we liked best at Shandystone, for instance, the Thief was nowhere near the Moonmaid on the night Jon captured Ygritte. We have too few accounts of the positions of the stars in the last two books to say whether the same holds true of the constellations. George may well have paid close attention to the night sky without keeping a calendar of the phases of the Moon. We chose the stars, estimated the latitudes and borrowed both a chronology and a calendar. If the results disagree with the books there’s plenty of scope for error on our part. And George may simply have wanted a full moon on a particular night.
 
 There is one example we found particularly intriguing.
 
