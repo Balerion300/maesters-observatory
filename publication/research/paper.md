@@ -22,7 +22,7 @@ George has [allowed that his world might be a little larger than ours](https://w
 
 ### The choice of stars
 
-**The Ice Dragon.** The seven principal stars of the Little Dipper lend themselves to the figure of the Ice Dragon, with Polaris as the eye. The blue of the eye in the illustration follows the description in the novels. Polaris itself is not blue.
+**The Ice Dragon.** The seven principal stars of the Little Dipper lend themselves to the figure of the Ice Dragon, with Polaris as the eye. Polaris itself is a yellow-white star. George’s choice of a blue star might be taken as evidence against our supposition that the stars of Westeros are our own. Our inclination is to think that he had the Pole Star in mind and simply gave it a colour more appropriate to the eye of an ice dragon. We have followed suit.
 
 **The Shadowcat and the Sword.** Our Shadowcat faces the opposite way to Leo. Denebola, at the tip of the lion’s tail, marks the eye of the Shadowcat, and Nu Virginis one of its forepaws. Six of the stars of the Sword of the Morning belong to Orion. Cursa, in Eridanus, forms one end of the crossguard.
 

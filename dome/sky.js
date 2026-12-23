@@ -1216,6 +1216,11 @@
         (isEye ? 0.42 : i === topJewel && hot ? 0.38 : 0);
       const a1 = clamp(0.19 + (6.6 - m) * 0.148, 0.12, 1) * (dark.matches ? 0.95 : 1);
       const alpha = hot ? max(0.87, 0.75 + a1 * 0.25) * max(0.53, fade) : a1 * fade;
+      if (alpha > .04) {
+        starHits[i*3]=x;
+        starHits[i*3+1]=y;
+        starHits[i*3+2]=r;
+      }
       if (m < 2.8 || hot) {
         halo(x, y, r * (isEye ? 8 : 5.7), col, alpha * (isEye ? 0.77 : hot ? 0.55 : 0.38));
         if (isEye || m < 0.7 || (hot && m < 2.6)) {
@@ -1778,6 +1783,13 @@
     if (JSON.stringify(config.stars.map(s=>s.index)) !== JSON.stringify(stockSky.constellations[key].stars.map(s=>s.index))) {
       g.center = centre(g.ids);
       g.x = cross(g.center, [0,0,1]);
+    }
+  }
+  // Supply articles for the stock Westerosi names only.
+  for (const group of Object.values(groups)) {
+    for (const i of [0,1]) {
+      if (/^(Ghost|Moonmaid|Ice Dragon(?: & rider)?|King’s Crown|Crone’s Lantern|Sword of the Morning|Shadowcat)$/.test(group.names[i]))
+        group.names[i]='The '+group.names[i];
     }
   }
   const allPins = new Set([...Object.values(groups).flatMap((f) => f.ids), topJewel]);
@@ -3114,6 +3126,7 @@
   }
   let hasMask = '';
   function render() {
+    starHits.fill(0);
     basis();
     background();
     if (solarAltitude(clock) < 1.5 || observer.trial) {
@@ -4199,6 +4212,96 @@
     let b = canvas.getBoundingClientRect();
     return [e.clientX - b.left, e.clientY - b.top];
   }
+  // Inspect the objects actually drawn, in CSS pixels. A short click retains
+  // its original meaning; only a successful hold consumes the click.
+  const starHits = new Float32Array(count * 3);
+  const card = document.createElement('aside'), ring = document.createElement('div');
+  card.dataset.starCard = '';
+  card.setAttribute('aria-label','Sky object');
+  card.style.cssText = 'position:fixed;z-index:10001;box-sizing:border-box;max-height:calc(100vh - 20px);overflow:auto;width:min(284px,calc(100vw - 20px));padding:14px 16px;background:#0b182bf7;color:#e4ecfc;border:1px solid #ac925e;border-radius:10px;box-shadow:0 6px 24px #02081588;font:14px/1.5 system-ui;text-align:left;user-select:text';
+  ring.style.cssText = 'position:fixed;pointer-events:none;z-index:10000;transform:translate(-50%,-50%);border:1px solid #ffdc92;border-radius:50%;box-shadow:0 0 3px #142135';
+  card.innerHTML = '<strong style="display:block;color:#ffdc92;font:21px Georgia"></strong><div style="white-space:pre-line;margin-top:6px"></div><div style="display:flex;gap:12px;margin-top:9px"><button type="button">Copy details</button><button type="button">Close</button></div>';
+  const [heading, description, actions] = card.children;
+  const [copyInfo, closeInfo] = actions.children;
+  for (const b of actions.children) b.style.cssText='font:14px system-ui;color:#ffe0a6;background:#17283f;border:1px solid #596375;border-radius:6px;padding:8px 11px;cursor:pointer';
+  document.body.append(card,ring);
+  let holdTimer, hoverTimer, held=false, pinned=false;
+  function dismissInfo() {
+    clearTimeout(holdTimer);
+    clearTimeout(hoverTimer);
+    pinned=false;
+    ring.style.display=card.style.display='none';
+  }
+  dismissInfo();
+  closeInfo.onclick=()=>{dismissInfo();canvas.focus({preventScroll:true})};
+  copyInfo.onclick=async()=>{
+    try {
+      await navigator.clipboard.writeText(heading.textContent+'\n'+description.textContent);
+      copyInfo.textContent='Copied';
+    } catch {
+      const range=document.createRange();
+      range.setStartBefore(heading); range.setEndAfter(description);
+      const selection=getSelection();
+      selection.removeAllRanges(); selection.addRange(range);
+      copyInfo.textContent='Select and copy';
+    }
+  };
+  function inspectSky(x,y,lock,touch=false) {
+    if (pinned || (!lock && (playing || runningYear || anim))) return;
+    let best=touch?17:8, obj;
+    function near(px,py,r,id,v) {
+      const d=hypot(px-x,py-y)-min(r,10);
+      if (d<best && !behind(v)) {
+        best=d; obj={px,py,r,id,v};
+      }
+    }
+    for (let i=0;i<count;i++) {
+      const j=3*i;
+      if (starHits[j+2] && abs(starHits[j]-x)<30)
+        near(starHits[j],starHits[j+1],starHits[j+2],i,V(i));
+    }
+    for (const a of skySymbols) if (a.id) near(a.x,a.y,a.r,a.id,inv(a.x,a.y));
+    if (!obj) return;
+    if (lock) { stop(); held=true; }
+    pinned=lock;
+    const {id,v,px,py,r}=obj, info=[];
+    if (typeof id==='number') {
+      const f=maps().find(m=>m.ids.includes(id));
+      const slot=f?.ids.indexOf(id);
+      heading.textContent=f?f.labels[slot]:'Observatory star '+(id+1);
+      if (f) info.push(f.names[+culture.value===1?1:0]+' · '+f.titles[slot]);
+      info.push((f?.hip[slot]?'HIP '+f.hip[slot]+' · ':'')+'Magnitude '+stars[id].mag.toFixed(2));
+    } else {
+      heading.textContent=byId[id].earth;
+      if(id==='red') info.push('Red wanderer · The Thief');
+      if(id==='luna') info.push(round(lightAt(id).lit*100)+'% illuminated');
+    }
+    const [bearingDeg,height]=bearing(v);
+    info.push('RA '+mod(atan2(v[1],v[0])/R,360).toFixed(2)+'° · Dec '+(asin(clamp(v[2],-1,1))/R).toFixed(2)+'°');
+    info.push('Az '+mod(bearingDeg,360).toFixed(1)+'° · Alt '+height.toFixed(1)+'°');
+    info.push(site.selectedOptions[0].text+' · '+timeString(solarMinutes(clock)));
+    if (!lock) info.push('Hold to pin and copy');
+    description.textContent=info.join('\n');
+    copyInfo.textContent='Copy details';
+    actions.style.display=lock?'flex':'none';
+    card.style.pointerEvents=lock?'auto':'none';
+    const box=canvas.getBoundingClientRect(), left=box.left+px, top=box.top+py;
+    card.style.display=ring.style.display='block';
+    ring.style.width=ring.style.height=max(26,2*r+10)+'px';
+    ring.style.left=left+'px';ring.style.top=top+'px';
+    const cw=card.offsetWidth,ch=card.offsetHeight;
+    card.style.left=clamp(left+cw+30<innerWidth?left+22:left-cw-22,10,innerWidth-cw-10)+'px';
+    card.style.top=clamp(innerWidth<2*cw+60?(top>ch+30?top-ch-24:top+24):top-ch/2,10,innerHeight-ch-10)+'px';
+  }
+  canvas.addEventListener('pointerleave',()=>{if(!pinned&&!fingers.size)dismissInfo()});
+  canvas.addEventListener('contextmenu',e=>e.preventDefault());
+  document.addEventListener('pointerdown',e=>{if(!card.contains(e.target))dismissInfo()},true);
+  document.addEventListener('keydown',e=>{if(card.contains(e.target)&&e.key!=='Escape')return;if(e.key==='Escape'&&pinned){e.preventDefault();e.stopPropagation()}dismissInfo()},true);
+  window.addEventListener('resize',dismissInfo);
+  window.addEventListener('scroll',e=>{if(e.target!==card)dismissInfo()},true);
+  window.addEventListener('blur',dismissInfo);
+  canvas.addEventListener('wheel',dismissInfo);
+
   function hitAt(x, y) {
     const land = placeHits.find(([u, v, r]) => abs(u - x) < r + 4 && abs(v - y) < 16);
     if (land) return land[3];
@@ -4238,6 +4341,7 @@
     canvas.focus({ preventScroll: true });
     const p = local(e);
     canvas.setPointerCapture(e.pointerId);
+    held=false;
     fingers.set(e.pointerId, p);
     if (fingers.size > 1) {
       pin = pinch();
@@ -4249,11 +4353,18 @@
     panAz = az;
     panEl = el;
     moved = 0;
+    holdTimer=setTimeout(()=>{
+      if(fingers.size===1 && moved<=4) inspectSky(dragX,dragY,true,e.pointerType!=='mouse');
+    },440);
   };
   canvas.onpointermove = (e) => {
     const [x, y] = local(e);
     if (!fingers.has(e.pointerId)) {
       if (e.pointerType === 'mouse') {
+        if (!pinned && !fingers.size) {
+          dismissInfo();
+          hoverTimer=setTimeout(()=>inspectSky(x,y,false),300);
+        }
         const k = hitAt(x, y);
         canvas.style.cursor = k ? 'zoom-in' : '';
         if (k !== hover) {
@@ -4263,6 +4374,7 @@
       }
       return;
     }
+    if(held && fingers.size===1)return;
     fingers.set(e.pointerId, [x, y]);
     if (fingers.size > 1) {
       changeZoom((baseFov * pin) / pinch());
@@ -4289,7 +4401,9 @@
   };
   function release(e) {
     if (!fingers.has(e.pointerId)) return;
+    clearTimeout(holdTimer);
     fingers.delete(e.pointerId);
+    if(held){held=false;return;}
     if (fingers.size) {
       [dragX, dragY] = [...fingers.values()][0];
       panAz = az;
