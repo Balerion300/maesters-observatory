@@ -11,3 +11,6 @@ A useful correction can be as small as a different reading of one word. Start by
 For example, to question the date of the duel, distinguish the capture, the release, the last campfire and the duel itself. They occupy four positions in the account. A single number of days without two endpoints cannot resolve the disagreement.
 
 The [paper](publication/research/index.html) sets out the argument. The [methods](publication/research/methods.html) list the tolerances. The [rights inventory](RIGHTS.md) records the current scope of this review copy.
+## Offering a new constellation drawing
+
+Use the [artist’s guide](artists/README.md) and [credit slip](artists/credit.txt). A finished PNG and the proposed credit and licence are sufficient. Please say whether you worked from our drawing, made your own or used an AI tool. Do not include private contact details in a public contribution. The editors will check the landmarks and the view in the sky before deciding whether to include a drawing.

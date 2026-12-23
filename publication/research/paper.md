@@ -4,6 +4,14 @@ We have attempted to reconstruct the constellations of *A Song of Ice and Fire* 
 
 We fitted a lunar month of 29½ days separately to two pairs of novels. All thirteen groups of lunar observations in *A Clash of Kings* and *A Storm of Swords* could be accommodated within two days of their proposed dates, as against ten of seventeen in *A Feast for Crows* and *A Dance with Dragons*. Where the compilers used the Moon in dating a chapter, agreement with their date tells us very little about how closely George R. R. Martin kept track of its phases.
 
+## Previous work {#previous}
+
+In [*Red Comets and Red Stars*](https://signumuniversity.org/wp-content/uploads/2016/11/Mythmoot2_Larsen_Astronomy-in-Fantasy.pdf#page=5), a paper for [Mythmoot II](https://signumuniversity.org/mythmoot/mythmoot-2013/), Kristine Larsen drew attention to two details of particular interest to us. One is the bright white star in the hilt of the Sword of the Morning. The other is the frequency with which trees obscure the Moonmaid, from which Larsen inferred that the constellation lies fairly far south. Our choice of Rigel for the pommel of the Sword and of seven stars in Virgo for the Moonmaid can be judged against these descriptions.
+
+An illustrated *Map of the Western Constellations* was made for HBO’s *Game of Thrones*. According to [Heritage Auctions, lot 89790](https://entertainment.ha.com/itm/movie-tv-memorabilia/props/constellation-sea-chart-from-game-of-thrones-hbo-r-original-2011-2019-/a/7366-89790.s), a corner of the chart can be seen among Arya’s maps in the final episode. The auction photograph shows, among other figures, a sow, a horse, a galley and a woman carrying a lantern. We have taken the last of these to be the Crone. In our own drawing we confined ourselves to her lantern.
+
+As far as we have been able to determine, the Observatory is the first attempt to reconstruct the night sky of *A Song of Ice and Fire* in an interactive planetarium using the stars of our own sky and the observations recorded in the novels.
+
 ## The constellations of Westeros {#sky}
 
 Of the 8,795 stars in our catalogue, very few can be identified individually from the descriptions in the novels. More often we have to consider which other stars a character sees, in what direction and at what hour. Where the hour is given in relation to sunrise or sunset, we have the further difficulty of allowing for the peculiarities of the seasons in Westeros.
@@ -23,6 +31,37 @@ George has [allowed that his world might be a little larger than ours](https://w
 <!-- plates -->
 
 The sixteen drawings represent eleven distinct groupings of stars. They comprise 75 stars in all, or 76 if we include the additional star proposed for the Crown. The [drawing register](register.html#drawings) identifies each star by its Hipparcos catalogue number and indicates its place in each figure.
+
+### The Crone’s Lantern {#lantern}
+
+In the case of the Crone’s Lantern it was the haze that interested us. In [*A Storm of Swords*, Davos VI](register.html#r79), Davos sees four bright stars enclosing a golden haze. There are any number of groups of four stars out of which one might make a lantern. What might Davos have seen between them?
+
+About halfway between the W of Cassiopeia and the brighter stars of Perseus is the [Double Cluster in Perseus](https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-14/). Seen through binoculars, NGC 869 and NGC 884 are quite distinct. To the naked eye, on a sufficiently dark night, they appear as a single hazy patch.
+
+Two of the stars at one end of the W, Segin and Ruchbah, serve for the upper part of our lantern. For the feet we have used θ and γ Persei. Join the four and the Double Cluster falls very nearly in the middle.
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 414" width="100%" role="img" aria-labelledby="lantern-title">
+<title id="lantern-title">The two clusters in Perseus lie inside the four stars of the Crone’s Lantern. North is up and east is to the left.</title>
+<rect width="720" height="414" rx="8" fill="#101e34"/>
+<g font-family="Georgia,serif" font-size="21" fill="#f1ebda">
+<path d="M 353 203 H 170" stroke="#d7ae65" stroke-width="1"/>
+<text x="30" y="185" fill="#f0cd88">Double Cluster</text>
+<text x="30" y="210" font-size="17">NGC 869 + 884</text>
+<text x="30" y="37" font-size="16" letter-spacing="2">NORTH ↑</text>
+<text x="690" y="378" text-anchor="end" font-size="16" letter-spacing="2">← EAST</text>
+<polygon points="427.49,48.53 516.64,115.26 270.88,382.52 208.95,274.80" fill="none" stroke="#9ab4cf" stroke-width="1.7"/>
+<circle cx="427.49" cy="48.53" r="5" fill="#fff"/><text x="443.49" y="54.53" text-anchor="start">Segin</text>
+<circle cx="516.64" cy="115.26" r="5" fill="#fff"/><text x="532.64" y="122.26" text-anchor="start">Ruchbah</text>
+<circle cx="270.88" cy="382.52" r="5" fill="#fff"/><text x="254.88" y="387.52" text-anchor="end">θ Persei</text>
+<circle cx="208.95" cy="274.80" r="5" fill="#fff"/><text x="192.95" y="281.80" text-anchor="end">γ Persei</text>
+<circle cx="365.30" cy="202.64" r="11" fill="#edb851" opacity=".23"/><circle cx="365.30" cy="202.64" r="3.7" fill="#ffd888"/>
+<circle cx="354.69" cy="203.33" r="11" fill="#edb851" opacity=".23"/><circle cx="354.69" cy="203.33" r="3.7" fill="#ffd888"/>
+</g></svg>
+<figcaption>The Crone’s Lantern. The positions are taken from the Observatory, with north at the top. The centres of the two clusters are about 0.46° apart. The symbols are enlarged.</figcaption>
+</figure>
+
+We have taken the colour from Davos’s description. In the [Observatory](../../dome/index.html#lantern) the haze remains when the drawing is turned off. Whether George had the Double Cluster in mind is another matter. What pleased us about this identification was that we could account for the light of the lantern as well as its shape.
 
 ### The eye of the rider and the eye of the dragon
 
@@ -266,9 +305,17 @@ George has [recalled writing in WordStar on a DOS machine](https://georgerrmarti
 
 There is at least one instance in which George has told us that what was happening in our own sky had some bearing on what he wrote. Asked whether the appearance of the red comet owed anything to the Battle of Hastings, he [replied on 12 June 2002](https://www.westeros.org/Citadel/SSM/Entry/1214) that he had drawn on Shakespeare’s *Julius Caesar* and on the comets in the sky while he was writing. He did not specify which comets.
 
-If George occasionally drew on what he saw of the sky as he wrote, the relevant interval would be the time he took to write the chapters in question. If George wrote several of Jon’s chapters in succession, the time that passed for Jon might approximate the time George spent writing them. A long interruption between chapters, or a revision shortening Jon’s journey, could put the two quite out of step. We seldom know when George wrote a particular passage.
+The night Jon took Ygritte captive affords a rather good illustration of the difficulty of dating an observation. Jon sees the Moon in *A Clash of Kings*, Jon VI. We learn where the Thief was that same night from Ygritte in *A Storm of Swords*, Jon III. The two references have a single date in the story. They may have been written a considerable time apart.
 
-George has described the [difficulties he encountered in establishing the chronology](https://georgerrmartin.com/notablog/2011/05/19/talking-about-the-dance/) during the years he spent writing *Feast* and *Dance*. The compilers of the Timeline may also have separated scenes George intended to be contemporaneous.
+The [index of the June 1997 partial manuscript of *A Clash of Kings*](https://docs.google.com/spreadsheets/d/e/2PACX-1vSQJj1MMr--OsVmCUiIEyWV7jwoBDnFTbA5-1sVbDcZTjUYmKmmuN0ruPApPUEdo98EglqhiKHKRNYJ/pubhtml?gid=1228057788&single=true) identifies material from Jon I and Jon III. It gives us no date for Jon VI. The novel was [published in Britain in 1998](https://awoiaf.westeros.org/index.php/A_Clash_of_Kings). By June of the following year George was well along with *A Storm of Swords*.
+
+We know from our own dealings with George that on 15 June 1999 he finished a chapter containing a sword fight. We understand this to have been the trial by combat between Sandor Clegane and Beric Dondarrion ([*A Storm of Swords*, Arya VI](https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_34)). We mention this because it places his work on Arya’s travels in the riverlands in the very month in which Mars and Spica were so close together in our own sky.
+
+The question of some interest to us is whether he was also writing about Jaime’s travels through the riverlands. The [index of the July 1999 partial manuscript](https://docs.google.com/spreadsheets/d/e/2PACX-1vSQJj1MMr--OsVmCUiIEyWV7jwoBDnFTbA5-1sVbDcZTjUYmKmmuN0ruPApPUEdo98EglqhiKHKRNYJ/pubhtml?gid=189047050&single=true) lists Jaime chapters beginning on pp. 27, 148 and 399. Only the first is identified with its published counterpart. George might well have been writing Jaime shortly before or after he wrote Arya’s account of the duel. We cannot say when he wrote the passage in Jaime IV in which Jaime looks up at the Crown. Much the same difficulty arises with the two Jon chapters listed on pp. 95 and 279.
+
+*A Storm of Swords* appeared in 2000, two years after *A Clash of Kings*. The interval between the publication of *A Feast for Crows* in 2005 and *A Dance with Dragons* in 2011 gives a rather misleading impression of how long George spent on some of the chapters in the latter book. As we have seen, versions of Tyrion IV and Daenerys III already existed in October 2003. George [divided the manuscript in June 2005](https://georgerrmartin.com/notablog/2011/05/19/talking-about-the-dance/). In January 2006 he had 542 finished manuscript pages of *Dance*. In March 2008 he submitted 596. The difference of 54 pages tells us very little about the amount of writing he did in the intervening two years.
+
+If George wrote several chapters dealing with the same character in fairly quick succession, he might readily have kept in mind how full the Moon had been when he last left the character. It need have been no more complicated than that. If he had occasion to shorten a journey several years after writing it, we can well imagine his overlooking a reference to the Moon at one end or the other. The same apparent discrepancy would arise if the compilers of the Timeline allowed too little time for the journey.
 
 ## The view from Santa Fe {#santafe}
 
@@ -294,7 +341,7 @@ We can give Jaime, Jon and Davos the stars they describe on the nights proposed 
 
 Allowing a difference of two days in either direction, we could account for all thirteen groups of lunar observations in *Clash* and *Storm* on a single calendar. The corresponding figure for *Feast* and *Dance* was ten of seventeen. *A Game of Thrones* taken on its own gave us considerably more difficulty than either *Clash* or *Storm*, so there is little basis for suggesting a progressive loss of accuracy over the five novels.
 
-What we find suggestive is the extent of the agreement over a run of chapters, in some instances extending from one book into the next. We rather suspect that George did make a point of keeping track of the Moon on occasion. It would have been easier to do so when he was writing the books in fairly quick succession. The years he spent writing and rewriting *Feast* and *Dance*, and the considerable rearrangement of the material in the course of doing so, may well account for some of the difference. We cannot say how much of it is due to errors in the dates we have adopted. There are too few comparable observations of the fixed stars in the last two books to extend the argument to the constellations.
+What strikes us particularly about *Clash* and *Storm* is that we gained nothing by giving each book a lunar calendar of its own. The minimum adjustment to the proposed dates was eight days in either case. We rather suspect that George did make a point of keeping track of the Moon on occasion. It would have been easier to do so when he was writing the books in fairly quick succession. The years he spent writing and rewriting *Feast* and *Dance*, and the considerable rearrangement of the material in the course of doing so, may well account for some of the difference. We cannot say how much of it is due to errors in the dates we have adopted. There are too few comparable observations of the fixed stars in the last two books to extend the argument to the constellations.
 
 It had not occurred to us to ask George whether he ever consulted a star chart or a planetarium program, or how often he took advantage of what he could see of the night sky in Santa Fe. Perhaps on some future occasion we shall have the opportunity to ask him. In the meantime, we have had a good deal of fun trying to work out what a maester might have put on his chart.
 

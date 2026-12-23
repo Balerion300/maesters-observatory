@@ -8,6 +8,7 @@ node_modules/
 *.db
 *.log
 *.zip
+!artists/artist-kit.zip
 .DS_Store
 .vscode/
 .idea/

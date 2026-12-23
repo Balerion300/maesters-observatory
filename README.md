@@ -71,6 +71,10 @@ python -B panorama.py --proof skirling
 
 The proof leaves the supplied skies intact. To replace a baked horizon in a working copy use `--install` in place of `--proof`, then run `node ../dome/workshop/render.cjs --index`. The optional guide generator `node ../dome/workshop/guide.cjs` also needs Python’s astronomy-engine and NumPy packages. It rewrites the comparison data, figures and notices.
 
+## Draw your own constellations
+
+The [illustrator’s desk](artists/index.html) shows where the stars fall in each of the sixteen drawings. Load your own PNG to check it against the stars and save a copy for the dome. The [artist’s guide](artists/README.md) covers layered Photoshop templates, separate PNG guides, a medieval manuscript example, AI-assisted work, hosting and credits. [Download the artist kit](artists/artist-kit.zip) (20 MB). Extract the ZIP and open **index.html** to use the desk alongside the templates.
+
 ## About this copy
 
 This is a candidate for review before any public release. The [rights inventory](RIGHTS.md) distinguishes our work, outside sources and third-party notices. The film, sound recordings, personal drafts, private source texts and deployment tools are outside this edition. [How to propose a correction](CONTRIBUTING.md) explains how to cite a passage or offer a different interpretation. [Citation metadata](CITATION.cff) accompanies this copy.

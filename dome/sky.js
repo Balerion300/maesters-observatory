@@ -87,6 +87,7 @@
   const isHigh = () => story === 'jaime' || !!higher?.checked,
     jaime = () => sceneKey() === 'jaime';
   const topJewel = 1913; // HIP 76307 · μ Coronae Borealis
+  const rigel = 6; // HIP 24436 · the white star in the Sword’s pommel
   const rate = (0.25 + 360 / 365.25 / 1440) * R;
   const stellarDay = (2 * PI) / rate;
   const duration = (m) =>
@@ -1202,6 +1203,7 @@
       const [x, y] = proj(v);
       if (x < -12 || y < -12 || x > w + 12 || y > h + 12) continue;
       const isEye = i === 46 && !earth,
+        isHilt = i === rigel && !earth && groups.sword.ids[0] === rigel,
         hot = culture.value !== '2' && anchors.has(i) && (i !== topJewel || isHigh()),
         fade = clamp((z + 0.01) * 9, 0.03, 1) * clamp((7.35 - m - 4.9 * twi) / 1.8, 0.025, 1);
       if (fade < 0.035 && !hot) continue;
@@ -1241,11 +1243,11 @@
         g.arc(x, y, r, 0, 2 * PI);
         g.fill();
       }
-      if (isEye) {
+      if (isEye || isHilt) {
         g.globalAlpha = alpha;
-        g.fillStyle = '#e7fcff';
+        g.fillStyle = isHilt ? '#ffffff' : '#e7fcff';
         g.beginPath();
-        g.arc(x, y, r * 0.54, 0, 2 * PI);
+        g.arc(x, y, r * (isHilt ? 0.84 : 0.54), 0, 2 * PI);
         g.fill();
       }
     }

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The illustrator’s desk · Westeros.org</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1524;color:#e5e9f2;font:16px/1.5 system-ui}main{max-width:1180px;margin:auto;padding:3vw}header{border-bottom:1px solid #354050;margin-bottom:24px;padding-bottom:14px}small,h2{color:#ecc98b;text-transform:uppercase;letter-spacing:.16em;font:600 12px/1.6 system-ui;letter-spacing:.16em}h1{font:normal clamp(32px,5vw,54px) Georgia;margin:7px 0}article{display:grid;grid-template-columns:1.55fr 1fr;gap:32px}section{min-width:0}figure{position:relative;margin:0;background:radial-gradient(ellipse at 38% 36%,#233758,#0b1429 80%);box-shadow:0 0 0 1px #42526b}canvas,img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}#art{mix-blend-mode:screen;opacity:.73}#field{max-width:100%;margin:auto;position:relative}p,li{color:#bccbdd;font-size:14px}ol{padding-left:26px}li::marker{color:#eec887}strong{color:#fff}select,button,textarea{width:100%;padding:11px;background:#15263e;border:1px solid #536984;border-radius:4px;color:#fff;font:inherit}button{background:#e8c488;color:#172135;cursor:pointer}button:disabled{opacity:.5;cursor:default}input{max-width:100%;accent-color:#e4bd7d}summary,a{color:#edd29f;cursor:pointer}details{margin-top:16px;border-top:1px solid #354050;padding-top:12px}textarea{font:14px/1.5 system-ui}label{display:inline-block;margin:6px 12px 6px 0;font-size:14px}h2{margin:16px 0 4px}aside{position:sticky;top:15px;align-self:start}#msg{min-height:40px} @media(max-width:740px){article{display:block}aside{position:static}main{padding:18px}}
+</style>
+<main><header><small>Westeros.org &nbsp; / &nbsp; The Maester’s Observatory</small><h1>The illustrator’s desk</h1></header>
+<article><aside>
+<figure><div id="field"><img id="art" alt="Reference"><canvas id="marks"></canvas></div></figure>
+<label><input type="checkbox" id="dots" checked> Stars</label><label><input type="checkbox" id="lines" checked> Lines</label><label><input type="checkbox" id="numbers" checked> Numbers</label><label><input type="checkbox" id="show" checked> Artwork</label>
+<p>Flat template view. The Observatory projects the drawing onto a curved sky. The stars and lines here are guides and stay out of the exported file.</p>
+</aside><section>
+<label for="pick">Choose a drawing</label><select id="pick"></select><p id="info"></p>
+<h2>01 &nbsp; Draw</h2><p id="path"></p><p>Paint on <strong>Your drawing</strong>. Hide the reference and all guides. Export just your artwork as a transparent PNG or light ink on pure black. Keep the whole canvas.</p>
+<ol id="list"></ol>
+<h2>02 &nbsp; Check your PNG</h2><input aria-label="Load your own PNG" type="file" id="upload" accept="image/png"><p id="msg" role="status">Your file stays on this device.</p>
+<button id="save" disabled>Save for the Observatory</button>
+<p id="install"></p>
+<details><summary>Try a medieval manuscript style</summary><p>Use layout.png as a composition reference with the prompt below. Paste the result on a new layer, then adjust each feature by hand. Recheck the numbers before exporting.</p><textarea id="prompt" readonly rows="10" aria-label="Example prompt"></textarea></details>
+<details><summary>Share a drawing</summary><p>See <a href="README.md">the artist’s guide</a> and fill out <a href="credit.txt">the credit slip</a>. Include your PNG, tell us how you made it and specify the terms on which others can use it. Nothing is submitted from this page.</p></details>
+</section></article></main>
+<script src="charts.js"></script><script>
+const el=id=>document.getElementById(id),pick=el('pick'),art=el('art'),marks=el('marks'),save=el('save'),upload=el('upload');
+let source=null, revision=0;
+for(const [k,d] of Object.entries(charts))pick.add(new Option(d.name,k));
+function paint(){
+ const d=charts[pick.value],ctx=marks.getContext('2d');
+ ctx.clearRect(0,0,d.w,d.h);art.style.visibility=el('show').checked?'visible':'hidden';
+ if(el('lines').checked)for(const path of d.lines){
+ ctx.beginPath();for(const i of path)ctx.lineTo(...d.marks[i].slice(0,2));ctx.lineWidth=2;ctx.strokeStyle='#7edff5';ctx.stroke()}
+ d.marks.forEach(([x,y],i)=>{
+ if(el('dots').checked){ctx.fillStyle='white';ctx.beginPath();ctx.arc(x,y,5,0,7);ctx.fill();ctx.strokeStyle='#ebbc75';ctx.lineWidth=2;ctx.beginPath();ctx.arc(x,y,13,0,7);ctx.stroke()}
+ if(el('numbers').checked){ctx.font='bold 30px Georgia';ctx.strokeStyle='#0b1524';ctx.lineWidth=5;ctx.strokeText(i+1,x+16,y-10);ctx.fillStyle='#ffda91';ctx.fillText(i+1,x+16,y-10)}
+ })
+}
+function reset(){
+ ++revision;source=null;save.disabled=true;upload.value='';
+ const k=pick.value,d=charts[k],folder='templates/'+k+'/';
+ el('msg').textContent='Your file stays on this device.';
+ el('field').style.cssText='aspect-ratio:'+d.w+'/'+d.h+';width:'+75*d.w/d.h+'vh';
+ marks.width=d.w;marks.height=d.h;
+ art.onerror=()=>{art.onerror=null;art.src='../dome/plates/'+k+'.png'};
+ art.src=folder+'current.png';art.alt=d.name;
+ el('path').textContent='In the extracted artist kit open '+folder+k+'.psd or use the separate PNG layers in that folder.';
+ el('info').textContent=d.w+' × '+d.h+' px • '+d.marks.length+' stars'+(k==='hanging-cradle'?' • The dome mirrors this image. Do not flip it.':'');
+ el('install').textContent='In your own copy replace dome/plates/'+k+'.png and reload the sky.';
+ el('list').replaceChildren();
+ for(const [x,y,label,name,hip] of d.marks){let row=document.createElement('li');row.textContent=label+' · '+name+' · HIP '+hip+' ('+x+', '+y+')';el('list').append(row)}
+ el('prompt').value='Illustrate '+d.name+' as a miniature from a late medieval astronomical manuscript. Use fine shell-gold outlines, a few folds in pale ultramarine and sparse cross-hatching. Leave the field pure black. Preserve the full '+d.w+' × '+d.h+' canvas and pose. Match these features in pixels from the top left: '+d.marks.map(([x,y,l])=>l+' at '+x+', '+y).join('; ')+'. Leave room for real stars. Omit guide marks, lettering, stars, parchment, border and scenery.';
+ paint()
+}
+pick.onchange=reset;pick.value='maid';reset();
+for(const box of document.querySelectorAll('input[type=checkbox]'))box.onchange=paint;
+upload.onchange=async()=>{
+ const f=upload.files[0];if(!f)return;
+ const rev=++revision,d=charts[pick.value];save.disabled=true;
+ try{
+ const sig=new Uint8Array(await f.slice(0,24).arrayBuffer());
+ if(sig.length!==24||sig.slice(0,8).join()!=='137,80,78,71,13,10,26,10')throw Error('Choose a PNG.');
+ const v=new DataView(sig.buffer);if(v.getUint32(16)!==d.w||v.getUint32(20)!==d.h)throw Error('Wrong canvas size. Export the entire '+d.w+' × '+d.h+' px canvas.');
+ const bmp=await createImageBitmap(f);if(rev!==revision){bmp.close();return}
+ const out=document.createElement('canvas');out.width=d.w;out.height=d.h;
+ const ctx=out.getContext('2d');ctx.fillStyle='black';ctx.fillRect(0,0,d.w,d.h);ctx.drawImage(bmp,0,0);bmp.close();
+ const p=ctx.getImageData(0,0,d.w,d.h).data;
+ let bright=0;for(let i=0;i<p.length;i+=4)if(Math.max(p[i],p[i+1],p[i+2])>12)bright++;
+ if(!bright)throw Error('The drawing is empty or too dark. Use light strokes on transparency.');
+ if(bright>d.w*d.h*.85)throw Error('Most of this canvas would light up. Remove the background and try again.');
+ source=out;art.onerror=null;art.src=out.toDataURL();el('show').checked=true;paint();
+ el('msg').textContent='Size checked. Inspect each star and make sure you hid the guides in your drawing app.';save.disabled=false
+ }catch(e){if(rev===revision){art.style.visibility='hidden';el('show').checked=false;el('msg').textContent=e.message}}
+};
+save.onclick=()=>{if(!source)return;const a=document.createElement('a');a.download=pick.value+'.png';a.href=source.toDataURL();a.click()};
+</script></html>
