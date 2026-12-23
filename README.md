@@ -54,7 +54,7 @@ python -B publication/research/stellar.py --centuries
 python -B publication/research/comparison.py --all
 ```
 
-**Optional builds**. The prebuilt pages are ready to read. To rebuild them, install Python Markdown 3.7 and run `python -B publication/build.py`. For the print edition add ReportLab and Pillow with WebP support, then run `python -B publication/print_edition.py`. Fonts may affect pagination. The illustrated sources are the plates in [dome/plates](dome/plates) and the registration data in [sky.js](dome/sky.js).
+**Optional builds**. The prebuilt pages are ready to read. To rebuild them, install Python Markdown 3.7 and run `python -B publication/build.py`. For the current print edition run `node publication/print.cjs` with Playwright and Chrome installed. Fonts may affect pagination. The illustrated sources are the plates in [dome/plates](dome/plates) and the registration data in [illustrations.json](model/illustrations.json).
 
 **Browser tests**. Use Node.js 24 with Playwright, Chrome and Sharp available to Node. In the folder `dome`, run the following command. The inputs are local files. Leave `OBS_SITE` and `OBS_VISITOR` unset.
 

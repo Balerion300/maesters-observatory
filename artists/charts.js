@@ -636,50 +636,50 @@ const charts = {
   "h": 1536,
   "marks": [
    [
-    843,
-    837,
-    "Fingertips",
+    805,
+    886,
+    "Lower fingertips",
     "Spica",
     "65474"
    ],
    [
-    266,
-    782,
-    "Sleeve",
+    332,
+    710,
+    "Trailing fingertips",
     "Heze",
     "66249"
    ],
    [
-    355,
-    286,
+    442,
+    246,
     "Hair",
     "Minelauva",
     "63090"
    ],
    [
-    699,
-    250,
+    749,
+    254,
     "Eye",
     "Porrima",
     "61941"
    ],
    [
-    305,
-    1429,
-    "Train",
+    270,
+    1226,
+    "Trailing toes",
     "Syrma",
     "69701"
    ],
    [
-    608,
-    1440,
-    "Hem",
+    452,
+    1299,
+    "Pointed toes",
     "Kang",
     "69427"
    ],
    [
-    690,
-    594,
+    694,
+    600,
     "Clasp",
     "θ Virginis",
     "64238"

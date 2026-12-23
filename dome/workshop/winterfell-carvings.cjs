@@ -728,68 +728,37 @@ module.exports = function winterCarvings(t) {
         const col = i < 2 || i > 29 || j === 19 ? ashlar : rgb(0x9ca5a6);
         F([sheet(a, c), sheet(b, c), sheet(b, e), sheet(a, e)], col, 'cloth');
       }
-    const ink = rgb(0x333e4b);
-    const stitch = (pts, c = ink) => {
-      const outline = pts.map(([u, v]) => sheet(u, 0.19 + (v * w) / h, 0.072));
-      const mean = pts.reduce(([u, v], [x, y]) => [u + x / pts.length, v + y / pts.length], [0, 0]);
-      const center = sheet(mean[0], 0.19 + (mean[1] * w) / h, 0.097);
-      for (let j = 0; j < outline.length; j++)
-        F([center, outline[j], outline[(j + 1) % outline.length]], c, 'cloth');
+    // A direwolf at a run. Short sections follow the folded linen, so
+    // the snout, paws and streaming brush remain clear on the folds.
+    const ink = rgb(0x293340), grey = rgb(0x46525e);
+    const stitch = (pts, c = ink, lift = 0.037) => {
+      const hem = (u,v) => sheet(u, 0.19 + v*w/h, lift);
+      const outline = pts.map(([u,v]) => hem(u,v));
+      const mean = pts.reduce(([u,v],[x,y])=>[u+x/pts.length,v+y/pts.length],[0,0]);
+      const center = hem(...mean);
+      for (let j=0;j<outline.length;j++)
+        F([center,outline[j],outline[(j+1)%outline.length]],c,'cloth');
     };
-    stitch([
-      [0.13, 0.37],
-      [0.24, 0.32],
-      [0.27, 0.14],
-      [0.36, 0.26],
-      [0.44, 0.22],
-      [0.42, 0.37],
-      [0.31, 0.45],
-      [0.16, 0.42],
-    ]);
-    stitch([
-      [0.29, 0.34],
-      [0.49, 0.31],
-      [0.67, 0.35],
-      [0.78, 0.42],
-      [0.67, 0.54],
-      [0.46, 0.51],
-      [0.31, 0.57],
-    ]);
-    stitch([
-      [0.65, 0.35],
-      [0.82, 0.33],
-      [0.9, 0.26],
-      [0.86, 0.42],
-      [0.74, 0.47],
-    ]);
-    stitch([
-      [0.32, 0.48],
-      [0.4, 0.51],
-      [0.21, 0.69],
-      [0.098, 0.67],
-      [0.17, 0.61],
-    ]);
-    stitch([
-      [0.34, 0.49],
-      [0.46, 0.5],
-      [0.57, 0.66],
-      [0.49, 0.69],
-      [0.39, 0.59],
-    ]);
-    stitch([
-      [0.58, 0.46],
-      [0.68, 0.49],
-      [0.61, 0.71],
-      [0.49, 0.72],
-      [0.58, 0.63],
-    ]);
-    stitch([
-      [0.68, 0.43],
-      [0.78, 0.41],
-      [0.86, 0.65],
-      [0.93, 0.74],
-      [0.83, 0.73],
-    ]);
+    // Two pairs of legs, one extended and one tucked beneath the chest.
+    stitch([[0.29,0.39],[0.39,0.43],[0.23,0.55],[0.14,0.65],[0.09,0.65],[0.125,0.6]]);
+    stitch([[0.39,0.4],[0.47,0.46],[0.35,0.56],[0.281,0.566],[0.32,0.515]],grey);
+    stitch([[0.28,0.555],[0.37,0.544],[0.416,0.533],[0.40,0.58],[0.31,0.585]],grey);
+    stitch([[0.52,0.415],[0.59,0.361],[0.68,0.47],[0.745,0.55],[0.61,0.498]],grey);
+    stitch([[0.617,0.37],[0.69,0.364],[0.746,0.47],[0.814,0.534],[0.77,0.557],[0.673,0.496]]);
+    stitch([[0.746,0.51],[0.811,0.534],[0.851,0.639],[0.828,0.675],[0.78,0.682],[0.803,0.622]]);
+    // Brush, haunches, saddle and ruff.
+    stitch([[0.63,0.322],[0.732,0.306],[0.81,0.278],[0.881,0.304],
+      [0.925,0.337],[0.843,0.355],[0.78,0.334],[0.66,0.353]]);
+    stitch([[0.47,0.254],[0.584,0.271],[0.659,0.308],[0.704,0.405],[0.65,0.46],[0.536,0.414],[0.47,0.409]]);
+    stitch([[0.27,0.229],[0.39,0.223],[0.511,0.26],[0.53,0.398],[0.441,0.431],[0.354,0.476],[0.315,0.419]]);
+    stitch([[0.154,0.23],[0.241,0.183],[0.332,0.217],[0.386,0.319],[0.331,0.303],
+      [0.394,0.403],[0.259,0.389],[0.183,0.329]]);
+    // Laid-back ears, open jaws and silver guard hairs.
+    stitch([[0.18,0.232],[0.212,0.184],[0.302,0.164],[0.244,0.244]]);
+    stitch([[0.075,0.228],[0.127,0.228],[0.19,0.199],[0.22,0.267],[0.17,0.298],[0.124,0.264],[0.084,0.264]]);
+    stitch([[0.097,0.316],[0.153,0.311],[0.185,0.275],[0.239,0.336],[0.133,0.353]]);
+    stitch([[0.188,0.295],[0.343,0.334],[0.31,0.374]],grey,0.06);
+    stitch([[0.13,0.242],[0.176,0.229],[0.162,0.25]],ashlar,0.073);
   }
   // A shared stone porch links the Great Hall, armoury and main
   // keep. The hall alone has the wide paired oak doors facing the yard.

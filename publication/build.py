@@ -78,8 +78,8 @@ def hero(charts):
       <div class="lead">
         <p class="rubric">A study in <i>A Song of Ice and Fire</i></p>
         <h1>A sky for <br>Westeros</h1>
-        <p class="deck">Suppose the stars above Winterfell are our own. What would we recognise?</p>
-        <p class="abstract">An attempt to reconstruct a maester’s star chart from the books, and to find out how much the sky can tell us about the order of events.</p>
+        <p class="deck">The constellations and chronology of <i>A Song of Ice and Fire</i></p>
+        <p class="abstract">Elio M. García, Jr. and Linda Antonsson · Westeros.org</p>
         <a class="read-on" href="#begin">Read the paper <span aria-hidden="true">↓</span></a>
       </div>
       <div class="folio" id="seven" data-pattern="stallion">
@@ -203,7 +203,7 @@ def santafe_plate(charts):
 
 def charts_and_tables(charts,results):
     plates=f'''<figure class="pair"><div class="diptych"><div>{figure(charts,'cat')}<span>Shadowcat</span></div><div>{figure(charts,'sword')}<span>Sword of the Morning</span></div></div><figcaption>The Shadowcat reaches into Virgo. The Sword reaches into Eridanus. Each drawing uses its own scale. <a href="register.html#drawings">Identify the stars</a></figcaption></figure>'''
-    bearings=table(('Test','Long nights','Ordinary seasons'),[
+    bearings=table(('Test','Fixed declination','Terrestrial variation'),[
         ('Jon’s Sword at dawn',36,20),('Jaime’s four figures',184,139),
         ('Davos’s three bearings',308,313),('All three scenes',36,0)])
     chase=table(('Event','Worksheet','Trial A','Trial B'),[
@@ -257,10 +257,10 @@ def essay(key,md,widgets,note=''):
         source=source.replace('<!-- '+k+' -->',widget)
     assert '<!-- ' not in source
     toc=[('foreword','Personal note')] if note else []
-    toc.extend(re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>',source))
-    shorter={'sky':'Whose sky?', 'bearings':'Dating by the stars','moonmaid':'The Moonmaid','pursuit':'Seventeen days',
-             'year':'Seven nights', 'choices':'Which year?', 'dorne':'Arianne’s crown', 'backwards':'Counting backwards',
-             'desktop':'Old planetariums', 'writing':'How George might have worked', 'santafe':'Santa Fe in 1999', 'orbits':'Shared orbits','moon':'The lunar evidence','drafts':'Reordering the chapters','sources':'Sources and methods',
+    toc.extend(re.findall(r'<h2 id="([^"]+)">(.*?)</h2>',source))
+    shorter={'sky':'Constellations', 'bearings':'Stellar observations','moonmaid':'The Moonmaid','pursuit':'The Frostfangs',
+             'year':'The Observatory', 'choices':'1900–2099', 'dorne':'Shandystone', 'backwards':'Relative dates',
+             'desktop':'Planetarium software', 'writing':'Composition', 'santafe':'Santa Fe in 1999', 'orbits':'Shared orbits','moon':'Lunar chronology','drafts':'Manuscripts','sources':'Sources and methods',
              'evidence':'Evidence and dates','calendar':'Lunar calculation','composition':'Draft witnesses',
              'directions':'The geometry','repeat':'Reproduction'}
     anchors=''.join(f'<a href="#{tag}">{shorter.get(tag,name)}</a>' for tag,name in toc)

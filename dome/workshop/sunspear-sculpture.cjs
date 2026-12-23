@@ -134,21 +134,38 @@ module.exports = function sculpt(t, [sunX, sunY]) {
   function hanging(p, w, h, phase = 0) {
     const cloth = (u, v, d = 0) =>
       p(u * w, -v * h, d + 0.078 * w * cos(4.6 * PI * u + v * 0.78 + phase) + 0.14 * w * v * v + 0.13 * w);
-    const n = 18;
+    // The Martell sun is red on orange. The yellow spear runs from the
+    // lower fly to the upper hoist. Fold the embroidery with the field.
+    const n = 36, field = rgb(0xe18228), sunRed = rgb(0xb82019);
     for (let i = 0; i < n; i++)
-      for (let j = 0; j < 10; j++) {
+      for (let j = 0; j < 20; j++) {
         const a = i / n - 0.5,
           b = a + 1 / n;
-        const at = (u, j) => cloth(u, j * 0.1 * (1 - 0.17 * (1 - 2 * abs(u))));
-        F([at(a, j), at(b, j), at(b, j + 1), at(a, j + 1)], i === 0 || i === n - 1 ? brass : red, 'cloth');
+        const at = (u, j) => cloth(u, j * 0.05 * (1 - 0.17 * (1 - 2 * abs(u))));
+        F([at(a, j), at(b, j), at(b, j + 1), at(a, j + 1)], i === 0 || i === n - 1 ? brass : field, 'cloth');
       }
     link(p(-0.67 * w, 0, w * 0.14), p(0.67 * w, 0, w * 0.14), w * 0.049, bronze, 'gold');
-    const on = (r, a) =>
-      p(cos(a) * r * w, sin(a) * r * w - 0.36 * h, w * (0.258 + 0.029 * cos(4.6 * PI * cos(a) * r + phase)));
-    circle(14, (a, i, f) => {
-      F([on(0, 0), on(0.186, a - 0.5 * f), on(0.35, a), on(0.186, a + 0.5 * f)], high, 'gold');
+    const on = (x, y, d) => cloth(x, 0.36 - y * w / h, w * d);
+    const ray = (r, a) => on(cos(a) * r, sin(a) * r, 0.024);
+    circle(24, (a, i, f) => {
+      const col = i % 2 ? tint(sunRed,0.87) : sunRed;
+      for (let k=0;k<4;k++) {
+        const r = k * 0.052, s = r + 0.052;
+        F([ray(r,a), ray(s,a), ray(s,a+f), ray(r,a+f)], sunRed, 'cloth');
+      }
+      const m = a + f/2, bend = i%2 ? 0.042 : 0;
+      F([ray(0.207,a),ray(0.293,m-0.049+bend),ray(0.293,m+0.049+bend),ray(0.207,a+f)], col, 'cloth');
+      F([ray(0.293,m-0.049+bend),ray(i%2 ? 0.355 : 0.4,m),ray(0.293,m+0.049+bend)], col, 'cloth');
     });
-    link(on(0.42, 3.98), on(0.42, 0.84), 0.038 * w, cream, 'gold');
+    const dart = (t,r) => on((r-t)*Math.SQRT1_2,(r+t)*Math.SQRT1_2,0.052);
+    for (let i=-10;i<10;i++) {
+      const a=i*0.047, b=a+0.047;
+      F([dart(a,-0.019),dart(b,-0.019),dart(b,0.019),dart(a,0.019)], high, 'cloth');
+    }
+    for (const sign of sides) {
+      F([dart(0.393,0),dart(0.458,sign*0.056),dart(0.582,0)], sign>0 ? high : cream, 'cloth');
+      F([dart(-0.426,0),dart(-0.462,sign*0.034),dart(-0.522,0)], high, 'cloth');
+    }
   }
 
   function spear() {

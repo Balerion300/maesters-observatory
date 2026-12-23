@@ -2023,12 +2023,12 @@
     'Neck',
   ]);
   const maid = plate('maid', 'maid', 1024, 1536, [
-    'Fingertips',
-    'Sleeve',
+    'Lower fingertips',
+    'Trailing fingertips',
     'Hair',
     'Eye',
-    'Train',
-    'Hem',
+    'Trailing toes',
+    'Pointed toes',
     'Clasp',
   ]);
   const sword = plate('sword', 'sword', 1024, 1536, [
