@@ -1843,7 +1843,18 @@
       pins.map(([x, y]) => [x / W, y / W]),
       target,
     );
-    const ray = (x, y) => grid(...plane(x / W, y / W));
+    // Map the whole sword with one similarity in the tangent plane. The tip
+    // and guard are fixed stars. Blend into the cloth warp outside the weapon.
+    const ray = (x, y) => {
+      const pt = plane(x / W, y / W);
+      if (art !== 'lord') return grid(...pt);
+      const [X,Y] = pins[2], dx = pins[0][0]-X, dy = pins[0][1]-Y;
+      const a = ((x-X)*dx+(y-Y)*dy)/(dx*dx+dy*dy);
+      const b = ((x-X)*dy-(y-Y)*dx)/(dx*dx+dy*dy);
+      const [cx,cy] = target[2], u = target[0][0]-cx, v = target[0][1]-cy;
+      const t = clamp((x-890)/90,0,1)*clamp((865-y)/145,0,1);
+      return grid(pt[0]*(1-t)+t*(cx+a*u-b*v),pt[1]*(1-t)+t*(cy+a*v+b*u));
+    };
     const center = grid(offset[0] * R, offset[1] * R);
     // Insert the actual knots as vertices, including subpixel eye positions.
     // Bound the gaps in the rest of the mesh for smooth stereographic projection.
@@ -1853,7 +1864,7 @@
       for (let i = 1; i < split.length; i++) {
         const lo = split[i - 1],
           hi = split[i],
-          n = Math.ceil((hi - lo) / (W / 13));
+          n = Math.ceil((hi - lo) / (W / (art === 'lord' ? 48 : 13)));
         for (let j = 1; j < n; j++) list.push(lo + ((hi - lo) * j) / n);
         list.push(hi);
       }
@@ -1965,9 +1976,9 @@
     'Tail plume',
   ]);
   const lord = plate('horse', 'lord', 1225, 1284, [
-    'Staff tip',
+    'Sword tip',
     'Antler',
-    'Staff',
+    'Guard',
     'Buckle',
     'Leading boot',
     'Hem',

@@ -185,6 +185,15 @@ function mapFor(key) {
     V = max(t, min(tt, t + e)) + margin;
   let h = V - U,
     w = R - L;
+  // The Santa Fe replay and enlarged Spica chart share this projection.
+  // Hold their coordinate frame fixed when a new artist changes the silhouette.
+  if (key === 'maid') {
+    rot = 0.9749129762833052;
+    L = -0.21708007281761582;
+    U = -0.3611965359889024;
+    h = 0.6742384457182129;
+    w = 0.379732556189881;
+  }
   const flat = (v) => {
     let [x, y] = p(v);
     return [(x - L) / h, (y - U) / h];
@@ -453,7 +462,7 @@ async function build() {
     .replaceAll('*/', '');
   fs.writeFileSync(
     path.join(out, 'notices.txt'),
-    notices + '\nReference stars from D3-Celestial\n' + filmCredit.replace(/\r/g, ''),
+    notices + '\nReference stars from D3-Celestial\n' + filmCredit.replace(/\r/g, '') + "Typefaces\n\nThe Observatory and the film share three typefaces under the SIL Open\nFont License, version 1.1. Full copyright notices and licences accompany\neach typeface in the fonts directory.\n\nUncial Antiqua and Marcellus by Brian J. Bonislawsky, Astigmatic\nhttps://github.com/google/fonts/tree/main/ofl/uncialantiqua\nhttps://github.com/google/fonts/tree/main/ofl/marcellus\n\nAlegreya Italic by Juan Pablo del Peral and the Alegreya Project Authors\nhttps://github.com/google/fonts/tree/main/ofl/alegreya\n\n",
   );
   console.log(
     Object.keys(mesh).length,

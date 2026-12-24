@@ -568,23 +568,23 @@ const charts = {
   "h": 1284,
   "marks": [
    [
-    1084,
+    1063,
     181,
-    "Staff tip",
+    "Sword tip",
     "η Herculis",
     "81833"
    ],
    [
-    697,
-    202,
+    698,
+    206,
     "Antler",
     "π Herculis",
     "84380"
    ],
    [
-    1020,
-    596,
-    "Staff",
+    1032,
+    595,
+    "Guard",
     "ζ Herculis",
     "81693"
    ],
