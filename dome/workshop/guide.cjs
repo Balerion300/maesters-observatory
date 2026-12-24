@@ -52,7 +52,7 @@ function extractFigures() {
       }
     }
   setPlace('arianne', true);
-  const moon = possibleMoon(240);
+  const moon = possibleMoon(clock);
   setPlace('passage', true);
   const red = Array.from({ length: 57 }, (_, i) => wanderer(i - 28, openingMinute()));
   return {

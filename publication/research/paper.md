@@ -107,7 +107,13 @@ Our original choice of Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune
 
 ### The reconstruction at Shandystone
 
-We placed the Moon just above the Moonmaid’s hair in the illustration of Shandystone. We subsequently discovered that the orbit we had given the Moon would never bring it within 8.68° of that point. By altering the orientation of the orbit and the Moon’s initial position we were able to reproduce the disposition of the Moon and stars at 02:55 on day 279 of that model. The illuminated fraction of the Moon was then 48%, compared with nearly 98% in the illustration.
+We had originally given Arianne a nearly full Moon. On rereading [The Queenmaker](register.html#r60), we found that George gives no phase. Arianne sees Ser Gerold’s sword glimmer in the starlight. He then announces that the Moon is rising and that he can see Ser Arys approaching. It is only when Ser Gerold kneels before Myrcella that Arianne remarks on the moonlight in his eyes.
+
+At half past two on the morning of 9 December 2001, as seen from Santa Fe, a waning crescent stood between and a little above Porrima and Minelauva, the two stars we have taken for the Moonmaid’s head. About a third of the Moon’s disc was illuminated. Did George happen to notice it? We have no evidence that he did, or that he was working on this chapter at the time. The image may well have suggested itself to him in any case. Arianne is on her way to crown Myrcella.
+
+For [Arianne’s view](../../dome/index.html#arianne) we have kept the hour and longitude and moved the observer south to 24° N. At the hour we chose for their departure, only the upper part of the Moonmaid can be seen above the ruins. By 3:15 most of the figure is visible. By 3:45 all seven stars are in view. This allows for the ride if the party sets out at 2:30, though it leaves a long interval between sunset and the arrival of Ser Arys. We have no way of knowing how long Arianne waited.
+
+Our [earlier experiment](methods.html) put the Moon at a particular point in the drawing. The original model missed it by at least 8.68°. Changing the orientation of the lunar orbit and the Moon’s initial position gave us a match at 02:55 on day 279, with 48% of the disc illuminated. Neither experiment supplies a date for the journey.
 
 [Calculate the angular limit](sky.py) · [See the Moonmaid in the guide](../../dome/guide/index.html#moonmaid)
 

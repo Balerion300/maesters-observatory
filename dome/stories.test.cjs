@@ -33,7 +33,7 @@ function observe() {
       return [x / w, y / h];
     };
     const seen = v => dot(v, vert) > 0 && !behind(v) && point(v).every(a => a > 0 && a < 1);
-    const hair = fromEcliptic(inclinedCircle(187.1 * R, 137 * R, 5.145 * R));
+    const referenceMoon = [-0.983901047,-0.177454900,0.021177550];
     return {
       key: sceneKey(), t: clock, face: face.value, where: stationId(), day: observer.offset,
       sun: solarAltitude(clock), sunrise: timeString(solarMinutes(observer.length)), sunset: timeString(solarMinutes(0)),
@@ -43,7 +43,7 @@ function observe() {
       painted: hit.filter(x => x.visible && !behind(x.pos)).map(x => x.f.key),
       stars: (fig?.ids || []).filter(i => !seen(V(i))),
       spica: acos(dot(red, V(14))) / R, inView: seen(red),
-      hair: acos(clamp(dot(hair, lightAt('luna').v), -1, 1)) / R, moon: seen(lightAt('luna').v),
+      referenceGap: acos(clamp(dot(referenceMoon, lightAt('luna').v), -1, 1)) / R, moon: seen(lightAt('luna').v),
     };
   };
 }
@@ -137,7 +137,7 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
     assert.equal(await loc('[data-evening]').textContent(),'Sunset');
     assert.equal(await loc('[data-morning]').textContent(),'Sunrise');
     assert.equal(await loc('[data-night-hours]').textContent(), 'Sunset '+opening.sunset+' · Sunrise '+opening.sunrise);
-    const start = {thief:'19:00',morning:'08:16',stallion:'16:27',davos:'18:44',jaime:'20:29',sam:'21:15',arianne:'21:53',dunk:'22:24'};
+    const start = {thief:'19:00',morning:'08:16',stallion:'16:27',davos:'18:44',jaime:'20:29',sam:'21:15',arianne:'02:30',dunk:'22:24'};
     assert.equal(await loc('output').innerText(), start[key]);
     if (key === 'morning') {
       assert(Math.abs(opening.sun+6)<0.05);
@@ -154,7 +154,7 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
     assert.equal(c.key,key);
     assert.equal(c.all,true,tag);
     assert.ok(c.center.every(k => k>0.1 && k<0.9),tag+' '+c.center);
-    assert.deepEqual(c.stars,[], tag+' missing anchors');
+    assert.deepEqual(c.stars,key==='arianne'?[14,248,559,620]:[], tag+' missing anchors');
     assert.equal(await loc('[data-choice=site]').inputValue(), site);
     assert.equal(await loc('[data-study], [data-trial-panel], [data-book], #wn-watches').count(), 0);
     assert.equal(await loc('#story-note').isVisible(),false);
@@ -189,7 +189,10 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
       assert.ok((await loc('#story-text').textContent()).includes('north of west'));
     }
     if (key === 'arianne') {
-      assert.ok(c.hair < 0.1, JSON.stringify(c));
+      assert.ok(c.referenceGap < 0.01, JSON.stringify(c));
+      await tap('[data-story-times] button:nth-child(3)');
+      assert.equal(await loc('output').innerText(),'03:45');
+      assert.deepEqual((await read(fig)).stars,[]);
       assert.equal(c.moon,true);
     }
     if (key === 'morning') assert.deepEqual(

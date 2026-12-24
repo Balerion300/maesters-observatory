@@ -333,7 +333,14 @@
       if (isRed || isMoon) {
         light(sx, sy, 19, tone, 0.62);
         disc(sx, sy, isMoon ? 6 : 4, ink.dark, 0.9);
-        disc(sx, sy, isMoon ? 5.3 : 3.3, tone);
+        if (isMoon) {
+          ctx.beginPath();
+          ctx.arc(sx,sy,5.3,PI/2,1.5*PI);
+          ctx.ellipse(sx,sy,1.84,5.3,0,1.5*PI,PI/2,true);
+          ctx.fillStyle = tone;
+          ctx.globalAlpha = 1;
+          ctx.fill();
+        } else disc(sx,sy,3.3,tone);
       }
       ctx.setLineDash([]);
       ctx.beginPath();
@@ -480,7 +487,7 @@
     planetRoot.querySelector('[data-time]').hidden = id !== 'thief';
     readout.textContent = {
       thief: 'The red points mark two-week intervals. Theta Virginis marks her clasp.',
-      arianne: 'An imagined Moon above the Moonmaid’s hair, four hours after sunset at Shandystone.',
+      arianne: 'The waning crescent of 9 December 2001 above the Moonmaid’s head at Shandystone.',
       eclipse: '15 April 2014 · 07:45:40 UT. Mars and the eclipsed Moon plotted from JPL Horizons.',
     }[id];
     wanderer.choose('maid', nights[id]);

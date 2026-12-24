@@ -138,7 +138,7 @@
     smuggler: { day: 206, minutes: 96, view: 'sky', focus: ['ship', 'ice', 'lantern'], example: true },
     sam: { day: 256, minutes: 60, view: 'outlook', focus: [] },
     queenmaker: { day: 284, minutes: 755, view: 'south', focus: ['maid'] },
-    arianne: { lat: 24, longitude: 350, minutes: 240, view: 'maid', focus: ['maid'] },
+    arianne: { lat: 24, longitude: 257.43, minutes: 555, view: 'maid', focus: ['maid'] },
     passage: { lat: 62, longitude: 280, beforeDawn: 180, view: 'maid', focus: ['maid'] },
   };
   // Night numbers count from the evening of 11 September 299. The
@@ -151,7 +151,7 @@
   stellarTrials.thief.hour = modelHour('second');
   stellarTrials.queenmaker.beforeDawn = 180;
   let trials = stellarTrials;
-  const minuteAt = (hour) => (hour >= 12 ? hour-24 : hour) * 60 - observer.zero - 4*observer.lon;
+  const minuteAt = (hour) => (hour >= 12 ? hour-24 : hour) * 60 - solarMinutes(0);
   const openingMinute = () =>
     onRoad()
       ? observer.best
@@ -323,7 +323,7 @@
     // is common and the local meridian advances exactly by Δlongitude. At
     // local dusk the solar hour instead comes from this site's latitude.
     const zero = -interval.half - 4 * ref.lon;
-    const lst = trial && day == null ? sunRA + local.sunset : sunRA + PI + zero * rate + lon * R;
+    const lst = trial === trials.arianne ? 137.30334891336 * R - 645 * rate : trial && day == null ? sunRA + local.sunset : sunRA + PI + zero * rate + lon * R;
     const mu = V(topJewel),
       transit = mod(atan2(mu[1], mu[0]) - lst, 2 * PI) / rate;
     const best = transit <= length ? transit : transit - length < stellarDay - transit ? length : 0;
@@ -347,7 +347,7 @@
     };
     slider.max = length;
     if (visitor) {
-      const hours = 'Sunset ' + timeString(-local.half) + ' · Sunrise ' + timeString(length-local.half);
+      const hours = 'Sunset ' + timeString(solarMinutes(0)) + ' · Sunrise ' + timeString(solarMinutes(length));
       q('[data-night-hours]').textContent = hours;
       slider.setAttribute('aria-description', hours + ', local time.');
       slider.title = hours;
@@ -356,7 +356,7 @@
   setObserver();
   if (visitor) clock = observer.local.half;
   const meridian = (m) => observer.lst + m * rate;
-  const solarMinutes = (m) => m + observer.zero + 4 * observer.lon;
+  function solarMinutes(m) { return observer.trial === trials.arianne ? m - 405 : m + observer.zero + 4 * observer.lon; }
   const solarHour = (m) =>
     observer.trial && !dated()
       ? observer.sunset + ((2 * PI - 2 * observer.sunset) * m) / observer.length
@@ -392,7 +392,7 @@
     up = cross(right, forward);
     scale = usableHeight / (2 * tan((fov * R) / 4));
     const sunAlt = solarAltitude(clock);
-    sunDirection = observer.stellar ? lightAt('sol').v : eq(s - solarHour(clock), observer.dec);
+    sunDirection = observer.trial === trials.arianne ? decemberSky('Sun',clock) : observer.stellar ? lightAt('sol').v : eq(s - solarHour(clock), observer.dec);
     twi = clamp(1 + sunAlt / 16, 0, 1);
     twi = twi * twi * (3 - 2 * twi);
     night = 1 - twi;
@@ -580,9 +580,9 @@
     arianne: {
       chapter: 'The Queenmaker',
       stops: [
-        ['Moonrise', 'luna', 94],
-        ['Crowned', 'maid', 240],
-        ['Later', 'maid', 480],
+        ['Moonrise', 'luna', 494],
+        ['Crowned', 'maid', 555],
+        ['All seven stars', 'maid', 630],
       ],
     },
     passage: { chapter: 'The Thief · Orbit study', stops: [] },
@@ -722,9 +722,10 @@
     arianne: {
       name: 'Arianne', caption: 'The Moonmaid', title: 'The Moonmaid crowned',
       source: 'A Feast for Crows, The Queenmaker',
-      note: 'When Arianne leaves Shandystone, the Moon has crowned the Moonmaid. We made a separate sky for her ride. Look just above the Moonmaid’s hair.',
+      note: 'When Arianne leaves Shandystone, the Moon has crowned the Moonmaid. Look for the waning crescent above the two stars of her head.',
       why: 'Why a separate sky?',
-      timing: 'We allowed three hours to ride before dawn. On our proposed date, the Moonmaid’s head was still below the horizon then. For this illustration we placed the Moon over her hair four hours after sunset. The date of the ride remains open.',
+      timing: 'We allowed three hours to ride before dawn. On our proposed date, the Moonmaid’s head was still below the horizon then. George gives no phase. We chose the crescent visible from Santa Fe at 2:30 a.m. on 9 December 2001 and show it from Shandystone’s latitude. We have no idea whether George saw it.',
+      moments: [['Departure','maid',2.5], ['On the road','maid',3.25], ['All seven stars','maid',3.75]],
       reading: 'arianne', link: 'The crown at Shandystone',
     },
     dunk: {
@@ -2317,19 +2318,30 @@
       y = sin(b) * cos(tilt);
     return [cos(node) * x - sin(node) * y, sin(node) * x + cos(node) * y, sin(b) * sin(tilt)];
   }
+  function decemberLight(id,m) {
+    const day = Astronomy.MakeTime(new Date(Date.UTC(2001,11,9,11))).ut + (m-645)/1440 - stellarSky.reference;
+    const body = stellarSky.measure(id,day);
+    const [x,y,z] = body.v, a = -stellarSky.turn;
+    const v = id === 'w7' ? [x*cos(a)-y*sin(a),x*sin(a)+y*cos(a),z] : decemberSky(byId[id].earth,m);
+    return {...body,v};
+  }
+  function decemberSky(body, m) {
+    const t = new Date(Date.UTC(2001,11,9,11) + (m-645)*60000);
+    const q = Astronomy.Equator(body,t,new Astronomy.Observer(24,-105.95,0),false,true);
+    return eq(q.ra*15*R,q.dec*R);
+  }
   function possibleMoon(m = clock) {
     if (!observer.trial || observer.stellar) return null;
+    if (sceneKey() === 'arianne') return decemberSky('Moon',m);
     const phase = {
       jaime: +(orbit?.value ?? trials.jaime.longitude) === 330 ? [285, observer.transit] : null,
       davos: [240, 96],
       dunk: [9, 120],
-      arianne: [187.1, 240],
+
     }[sceneKey()];
     if (!phase) return null;
     const l = (phase[0] + ((m - phase[1]) * 360) / (27.32166 * 1440)) * R;
-    // In Dorne try a tilted lunar path and choose a node that takes it
-    // just over the hair. Elsewhere only the time of night is being tested.
-    return fromEcliptic(sceneKey() === 'arianne' ? inclinedCircle(l, 137 * R, 5.145 * R) : eq(l, 0));
+    return fromEcliptic(eq(l, 0));
   }
   // An orbit takes 365.25 days. Noon, dusk and the Moon can all differ
   // across lookouts, but a linked instant has just one set of stellar vectors.
@@ -2366,6 +2378,7 @@
           (dated() ? recurrence : observer.trial ? 0 : firstYear + elapsedYears) * wanderingSky.year;
   }
   function lightAt(id, m = clock) {
+    if (observer.trial === trials.arianne) return decemberLight(id,m);
     if (observer.stellar) return stellarSky.measure(id, timeForLights(m));
     if (id === 'sol') return { v: eq(meridian(m) - solarHour(m), observer.dec) };
     if (id === 'luna' && observer.trial && !dated()) {
@@ -2500,6 +2513,7 @@
   }
   // The original half-moon and crescent still follow their individual trials.
   function wanderer(day = dayOffset(), m = clock) {
+    if (observer.trial === trials.arianne) return decemberSky('Mars',m+day*1440);
     if (observer.stellar) return stellarSky.measure('red', timeForLights(m) + day).v;
     const anchor = dated() ? timeForLights(m) : (m - openingMinute()) / 1440;
     return wanderingSky.measure('red', day + anchor).v;
@@ -2547,6 +2561,7 @@
     const past = face.value === id ? 0.82 : 0.54;
     const atStep = (step) => {
       const days = (span * step) / 32;
+      if (observer.trial === trials.arianne) return decemberLight(id,clock+days*1440).v;
       if (observer.stellar) return stellarSky.measure(id, t + days).v;
       if (id === 'sol') {
         const a = observer.lambda + (days * 360 * R) / wanderingSky.year;
@@ -4612,6 +4627,7 @@
     }
     setPlace(place, true);
     if (art === 'cat') clock = observer.length * 0.5;
+    if (art === 'maid') clock = minuteAt(3.75);
     // On this trail the Sow sets behind a tree. Start the illustration
     // during twilight, before the hooves reach the branches. Dunk’s own
     // chapter link still opens at its original 74 minutes after dusk.

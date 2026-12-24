@@ -46,6 +46,10 @@ function exportSky() {
     };
     loc.horizon = Object.fromEntries(maps().map((f) => [f.art, bearing(f.center)]));
     loc.moon = possibleMoon();
+    if (key === 'arianne') {
+      loc.sun = decemberSky('Sun',clock);
+      loc.rise = Array.from({length:76},(_,i)=>[possibleMoon(clock+i),decemberSky('Sun',clock+i)]);
+    }
     loc.moonPos = loc.moon ? bearing(loc.moon) : null;
     setups[key] = loc;
   }
