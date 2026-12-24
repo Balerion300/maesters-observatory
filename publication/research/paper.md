@@ -371,7 +371,7 @@ The [Hipparcos](https://heasarc.gsfc.nasa.gov/W3Browse/all/hipparcos.html) and [
 
 ### Making your own star chart
 
-We should be very surprised if everyone agreed with us as to which stars make up the various constellations. We intend to make the Observatory available as an open source project on GitHub, together with the observations, references and calculations on which we have based our chart.
+We should be very surprised if everyone agreed with us as to which stars make up the various constellations. The Observatory is available as an open source project [on GitHub](https://github.com/Balerion300/maesters-observatory), together with the observations, references and calculations on which we have based our chart.
 
 If, for example, you have a better candidate for the jewel of the Crown, the editor allows you to substitute it for the star we chose and see when it would have been overhead on the road to Harrenhal. You can also change the date of an observation or the position of the observer, compare the result with ours and save your own version of the chart. None of this requires any knowledge of programming.
 

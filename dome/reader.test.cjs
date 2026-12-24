@@ -21,7 +21,7 @@ async function open(t) {
   ctx.setDefaultTimeout(12000);
   ctx.on('page', x => x.on('pageerror', e => errors.push(e.message)));
   ctx.on('response', r => { if (r.status()>=400) errors.push([r.status(),r.url()]) });
-  ctx.on('requestfailed', r => { if (r.failure()?.errorText!=='net::ERR_ABORTED') errors.push(r.url()) });
+  ctx.on('requestfailed', r => { if (r.failure()?.errorText!=='net::ERR_ABORTED') errors.push([r.failure()?.errorText,r.url()]) });
   const p = await ctx.newPage();
   const tap = (sel) => touch ? p.locator(sel).tap() : p.locator(sel).click();
   return { p, tap, errors, ctx };
@@ -138,6 +138,13 @@ test('Old Site bookmarks reach the sky or the reader', {skip:!remote, timeout:80
   ];
   for (const [prior,target] of cases) {
     await p.goto(address+prior,{waitUntil:'commit'});
+    if (prior.startsWith('study.html')) {
+      // The hosted study edition now has its own page and chart links.
+      await p.waitForSelector('[data-study]', {state:'attached'});
+      assert.equal(await p.locator('[data-visitor]').count(),0);
+      assert.equal(new URL(p.url()).pathname,'/study.html');
+      continue;
+    }
     await p.waitForURL(address+target);
     await p.waitForSelector(target.startsWith('guide')?'body.enhanced':'[data-visitor]');
     assert.equal(await p.locator('[data-study], .season-study, #capture-day').count(),0);

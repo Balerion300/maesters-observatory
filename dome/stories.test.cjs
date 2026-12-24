@@ -99,6 +99,15 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
   assert.ok(firstJon.inView);
   await tap(button);
   await until('winterfell');
+  await tap(button);
+  await tap('[data-scene="arianne"]');
+  await until('shandystone','arianne');
+  assert.equal(await loc('output').innerText(),'03:45');
+  const firstArianne = await read('maid');
+  assert.equal(firstArianne.moon,true);
+  assert.deepEqual(firstArianne.stars,[]);
+  await tap(button);
+  await until('winterfell');
   for (const id of ['54','26','sunspear','40']) {
     await go(id);
     assert.equal(await loc(button).isVisible(),true);
@@ -147,7 +156,7 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
     assert.equal(await loc('[data-evening]').textContent(),'Sunset');
     assert.equal(await loc('[data-morning]').textContent(),'Sunrise');
     assert.equal(await loc('[data-night-hours]').textContent(), 'Sunset '+opening.sunset+' · Sunrise '+opening.sunrise);
-    const start = {thief:'21:30',morning:'08:16',stallion:'16:27',davos:'18:44',jaime:'20:29',sam:'21:15',arianne:'02:30',dunk:'22:24'};
+    const start = {thief:'21:30',morning:'08:16',stallion:'16:27',davos:'18:44',jaime:'20:29',sam:'21:15',arianne:'03:45',dunk:'22:24'};
     assert.equal(await loc('output').innerText(), start[key]);
     if (key === 'morning') {
       assert(Math.abs(opening.sun+6)<0.05);
@@ -167,7 +176,7 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
     assert.equal(c.key,key);
     assert.equal(c.all,true,tag);
     assert.ok(c.center.every(k => k>0.1 && k<0.9),tag+' '+c.center);
-    assert.deepEqual(c.stars,key==='arianne'?[14,248,559,620]:[], tag+' missing anchors');
+    assert.deepEqual(c.stars,[], tag+' missing anchors');
     assert.equal(await loc('[data-choice=site]').inputValue(), site);
     assert.equal(await loc('[data-study], [data-trial-panel], [data-book], #wn-watches').count(), 0);
     assert.equal(await loc('#story-note').isVisible(),false);
@@ -202,7 +211,16 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
       assert.ok((await loc('#story-text').textContent()).includes('north of west'));
     }
     if (key === 'arianne') {
-      assert.ok(c.referenceGap < 0.01, JSON.stringify(c));
+      assert.equal(c.moon,true);
+      await tap('[data-story-times] button:first-child');
+      assert.equal(await loc('output').innerText(),'02:30');
+      const departure = await read(fig);
+      assert.ok(departure.referenceGap < 0.01, JSON.stringify(departure));
+      assert.equal(departure.moon,true);
+      assert.deepEqual(departure.stars,[14,248,559,620]);
+      await tap('[data-story-times] button:nth-child(2)');
+      assert.equal(await loc('output').innerText(),'03:15');
+      assert.deepEqual((await read(fig)).stars,[559,620]);
       await tap('[data-story-times] button:nth-child(3)');
       assert.equal(await loc('output').innerText(),'03:45');
       assert.deepEqual((await read(fig)).stars,[]);

@@ -725,9 +725,10 @@
     arianne: {
       name: 'Arianne', caption: 'The Moonmaid', title: 'The Moonmaid crowned',
       source: 'A Feast for Crows, The Queenmaker',
-      note: 'When Arianne leaves Shandystone, the Moon has crowned the Moonmaid. Look for the waning crescent above the two stars of her head.',
+      note: 'When Arianne leaves Shandystone, the Moon has crowned the Moonmaid. At 03:45 all seven stars are in view. Choose Departure to see the crescent above her head at 02:30, as the party sets out.',
       why: 'Why a separate sky?',
       timing: 'We allowed three hours to ride before dawn. On our proposed date, the Moonmaid’s head was still below the horizon then. George gives no phase. We chose the crescent visible from Santa Fe at 2:30 a.m. on 9 December 2001 and show it from Shandystone’s latitude. We have no idea whether George saw it.',
+      openingStep: 2,
       moments: [['Departure','maid',2.5], ['On the road','maid',3.25], ['All seven stars','maid',3.75]],
       reading: 'arianne', link: 'The crown at Shandystone',
     },

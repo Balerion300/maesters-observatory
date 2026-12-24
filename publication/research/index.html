@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A sky for Westeros · The Maester’s Observatory</title>
 <meta name="description" content="A study of the stars and the Moon in A Song of Ice and Fire.">
-<meta name="robots" content="noindex,nofollow">
+
 <meta name="theme-color" content="#091428">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 0L37 27 64 32 37 37 32 64 27 37 0 32 27 27Z' fill='%23c99447'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../dome/fonts/faces.css">
@@ -509,7 +509,7 @@
 <h3>Astronomy and cartography</h3>
 <p>The <a href="https://heasarc.gsfc.nasa.gov/W3Browse/all/hipparcos.html">Hipparcos</a> and <a href="https://heasarc.gsfc.nasa.gov/W3Browse/all/tycho2.html">Tycho-2</a> catalogues supply the stars. We use <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a> for positions of the Sun, Moon and planets and for constellation regions. See <a href="../../dome/guide/notices.txt">credits and notices</a>, the <a href="https://aa.usno.navy.mil/faq/alt_az">US Naval Observatory’s description of local coordinates</a>, <a href="https://atlasoficeandfireblog.wordpress.com/2016/12/20/a-song-of-lines-and-latitude/">Adam Whitehead’s discussion of latitude</a> and <a href="https://erikholtz.github.io/map_pdfs/Westeros_Map_Outlines_wname.pdf">this outline map of Westeros</a>. Oldtown is our zero meridian. The sites and silhouettes are reconstructions.</p>
 <h3>Making your own star chart</h3>
-<p>We should be very surprised if everyone agreed with us as to which stars make up the various constellations. We intend to make the Observatory available as an open source project on GitHub, together with the observations, references and calculations on which we have based our chart.</p>
+<p>We should be very surprised if everyone agreed with us as to which stars make up the various constellations. The Observatory is available as an open source project <a href="https://github.com/Balerion300/maesters-observatory">on GitHub</a>, together with the observations, references and calculations on which we have based our chart.</p>
 <p>If, for example, you have a better candidate for the jewel of the Crown, the editor allows you to substitute it for the star we chose and see when it would have been overhead on the road to Harrenhal. You can also change the date of an observation or the position of the observer, compare the result with ours and save your own version of the chart. None of this requires any knowledge of programming.</p>
 <h3>Reproducing the calculations</h3>
 <p>The lunar test needs Python and the supplied register. Sky calculations also use the Observatory catalogue. The ephemeris programs require NumPy and Astronomy Engine. The <a href="methods.html">methods appendix</a> records the inputs, phase windows, search steps, assumptions and checks. The <a href="references.bib">reading list</a> is available in BibTeX.</p>

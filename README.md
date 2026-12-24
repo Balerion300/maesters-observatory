@@ -1,10 +1,12 @@
 # The Maester’s Observatory
 
-*A Westeros.org project · private review edition*
+[Open the Observatory](https://observatory.westeros.org/) · [Read the guide](https://observatory.westeros.org/guide/) · [Download the artist kit](https://observatory.westeros.org/artists/artist-kit.zip)
+
+A [Westeros.org](https://www.westeros.org/) project by Elio M. García, Jr. and Linda Antonsson.
 
 Jon and Ygritte give different names to the same seven stars. He sees a stallion. She sees a horned god. Would you have to move a single star to draw both?
 
-Unpack the folder and [open the Observatory](dome/visitor.html) in a recent browser. The stars, drawings and landscapes work offline. Choose **Stories** at Winterfell. Select a character, then the underlined title below the place name. Each note tells you where to look and explains how we chose the hour.
+[Download the repository](https://github.com/Balerion300/maesters-observatory/archive/refs/heads/main.zip), unpack it and [open the Observatory](dome/visitor.html) in a recent browser. The stars, drawings and landscapes work offline. Choose **Stories** at Winterfell. Select a character, then the underlined title below the place name. Each note tells you where to look and explains how we chose the hour.
 
 ## Try a different night
 
@@ -77,7 +79,7 @@ The [illustrator’s desk](artists/index.html) shows where the stars fall in eac
 
 ## About this copy
 
-This is a candidate for review before any public release. The [rights inventory](RIGHTS.md) distinguishes our work, outside sources and third-party notices. The film, sound recordings, personal drafts, private source texts and deployment tools are outside this edition. [How to propose a correction](CONTRIBUTING.md) explains how to cite a passage or offer a different interpretation. [Citation metadata](CITATION.cff) accompanies this copy.
+The [rights inventory](RIGHTS.md) distinguishes our work, outside sources and third-party notices. The film, sound recordings, personal drafts, private source texts and deployment tools are outside this edition. [How to propose a correction](CONTRIBUTING.md) explains how to cite a passage or offer a different interpretation. [Citation metadata](CITATION.cff) accompanies this copy.
 
 ## Credits and reuse
 
