@@ -462,7 +462,7 @@ async function build() {
     .replaceAll('*/', '');
   fs.writeFileSync(
     path.join(out, 'notices.txt'),
-    notices + '\nReference stars from D3-Celestial\n' + filmCredit.replace(/\r/g, '') + "Typefaces\n\nThe Observatory and the film share three typefaces under the SIL Open\nFont License, version 1.1. Full copyright notices and licences accompany\neach typeface in the fonts directory.\n\nUncial Antiqua and Marcellus by Brian J. Bonislawsky, Astigmatic\nhttps://github.com/google/fonts/tree/main/ofl/uncialantiqua\nhttps://github.com/google/fonts/tree/main/ofl/marcellus\n\nAlegreya Italic by Juan Pablo del Peral and the Alegreya Project Authors\nhttps://github.com/google/fonts/tree/main/ofl/alegreya\n\n",
+    '\uFEFF' + notices + '\nReference stars from D3-Celestial\n' + filmCredit.replace(/\r/g, '') + "Typefaces\n\nThe Observatory and the film share three typefaces under the SIL Open\nFont License, version 1.1. Full copyright notices and licences accompany\neach typeface in the fonts directory.\n\nUncial Antiqua and Marcellus by Brian J. Bonislawsky, Astigmatic\nhttps://github.com/google/fonts/tree/main/ofl/uncialantiqua\nhttps://github.com/google/fonts/tree/main/ofl/marcellus\n\nAlegreya Italic by Juan Pablo del Peral and the Alegreya Project Authors\nhttps://github.com/google/fonts/tree/main/ofl/alegreya\n\n",
   );
   console.log(
     Object.keys(mesh).length,

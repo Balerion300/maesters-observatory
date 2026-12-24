@@ -89,6 +89,16 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
   };
   await p.goto(address);
   await until('winterfell');
+  await tap(button);
+  await tap('[data-scene="thief"]');
+  await until('skirling','jon');
+  assert.equal(await loc('output').innerText(),'21:30');
+  const firstJon = await read('maid');
+  assert.equal(firstJon.face,'maid');
+  assert.deepEqual(firstJon.stars,[]);
+  assert.ok(firstJon.inView);
+  await tap(button);
+  await until('winterfell');
   for (const id of ['54','26','sunspear','40']) {
     await go(id);
     assert.equal(await loc(button).isVisible(),true);
@@ -137,7 +147,7 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
     assert.equal(await loc('[data-evening]').textContent(),'Sunset');
     assert.equal(await loc('[data-morning]').textContent(),'Sunrise');
     assert.equal(await loc('[data-night-hours]').textContent(), 'Sunset '+opening.sunset+' · Sunrise '+opening.sunrise);
-    const start = {thief:'19:00',morning:'08:16',stallion:'16:27',davos:'18:44',jaime:'20:29',sam:'21:15',arianne:'02:30',dunk:'22:24'};
+    const start = {thief:'21:30',morning:'08:16',stallion:'16:27',davos:'18:44',jaime:'20:29',sam:'21:15',arianne:'02:30',dunk:'22:24'};
     assert.equal(await loc('output').innerText(), start[key]);
     if (key === 'morning') {
       assert(Math.abs(opening.sun+6)<0.05);
@@ -145,9 +155,12 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
     }
     if (key === 'stallion') assert.equal(opening.sunset,'14:58');
     if (key === 'thief') {
+      assert.equal(opening.face,'maid');
+      assert.deepEqual(opening.stars,[]);
+      await tap('[data-story-times] button:first-child');
       assert.equal(await loc('output').innerText(),'19:00');
-      assert.equal(opening.moon,true);
-      assert.equal(opening.face,'luna');
+      assert.equal((await read()).moon,true);
+      assert.equal((await read()).face,'luna');
       await tap('[data-story-times] button:nth-child(2)');
     }
     const c = await read(fig);
@@ -175,7 +188,7 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
     if (key === 'thief') {
       assert.ok(Math.abs(c.spica-3.7)<0.16);
       assert.equal(c.moon,false);
-      assert.equal(await loc('output').innerText(),'21:00');
+      assert.equal(await loc('output').innerText(),'21:30');
     }
     if (key === 'davos') {
       assert.equal(await loc('output').innerText(),'18:44');
@@ -232,6 +245,7 @@ test('Story views stay in the visitor, offer sources and return to the exact ear
   await until('skirling','jon');
   await p.reload();
   await until('skirling','jon');
+  assert.equal(await loc('output').innerText(),'21:30');
   await go('54');
   await until('winterfell');
   assert.equal(await loc('output').innerText(), '00:00');

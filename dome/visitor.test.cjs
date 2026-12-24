@@ -129,17 +129,26 @@ test('Place, perch, sky and clock work without the study edition', { timeout: 24
   await until('cressen');
   await tap('[data-open-sky]');
   await find('[data-choice=culture]').selectOption('1');
+  await find('#wn-pins').uncheck();
+  await find('#wn-art').fill('0');
+  assert(await find('#wn-pins').isChecked());
+  await find('#wn-pins').uncheck();
+  assert.equal(await find('#wn-art').inputValue(),'0');
   await find('#wn-pins').check();
+  await find('#wn-art').fill('80');
+  assert(await find('#wn-pins').isChecked());
   await tap('[data-action=landmarks]');
   assert.equal(await find('[data-action=landmarks]').getAttribute('aria-pressed'), 'true');
   await find('[data-choice=culture]').selectOption('2');
-  assert(await find('#wn-pins').isDisabled());
+  assert(await find('#wn-pins').isEnabled());
+  assert.equal(await find('#wn-pins').isChecked(),false);
+  await find('#wn-pins').check();
   await find('[data-choice=culture]').selectOption('0');
   await tap('[data-more]');
   assert(await find('[data-about]').isVisible());
   assert.match(await find('#about-title').evaluate(e => getComputedStyle(e).fontFamily), /Uncial Antiqua/);
   assert.equal(await page.getByRole('link', {name:'A sky for Westeros'}).getAttribute('href'),
-    '../publication/research/index.html');
+    remote ? '/publication/research/index.html' : '../publication/research/index.html');
   await close();
   for (const key of ['w','b','l','g','t','v','ArrowUp','ArrowLeft','+','-','v']) await page.keyboard.press(key);
   await tap('[data-action=hide]');

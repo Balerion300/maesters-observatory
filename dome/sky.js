@@ -664,14 +664,16 @@
     thief: {
       name: 'Jon', caption: 'The Thief', title: 'The Thief in the Moonmaid',
       source: 'A Clash of Kings, Jon VI · A Storm of Swords, Jon III',
+      openingStep: 1,
       moments: [['Rising Moon', 'luna', modelHour('thief')], ['The Thief', 'maid', modelHour('second')]],
-      note: 'Jon sees the Moon climbing over the pass. The red light on the mountainside is a watchfire. Choose The Thief to find another red light near the tip of the Moonmaid’s silk.',
-      why: 'Why two hours later?',
-      timing: 'At seven the Moon is up. By nine all seven stars of our Moonmaid have cleared the peaks. Our Thief is Mars. Only later does Ygritte tell Jon what it meant to see him there. It was a good night to steal a woman.',
+      note: 'Jon sees the Moon climbing over the pass. The red light on the mountainside is a watchfire. The Thief shines near the tip of the Moonmaid’s silk. Choose Rising Moon to see the pass earlier that evening.',
+      why: 'Why half past nine?',
+      timing: 'At seven the Moon is up. All seven stars of the Moonmaid clear the peaks by nine. Half an hour later her feet are farther above the ridge. Our Thief is Mars. Only later does Ygritte tell Jon what it meant to see him there. It was a good night to steal a woman.',
       reading: 'jon', link: 'From the pass to the Wall',
     },
     morning: {
       name: 'Jon', caption: 'The Sword', title: 'The Sword of the Morning',
+      openingStep: 1,
       moments: [-60, 0, 30].map(delta => {
         const hour = stellarTrials.morning.hour + delta / 60;
         return [timeString(hour * 60), 'south', hour];
@@ -684,6 +686,7 @@
     },
     stallion: {
       name: 'Jon', caption: 'The Stallion', title: 'The Stallion',
+      openingStep: 1,
       moments: [-20, 0, 30].map(delta => {
         const hour = stellarTrials.stallion.hour + delta / 60;
         return [timeString(hour * 60), 'east', hour];
@@ -810,7 +813,7 @@
   function frameStory() {
     stop();
     const scene = storyViews[story];
-    if (scene.moments) return storyStep(story === 'morning' || story === 'stallion' ? 1 : 0,true);
+    if (scene.moments) return storyStep(scene.openingStep ?? 0, true);
     clock = clamp(scene.minute ?? openingMinute(),0,observer.length);
     overview = 'sky';
     look(scene.face || observer.trial.view, true);
@@ -827,7 +830,7 @@
     story = key;
     site.value = chapters[key];
     culture.value = withThief() ? '1' : '0';
-    if (+opacity.value === 0) opacity.value = '80';
+    if (+opacity.value === 0) show.checked = true;
     nameButton.setAttribute('aria-pressed', 'false');
     setObserver();
     stationControls();
@@ -2261,6 +2264,7 @@
       mode = +culture.value;
     if (mode === 2) {
       highlight = null;
+      if (show.checked) for (const f of list) if (includeFigure(f.key)) guides(f, false);
       return;
     }
     highlight = list.find((o) => o.key === (hover || (face.value === 'eye' ? 'ice' : face.value))) || null;
@@ -3596,7 +3600,7 @@
     face.querySelector('[value="eye"]').textContent =
       mode === 3 ? 'Polaris' : mode === 2 ? 'Pole star' : 'The blue eye';
     opacity.disabled = mode > 1;
-    show.disabled = mode === 2;
+    show.disabled = false;
     fadeValue.textContent = mode > 1 ? 'Off' : opacity.value + '%';
     for (const f of maps())
       face.querySelector('[value="' + f.key + '"]').textContent = f.names[mode === 2 ? 0 : mode];
@@ -4161,6 +4165,8 @@
         (observer.trial ? site.value : stationId()));
   };
   culture.onchange = () => {
+    if (culture.value === '2') show.checked = false;
+    else if (+opacity.value === 0) show.checked = true;
     hover = '';
     request();
     details(true);
@@ -4217,6 +4223,7 @@
       }),
   );
   opacity.oninput = () => {
+    if (+opacity.value === 0) show.checked = true;
     details();
     request();
   };
