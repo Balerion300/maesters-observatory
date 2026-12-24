@@ -95,7 +95,7 @@ The [calculations for the 441 comparisons](bearings.py) assume an unobstructed h
 
 [Ygritte tells Jon](register.html#r76) that the Thief was in the Moonmaid on the night he took her captive. In [*A Feast for Crows*, The Queenmaker](register.html#r60), the Moon crowns the Moonmaid above Shandystone. If the Thief is a planet, as we suppose, both the Moon and a planet must on occasion pass sufficiently close to the figure for these descriptions to apply.
 
-This restricts the choice of stars. Virgo lies along the ecliptic, the apparent path of the Sun, close to which the Moon and the planets generally appear. We have placed the fingertips of the Moonmaid at Spica and her hair at Minelauva. For an example of such a grouping in our own sky, see [the photograph of Mars, Spica and the eclipsed Moon in April 2014](https://science.nasa.gov/image-article/apod-2014-april-16-spica-mars-and-eclipsed-moon/).
+This restricts the choice of stars. Virgo lies along the ecliptic, the apparent path of the Sun, close to which the Moon and the planets generally appear. We have placed the tip of the Moonmaid’s silk at Spica and her hair at Minelauva. For an example of such a grouping in our own sky, see [the photograph of Mars, Spica and the eclipsed Moon in April 2014](https://science.nasa.gov/image-article/apod-2014-april-16-spica-mars-and-eclipsed-moon/).
 
 The Thief is the name the free folk give to the red wanderer sacred to the Smith ([*A Storm of Swords*, Jon III](register.html#r76)). We have provisionally identified this wanderer with Mars. One difficulty arises if we understand [Samwell aboard the *Blackbird*](register.html#r80) to be looking north towards the Thief. At the hour we have chosen to illustrate the passage, Mars is only a little north of west.
 
@@ -327,7 +327,7 @@ If George wrote several chapters dealing with the same character in fairly quick
 
 On [12 June 1999](https://westeros.org/Citadel/SSM/Entry/Measuring_Time/) George answered a reader’s question concerning the reckoning of years in Westeros. We calculated the positions of Mars and Spica that evening for [Santa Fe, his home since 1979](https://georgerrmartin.com/notablog/2022/04/07/bayonne-goes-hollywood/).
 
-At 10 p.m. local time the two were less than 2° apart, a little west of south and nearly halfway to the zenith. Spica marks the fingertips of the Moonmaid in our reconstruction, which would place the Thief in the Moonmaid.
+At 10 p.m. local time the two were less than 2° apart, a little west of south and nearly halfway to the zenith. Spica marks the tip of the Moonmaid’s silk in our reconstruction, which would place the Thief in the Moonmaid.
 
 <!-- santafesky -->
 
