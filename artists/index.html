@@ -12,12 +12,13 @@
 </aside><section>
 <label for="pick">Choose a drawing</label><select id="pick"></select><p id="info"></p>
 <h2>01 &nbsp; Draw</h2><p id="path"></p><p>Paint on <strong>Your drawing</strong>. Hide the reference and all guides. Export just your artwork as a transparent PNG or light ink on pure black. Keep the whole canvas.</p>
+<p>These are the stars as we’ve used them in the Original Set. You decide what each star marks in your drawing.</p>
 <ol id="list"></ol>
 <h2>02 &nbsp; Check your PNG</h2><input aria-label="Load your own PNG" type="file" id="upload" accept="image/png"><p id="msg" role="status">Your file stays on this device.</p>
 <button id="save" disabled>Save for the Observatory</button>
 <p id="install"></p>
-<details><summary>Try a medieval manuscript style</summary><p>Use layout.png as a composition reference with the prompt below. Paste the result on a new layer, then adjust each feature by hand. Recheck the numbers before exporting.</p><textarea id="prompt" readonly rows="10" aria-label="Example prompt"></textarea></details>
-<details><summary>Share a drawing</summary><p>See <a href="README.md">the artist’s guide</a> and fill out <a href="credit.txt">the credit slip</a>. Include your PNG, tell us how you made it and specify the terms on which others can use it. Nothing is submitted from this page.</p></details>
+<details><summary>Try a medieval manuscript style</summary><p>Edit the example to suit your drawing. Keep the coordinates and use layout.png as a guide. Paste the result on a new layer, then adjust each feature by hand. Recheck the numbers before exporting.</p><textarea id="prompt" rows="10" aria-label="Example prompt"></textarea></details>
+<details><summary>Share a drawing</summary><p>How did you picture the constellations when you read the books? We’d love to see your interpretation of even one of them.</p><p>You can <a href="README.md#use-your-own-edition">use your drawings in your own copy</a> and share them with other fans. To offer us a drawing or a whole set, fill in <a href="credit.txt">the credit slip</a> and <a href="https://github.com/Balerion300/maesters-observatory/blob/main/CONTRIBUTING.md#offering-a-new-constellation-drawing">follow the submission instructions</a>. Nothing is submitted from this page.</p></details>
 </section></article></main>
 <script src="charts.js"></script><script>
 const el=id=>document.getElementById(id),pick=el('pick'),art=el('art'),marks=el('marks'),save=el('save'),upload=el('upload');
@@ -46,7 +47,7 @@ function reset(){
  el('install').textContent='In your own copy replace dome/plates/'+k+'.png and reload the sky.';
  el('list').replaceChildren();
  for(const [x,y,label,name,hip] of d.marks){let row=document.createElement('li');row.textContent=label+' · '+name+' · HIP '+hip+' ('+x+', '+y+')';el('list').append(row)}
- el('prompt').value='Illustrate '+d.name+' as a miniature from a late medieval astronomical manuscript. Use fine shell-gold outlines, a few folds in pale ultramarine and sparse cross-hatching. Leave the field pure black. Preserve the full '+d.w+' × '+d.h+' canvas and pose. Match these features in pixels from the top left: '+d.marks.map(([x,y,l])=>l+' at '+x+', '+y).join('; ')+'. Leave room for real stars. Omit guide marks, lettering, stars, parchment, border and scenery.';
+ el('prompt').value='Illustrate '+d.name+' as a miniature from a late medieval astronomical manuscript. Use fine shell-gold outlines, a few folds in pale ultramarine and sparse cross-hatching. Leave the field pure black. Preserve the full '+d.w+' × '+d.h+' canvas. Position each detail at the given coordinates in pixels from the top left.\n'+d.marks.map(([x,y,l],i)=>(i+1)+'. '+l+' at '+x+', '+y).join('\n')+'\nLeave room for real stars. Omit guide marks, lettering, stars, parchment, border and scenery.';
  paint()
 }
 pick.onchange=reset;pick.value='maid';reset();

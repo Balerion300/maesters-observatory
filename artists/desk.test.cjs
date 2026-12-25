@@ -22,6 +22,13 @@ test('Template landmarks and a replacement in the sky',async t=>{
     assert.equal(got[5],390);
   }
   await p.selectOption('#pick','maid');
+  await p.locator('summary').filter({hasText:'medieval'}).click();
+  const prompt = p.locator('#prompt');
+  const original = await prompt.inputValue();
+  assert.match(original, /1\. Tip of the silk at 753, 819/);
+  await prompt.fill(original.replace('Tip of the silk','Fingertip'));
+  assert.match(await prompt.inputValue(), /1\. Fingertip at 753, 819/);
+  await p.locator('summary').filter({hasText:'medieval'}).click();
   await p.setInputFiles('#upload',path.resolve(__dirname,'../dome/plates/ship.png'));
   await p.waitForFunction(()=>document.querySelector('#msg').textContent.includes('Wrong canvas'));
   assert.ok(await p.isDisabled('#save'));

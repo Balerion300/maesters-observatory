@@ -73,7 +73,7 @@
   }
   new MutationObserver(updatePlace).observe(root, { attributes: true, attributeFilter: ['data-lookout', 'data-story'] });
   updatePlace();
-  for (const dialog of [places, sky, stories, find('#story-note')]) {
+  for (const dialog of [places, sky, stories, find('#story-note'), find('#illustrations')]) {
     dialog.querySelector('[data-dismiss]').onclick = () => dialog.close();
     dialog.addEventListener('click', (e) => {
       if (e.target !== dialog) return;

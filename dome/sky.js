@@ -666,9 +666,9 @@
       source: 'A Clash of Kings, Jon VI · A Storm of Swords, Jon III',
       openingStep: 1,
       moments: [['Rising Moon', 'luna', modelHour('thief')], ['The Thief', 'maid', modelHour('second')]],
-      note: 'Jon sees the Moon climbing over the pass. The red light on the mountainside is a watchfire. The Thief shines near the tip of the Moonmaid’s silk. Choose Rising Moon to see the pass earlier that evening.',
+      note: 'Jon sees the Moon climbing over the pass. The red light on the mountainside is a watchfire. Look for the Thief near Spica in the Moonmaid. Choose Rising Moon to see the pass earlier that evening.',
       why: 'Why half past nine?',
-      timing: 'At seven the Moon is up. All seven stars of the Moonmaid clear the peaks by nine. Half an hour later her feet are farther above the ridge. Our Thief is Mars. Only later does Ygritte tell Jon what it meant to see him there. It was a good night to steal a woman.',
+      timing: 'At seven the Moon is up. All seven stars of the Moonmaid clear the peaks by nine. Half an hour later the lowest two stand farther above the ridge. Our Thief is Mars. Only later does Ygritte tell Jon what it meant to see him there. It was a good night to steal a woman.',
       reading: 'jon', link: 'From the pass to the Wall',
     },
     morning: {
@@ -2089,7 +2089,8 @@
   const inkLayer = document.createElement('canvas'),
     ink = inkLayer.getContext('2d', { alpha: false });
   let highlight = null;
-  function triangle(a, b, c, plate) {
+  let illustrations;
+  function triangle(a, b, c, plate, image) {
     const loX = min(a.X, b.X, c.X),
       hiX = max(a.X, b.X, c.X),
       loY = min(a.Y, b.Y, c.Y),
@@ -2127,7 +2128,7 @@
       ink.scale(-1, 1);
     }
     const left = plate.reflected ? plate.W - u - dw : u;
-    ink.drawImage(plate.img, left, v, dw, dh, left, v, dw, dh);
+    ink.drawImage(image, left, v, dw, dh, left, v, dw, dh);
     ink.restore();
   }
   function bounded(points) {
@@ -2164,11 +2165,12 @@
       sh = min(canvas.height, Math.ceil(y1 * ratio) + 3) - b;
     if (sw <= 0 || sh <= 0) return;
     // Load only plates reaching this visitor's field of view, including after a turn.
-    if (!f.img.hasAttribute('src')) f.img.src = f.plateURL;
-    if (!f.img.complete || !f.img.naturalWidth) return;
+    const image = illustrations?.imageFor(f) || f.img;
+    if (!image.hasAttribute('src')) image.src = f.plateURL;
+    if (!image.complete || image.naturalWidth !== f.W || image.naturalHeight !== f.H) return;
     ink.fillStyle = '#000';
     ink.fillRect((a - 1) / ratio, (b - 1) / ratio, (sw + 2) / ratio, (sh + 2) / ratio);
-    for (const [p, t, r] of f.triangles) triangle(p, t, r, f);
+    for (const [p, t, r] of f.triangles) triangle(p, t, r, f, image);
     g.save();
     g.globalCompositeOperation = 'screen';
     g.setTransform(1, 0, 0, 1, 0, 0);
@@ -2923,7 +2925,7 @@
     return best;
   }
   // Match label clearance to the real controls, including wrapped names and safe areas.
-  const overlays = visitor ? [...host.querySelectorAll('.brand, .top-tools, .station, .night, .view-tools')] : [];
+  const overlays = visitor ? [...host.querySelectorAll('.brand, .top-tools, .station, .night, .view-tools, [data-artist-credit]')] : [];
   let occupied = [];
   function measureOverlays() {
     occupied = overlays.map((node) => {
@@ -3045,6 +3047,9 @@
     }
     g.restore();
   }
+  function drawingDetail(f, slot) {
+    return illustrations?.landmark(f, slot) ?? f.titles[slot];
+  }
   function pinLabels({ f, ps, x, y }, used) {
     const fs = clamp(w / 60, 11, 14);
     g.font = fs + 'px system-ui, sans-serif';
@@ -3053,7 +3058,7 @@
     for (let i = 0; i < ps.length; i++) {
       const [a, b] = ps[i];
       if (a < 0 || b < 0 || a > w || b > h || dot(V(f.ids[i]), vert) < 0.045 || behind(V(f.ids[i]))) continue;
-      const txt = +culture.value === 3 ? f.labels[i] : f.titles[i].replace('fleur-de-lis', 'lily'),
+      const txt = +culture.value === 3 ? f.labels[i] : drawingDetail(f, i).replace('fleur-de-lis', 'lily') || f.labels[i],
         dw = g.measureText(txt).width / 2 + 4;
       const left = a - x < 0 ? -1 : 1,
         up = b - y < 0 ? -1 : 1;
@@ -3156,6 +3161,13 @@
     registerLight('sol', x, y, r, byId.sol.tone);
   }
   let hasMask = '';
+  function illustrationInView(f) {
+    const visible = v => {
+      const [x, y] = proj(v);
+      return x >= 0 && x < w && y >= 0 && y < h && !behind(v);
+    };
+    return visible(f.center) || f.ids.some(i => visible(V(i))) || f.edge.some(visible);
+  }
   function render() {
     starHits.fill(0);
     basis();
@@ -3173,6 +3185,7 @@
     sunDisk();
     obscuration();
     ground();
+    illustrations?.finishFrame(illustrationInView);
     if (visitor && host.classList.contains('immersive')) placeHits = [];
     else {
       horizon();
@@ -3603,6 +3616,7 @@
     opacity.disabled = mode > 1;
     show.disabled = false;
     fadeValue.textContent = mode > 1 ? 'Off' : opacity.value + '%';
+    illustrations?.sync();
     for (const f of maps())
       face.querySelector('[value="' + f.key + '"]').textContent = f.names[mode === 2 ? 0 : mode];
     const p = maps().find((o) => o.key === face.value),
@@ -4303,7 +4317,7 @@
       const f=maps().find(m=>m.ids.includes(id));
       const slot=f?.ids.indexOf(id);
       heading.textContent=f?f.labels[slot]:'Observatory star '+(id+1);
-      if (f) info.push(f.names[+culture.value===1?1:0]+' · '+f.titles[slot]);
+      if (f) info.push([f.names[+culture.value===1?1:0], drawingDetail(f,slot)].filter(Boolean).join(' · '));
       info.push((f?.hip[slot]?'HIP '+f.hip[slot]+' · ':'')+'Magnitude '+stars[id].mag.toFixed(2));
     } else {
       heading.textContent=byId[id].earth;
@@ -4733,6 +4747,7 @@
     }
   }
   if (visitor) {
+    illustrations = setupIllustrations(host, [galley, ice, rider, coronet, royal, cradle, hanging, stallion, lord, ...shared], request);
     const reflow = new ResizeObserver(() => {
       measureOverlays();
       request();

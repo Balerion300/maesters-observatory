@@ -1,12 +1,22 @@
 # The Maester’s Observatory
 
-[Open the Observatory](https://observatory.westeros.org/) · [Read the guide](https://observatory.westeros.org/guide/) · [Download the artist kit](https://observatory.westeros.org/artists/artist-kit.zip)
+[Open the Observatory](https://observatory.westeros.org/) · [Read the guide](https://observatory.westeros.org/guide/) · [Draw your own constellations](#draw-your-own-constellations) · [Download the artist kit](https://github.com/Balerion300/maesters-observatory/raw/refs/heads/main/artists/artist-kit.zip)
 
 A [Westeros.org](https://www.westeros.org/) project by Elio M. García, Jr. and Linda Antonsson.
 
 Jon and Ygritte give different names to the same seven stars. He sees a stallion. She sees a horned god. Would you have to move a single star to draw both?
 
+One of the reasons we’ve made the Observatory open source is so that you can draw the constellations as you’ve always imagined them and, if you like, [share your drawings with other fans](CONTRIBUTING.md#offering-a-new-constellation-drawing). We’d be very interested to see what half a dozen different artists would make of the Ice Dragon, for example.
+
 [Download the repository](https://github.com/Balerion300/maesters-observatory/archive/refs/heads/main.zip), unpack it and [open the Observatory](dome/visitor.html) in a recent browser. The stars, drawings and landscapes work offline. Choose **Stories** at Winterfell. Select a character, then the underlined title below the place name. Each note tells you where to look and explains how we chose the hour.
+
+## Draw your own constellations
+
+In our drawing of the Moonmaid, Spica marks the tip of the silk trailing from her hand. You might have her reach out and touch Spica with a fingertip. Or you might have quite a different idea of what to do with those seven stars.
+
+[Download the artist kit](https://github.com/Balerion300/maesters-observatory/raw/refs/heads/main/artists/artist-kit.zip) (20 MB), unpack it and open **index.html**. Choose the Moonmaid and turn off **Artwork** to see the stars. The kit includes layered Photoshop files and separate PNG guides for all sixteen illustrations. You can [try your drawing in the sky](artists/README.md#use-your-own-edition) over Skirling Pass or Shandystone without writing a line of code.
+
+You’re welcome to use your drawings in your own copy of the Observatory or [offer us a single illustration or a whole set](CONTRIBUTING.md#offering-a-new-constellation-drawing). If we include your work, we’ll show it by default, credit you alongside it and link to your site if you wish. The quill opens **Illustrations**, where visitors can choose a set or turn off the drawings and follow the lines from star to star.
 
 ## Try a different night
 
@@ -61,7 +71,7 @@ python -B publication/research/comparison.py --all
 **Browser tests**. Use Node.js 24 with Playwright, Chrome and Sharp available to Node. In the folder `dome`, run the following command. The inputs are local files. Leave `OBS_SITE` and `OBS_VISITOR` unset.
 
 ```sh
-node --test --test-concurrency=2 registration.test.cjs guide.test.cjs reader.test.cjs stories.test.cjs visitor.test.cjs locations.test.cjs wanderers.test.cjs
+node --test --test-concurrency=2 registration.test.cjs guide.test.cjs reader.test.cjs stories.test.cjs visitor.test.cjs illustrations.test.cjs locations.test.cjs wanderers.test.cjs
 ```
 
 **Landscapes**. The [workshop](dome/workshop) contains the models. The [panorama renderer](trailer/panorama.py) uses a desktop OpenGL 4.3 context, Python, NumPy, Pillow and ModernGL. From inside `trailer` run these two commands in order. The proof goes to `cache` unless you set `OBS_RENDER_TEMP` to a scratch directory for both commands.
@@ -72,10 +82,6 @@ python -B panorama.py --proof skirling
 ```
 
 The proof leaves the supplied skies intact. To replace a baked horizon in a working copy use `--install` in place of `--proof`, then run `node ../dome/workshop/render.cjs --index`. The optional guide generator `node ../dome/workshop/guide.cjs` also needs Python’s astronomy-engine and NumPy packages. It rewrites the comparison data, figures and notices.
-
-## Draw your own constellations
-
-The [illustrator’s desk](artists/index.html) shows where the stars fall in each of the sixteen drawings. Load your own PNG to check it against the stars and save a copy for the dome. The [artist’s guide](artists/README.md) covers layered Photoshop templates, separate PNG guides, a medieval manuscript example, AI-assisted work, hosting and credits. [Download the artist kit](artists/artist-kit.zip) (20 MB). Extract the ZIP and open **index.html** to use the desk alongside the templates.
 
 ## About this copy
 

@@ -630,6 +630,19 @@ test('Stellar chronology agrees with the Python ephemeris for all nine bodies an
     const v=samples[i][8];
     assert.ok(dot(eq,v)/(Math.hypot(...eq)*Math.hypot(...v)) > Math.cos(.01*Math.PI/180));
   });
+  // The story now opens at 21:30. Keep the independent 21:00 sightline
+  // in stellar.py and test visibility at both ends of that half hour.
+  const opening = await study();
+  near(opening.instant,rows[1][0]+30/1440,0.51/1440);
+  assert.ok(visible(opening.red) && shown(opening));
+  // Sunset falls between minutes. Avoid rounding the interval from sunset.
+  await p.locator('#wn-clock').evaluate((slider, minute) => {
+    const step = slider.step;
+    slider.step = 'any';
+    slider.value = minute;
+    slider.dispatchEvent(new Event('input'));
+    slider.step = step;
+  }, start.clock - 30);
   const thief = await study();
   check(thief,0,1);
   near(thief.spica,3.667,.004);
