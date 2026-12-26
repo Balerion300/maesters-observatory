@@ -130,6 +130,12 @@
       );
       if (!orbital) {
         get('[data-active-star]').textContent = surface.getAttribute('aria-label');
+        const comparison = get('[data-compare-chart]');
+        if (comparison) {
+          const hip = current.data.labels[pin]?.[2];
+          const query = [hip && 'hip=' + hip, !enabled('drawing') && 'art=off'].filter(Boolean).join('&');
+          comparison.href = 'compare.html' + (query ? '?' + query : '') + '#' + controls.value;
+        }
         get('[data-star-list]')
           .querySelectorAll('button')
           .forEach((button) => button.setAttribute('aria-pressed', String(pin === button.dataset.pin)));
@@ -157,7 +163,7 @@
       plate[2].forEach((label, i) => row(i, label, d.labels[i][0], 'HIP ' + d.labels[i][2]));
       if (d.glow) row('cloud', 'Light', 'Double Cluster', 'h & χ Persei');
       get('[data-regions]').textContent = d.regions.map(([region, n]) => n + ' in ' + region).join(' · ');
-      get('[data-common]').textContent = d.lines[1] + ' of ' + d.lines[0] + ' lines shared with Earth';
+      get('[data-common]').textContent = d.lines[1] + ' of ' + d.lines[0] + ' lines shared with our Earth chart';
     }
     function choose(id, special) {
       const prior = current;
@@ -171,7 +177,8 @@
       if (!orbital) register(data, plate);
       inspect(special || (prior?.key === key ? pin : presets[key]));
     }
-    for (const field of Object.values(flags)) field.addEventListener('change', schedule);
+    for (const field of Object.values(flags))
+      field.addEventListener('change', () => inspect(pin));
     if (!orbital)
       surface.addEventListener('click', (ev) => {
         const rect = surface.getBoundingClientRect();
