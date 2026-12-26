@@ -18,7 +18,10 @@ test('Template landmarks and a replacement in the sky',async t=>{
     const got=await p.evaluate(()=>[art.naturalWidth,art.naturalHeight,marks.width,marks.height,
       charts[pick.value].marks.map(m=>m.slice(0,2)),document.documentElement.scrollWidth]);
     assert.deepEqual(got.slice(0,2),got.slice(2,4));
-    assert.deepEqual(got[4],pins.map(([x,y])=>[key==='hanging-cradle'?got[0]-x:x,y]));
+    assert.deepEqual(got[4].slice(0,pins.length),pins.map(([x,y])=>[key==='hanging-cradle'?got[0]-x:x,y]));
+    const more=({rider:3,ice:2,cat:2,ship:1,sow:3,swan:1})[key]||0;
+    assert.equal(got[4].length,pins.length+more);
+    assert.ok(got[4].every(([x,y])=>x>=0&&y>=0&&x<got[0]&&y<got[1]));
     assert.equal(got[5],390);
   }
   await p.selectOption('#pick','maid');

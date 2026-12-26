@@ -74,6 +74,14 @@
         "label": "η Cyg"
       }
     ],
+    "extraStars": [
+      {
+        "index": 1306,
+        "hip": 99639,
+        "label": "HIP 99639",
+        "landmark": "Bend in far wing"
+      }
+    ],
     "lines": [
       [
         0,
@@ -83,6 +91,7 @@
       ],
       [
         3,
+        7,
         1,
         4,
         5
@@ -255,6 +264,20 @@
         "label": "Alterf"
       }
     ],
+    "extraStars": [
+      {
+        "index": 523,
+        "hip": 55642,
+        "label": "ι Leonis",
+        "landmark": "Elbow"
+      },
+      {
+        "index": 3416,
+        "hip": 47959,
+        "label": "18 Leonis",
+        "landmark": "Bend in hind leg"
+      }
+    ],
     "lines": [
       [
         0,
@@ -265,13 +288,15 @@
         9
       ],
       [
-        2,
-        1
+        1,
+        10,
+        2
       ],
       [
         3,
         4,
         5,
+        11,
         6
       ]
     ]
@@ -311,17 +336,46 @@
         "label": "Praecipua"
       }
     ],
+    "extraStars": [
+      {
+        "index": 2002,
+        "hip": 52469,
+        "label": "HIP 52469",
+        "landmark": "Tuft of the tail"
+      },
+      {
+        "index": 1076,
+        "hip": 53295,
+        "label": "HIP 53295",
+        "landmark": "Haunch"
+      },
+      {
+        "index": 4221,
+        "hip": 52139,
+        "label": "HIP 52139",
+        "landmark": "Second hind hoof"
+      }
+    ],
     "lines": [
       [
         0,
         1,
         2,
         3,
+        7,
         4
       ],
       [
         2,
         5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        7,
+        8
       ]
     ]
   },
@@ -364,10 +418,10 @@
       [
         2,
         5,
-        0,
         1
       ],
       [
+        0,
         5,
         4,
         3
@@ -414,16 +468,32 @@
         "label": "Alkaid"
       }
     ],
+    "extraStars": [
+      {
+        "index": 4197,
+        "hip": 66798,
+        "label": "HIP 66798",
+        "landmark": "Tip of the sail"
+      }
+    ],
     "lines": [
       [
         6,
         5,
         4,
         3,
-        2,
         1,
-        0,
-        3
+        0
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        4,
+        7,
+        1
       ]
     ]
   },
@@ -467,6 +537,20 @@
         "label": "Kochab"
       }
     ],
+    "extraStars": [
+      {
+        "index": 3383,
+        "hip": 90647,
+        "label": "HIP 90647",
+        "landmark": "Upper wing"
+      },
+      {
+        "index": 314,
+        "hip": 89937,
+        "label": "HIP 89937",
+        "landmark": "Near the wingtip"
+      }
+    ],
     "lines": [
       [
         0,
@@ -477,8 +561,55 @@
         5,
         6,
         3
+      ],
+      [
+        2,
+        7,
+        8
       ]
-    ]
+    ],
+    "variants": {
+      "rider": {
+        "extraStars": [
+          {
+            "index": 3383,
+            "hip": 90647,
+            "label": "HIP 90647",
+            "landmark": "Upper wing"
+          },
+          {
+            "index": 2421,
+            "hip": 92112,
+            "label": "HIP 92112",
+            "landmark": "Wingtip"
+          },
+          {
+            "index": 1725,
+            "hip": 37391,
+            "label": "HIP 37391",
+            "landmark": "Dragon’s horns"
+          }
+        ],
+        "lines": [
+          [
+            9,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            3
+          ],
+          [
+            2,
+            7,
+            8
+          ]
+        ]
+      }
+    }
   },
   "crown": {
     "southron": "King’s Crown",
@@ -530,7 +661,45 @@
         5,
         6
       ]
-    ]
+    ],
+    "variants": {
+      "high-crown": {
+        "lines": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            7,
+            6
+          ]
+        ]
+      },
+      "hanging-cradle": {
+        "lines": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            7,
+            6
+          ]
+        ]
+      }
+    }
   },
   "horse": {
     "southron": "The Stallion",
@@ -576,13 +745,37 @@
       [
         6,
         5,
-        4,
-        2,
-        0,
-        1,
+        4
+      ],
+      [
+        5,
         3,
-        2
+        1,
+        0,
+        2,
+        3
       ]
-    ]
+    ],
+    "variants": {
+      "lord": {
+        "lines": [
+          [
+            6,
+            5,
+            3,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            2,
+            0
+          ]
+        ]
+      }
+    }
   }
 }

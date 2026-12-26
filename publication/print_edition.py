@@ -100,6 +100,7 @@ def chart(tag,index,l,b,w,z):
     # their crosses remain independent vector marks in the PDF.
     field=data[tag]
     name,what,pins,(x,y,ww,hh)=field['plates'][index]
+    field={**field,**field.get('variants',{}).get(name,{})}
     k=min(w/field['w'],z/1000)
     mid=l+w/2
     f=lambda i:mid+(i-field['w']/2)*k
@@ -295,7 +296,7 @@ def cover():
         chart('horse',i,19+i*W/2,306,W/2-38,250)
         label((i+.5)*W/2,285,name,mark,12.4,CREAM,'middle')
     label(W/2,218,'The same seven stars in Hercules carry both drawings.',I,13.2,CREAM,'middle')
-    label(W/2,194,'Where the horse has its eye, the lord holds the tip of his staff.',I,13.2,CREAM,'middle')
+    label(W/2,194,'The eye of the horse marks the point of the lord’s sword.',I,13.2,CREAM,'middle')
     line(W/2-37,153,W/2+37,153,'#a59272')
     label(W/2,104,'THE MAESTER’S OBSERVATORY',mark,11.8,CREAM,'middle')
     label(W/2,78,'Research paper for review     /     22 December 2026',mark,10.5,'#c3d1df','middle')
@@ -306,7 +307,7 @@ def body():
     head(2,'sky',parts['sky'][0],'I   /   The premise',10.87)
     prose('sky',1,2,3,4,5,6,7)
     twin(('cat',0),('sword',0),'Shadowcat','Sword of the Morning',136)
-    paragraph('Eleven patterns, sixteen drawings, 75 stars and one possible extra jewel. The browser edition gives the Hipparcos identifier of every landmark.',pt=10.3,color=GRAY)
+    paragraph('Eleven patterns, sixteen drawings, 86 stars and one possible extra jewel. The browser edition gives the Hipparcos identifier of every landmark.',pt=10.3,color=GRAY)
     end('The drawings in this edition are proposals for the Observatory.')
 
     head(3,'eye','Whose eye is it?','II   /   Navigation',11.9)

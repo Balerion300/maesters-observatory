@@ -521,6 +521,14 @@ input[type='checkbox'] {
 .metrics span:first-child {
   color: var(--ink);
 }
+.compare-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  margin: -4px 0 7px;
+  font-size: 1rem;
+  text-underline-offset: .24em;
+}
 .timeline {
   padding-block: 13px 10px;
 }

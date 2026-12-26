@@ -42,11 +42,13 @@ function checkSky(cats) {
     ),
   );
   face.value = 'sky';
+  const allPins = new Set(all.flatMap(plate => plate.ids));
   const metrics = {
     catalogue: count,
     plates: all.length,
     anchors: 0,
     unique: allPins.size,
+    assigned: all.reduce((n,plate) => n + plate.ids.length, 0),
     knots: 0,
     hipMaxArcsec: 0,
     nearestProblems: [],
@@ -70,9 +72,9 @@ function checkSky(cats) {
   const pts = [];
   for (const plate of all) {
     if (
-      plate.hip.length !== plate.pins.length ||
-      plate.titles.length !== plate.pins.length ||
-      plate.ids.length !== plate.pins.length
+      plate.hip.length !== plate.ids.length ||
+      plate.titles.length !== plate.ids.length ||
+      plate.ids.length < plate.pins.length
     )
       metrics.errors.push('Mismatched landmark list ' + plate.art);
     if (plate.img.naturalWidth !== plate.W || plate.img.naturalHeight !== plate.H)
@@ -82,21 +84,21 @@ function checkSky(cats) {
       if (dot(cross(add(b.v, a.v, -1), add(c.v, a.v, -1)), plate.center) <= 0) metrics.folded++;
     }
     metrics.knots += plate.vertices.length;
-    for (let j = 0; j < plate.pins.length; j++) {
+    for (let j = 0; j < plate.ids.length; j++) {
+      const id = plate.ids[j], v = V(id), ref = refs.get(plate.hip[j]);
+      if (!ref) throw Error('Missing reference star ' + plate.hip[j]);
+      const diff = norm(v, ref);
+      metrics.hipMaxArcsec = max(metrics.hipMaxArcsec, ((2 * asin(diff * 0.5)) / R) * 3600);
+      if (stars.some((s, i) => i !== id && norm(s.v, ref) < diff - 1e-8))
+        metrics.nearestProblems.push(plate.hip[j]);
+      if (j >= plate.pins.length) continue;
       metrics.anchors++;
-      const [px, py] = plate.pins[j],
-        id = plate.ids[j],
-        v = V(id),
-        ref = refs.get(plate.hip[j]);
+      const [px, py] = plate.pins[j];
       const vertex = plate.vertices.find((a) => a.x === px && a.y === py);
       if (!vertex || !ref) {
         metrics.errors.push('Missing pin or catalogue match for ' + plate.art + ' ' + j);
         continue;
       }
-      const diff = norm(v, ref);
-      metrics.hipMaxArcsec = max(metrics.hipMaxArcsec, ((2 * asin(diff * 0.5)) / R) * 3600);
-      if (stars.some((s, i) => i !== id && norm(s.v, ref) < diff - 1e-8))
-        metrics.nearestProblems.push(plate.hip[j]);
       const trio = plate.triangles.find((tr) => tr.includes(vertex));
       pts.push({ vertex, v, px, py, trio });
     }
@@ -254,7 +256,7 @@ function checkSky(cats) {
   return metrics;
 }
 
-test('Both traditions follow the same stars from dusk to dawn', async (t) => {
+test('Both traditions retain their registered stars and tracings from dusk to dawn', async (t) => {
   const cats = JSON.parse(fs.readFileSync(here('../reference/stars.json'), 'utf8')).concat(south);
   const source = fs.readFileSync(here('sky.js'), 'utf8');
   const end = /\}\)\(\);\s*$/;
@@ -304,7 +306,7 @@ test('Both traditions follow the same stars from dusk to dawn', async (t) => {
   const data = await page.evaluate((cats) => window.checkSky(cats), cats);
   assert.deepEqual(errors, []);
   assert.deepEqual(data.errors, []);
-  assert.ok(data.plates >= 16 && data.unique >= 76 && data.anchors >= 112, 'Missing illustrations or stars');
+  assert.deepEqual([data.plates, data.unique, data.assigned, data.anchors], [16, 87, 124, 112]);
   assert.ok(data.dates >= 631 && data.inFrame > 0, 'Missing site or time samples');
   assert.deepEqual(data.nearestProblems, [], 'Wrong catalogue match');
   assert.ok(data.hipMaxArcsec < 30, 'Check the HIP identifiers and quantised positions');

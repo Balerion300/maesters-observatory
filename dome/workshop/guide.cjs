@@ -26,7 +26,6 @@ function extractFigures() {
     groupsOut[k] = {
       ids: v.ids,
       names: v.names,
-      west: figurePaths(model, false),
       earth: figurePaths(model, true),
     };
   }
@@ -40,6 +39,7 @@ function extractFigures() {
         mesh[f.art] = {
           key: f.key,
           ids: f.ids,
+          west: figurePaths(f, false),
           edge: f.edge,
           uv: f.pins.map(([x, y]) => [f.reflected ? 1 - x / f.W : x / f.W, y / f.H]),
           vertices: f.vertices.map((p) => [...p.v, f.reflected ? 1 - p.x / f.W : p.x / f.W, p.y / f.H]),
@@ -86,7 +86,7 @@ async function collect() {
   if (
     Object.keys(mesh).length !== 16 ||
     Object.keys(groups).length !== 11 ||
-    Object.keys(stars).length !== 76
+    Object.keys(stars).length !== 87
   )
     throw Error('Check the guide inventory');
   const positions = Object.fromEntries(Object.keys(stars).map((id) => [id, pos(id)]));
@@ -116,9 +116,9 @@ async function collect() {
   }
   const segments = (lines) =>
     new Set(lines.flatMap((ids) => ids.slice(1).map((id, i) => min(id, ids[i]) + '-' + max(id, ids[i]))));
-  for (const g of Object.values(groups)) {
+  for (const g of Object.values(mesh)) {
     const a = segments(g.west),
-      b = segments(g.earth);
+      b = segments(groups[g.key].earth);
     g.edges = [a.size, [...a].filter((s) => b.has(s)).length, b.size];
     g.c = {};
     for (const i of g.ids) {
@@ -135,6 +135,22 @@ const sub = (a, b) => a.map((v, i) => v - b[i]),
   unit = (a) => times(a, 1 / hypot(...a)),
   cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const pos = (i) => catalog[i].slice(0, 3);
+function guidePoint(f, id) {
+  // Intersect the star's ray with a face of the unmodified illustration mesh.
+  // Barycentric weights give the corresponding pixel on the artist's template.
+  const star = pos(id);
+  for (const [i, j, k] of f.faces) {
+    const [a, b, c] = [i, j, k].map(t => f.vertices[t]);
+    const d = dot(a, cross(b, c));
+    if (abs(d) < 1e-14) continue;
+    const u = dot(star, cross(b, c)) / d;
+    const v = dot(star, cross(c, a)) / d;
+    const w = dot(star, cross(a, b)) / d;
+    if (min(u, v, w) < -1e-8) continue;
+    return [3, 4].map(t => (a[t] * u + b[t] * v + c[t] * w) / (u + v + w));
+  }
+  throw Error('Star '+id+' is outside the illustration mesh');
+}
 const ext = (pts) => {
   let x = pts.map((p) => p[0]),
     y = pts.map((p) => p[1]);
@@ -148,7 +164,7 @@ function mapFor(key) {
     group = high ? 'crown' : key;
   let g = groups[group],
     f = mesh[high ? 'high-crown' : base[key] || key],
-    links = Object.keys(mesh).filter((k) => mesh[k].key === group && mesh[k].ids.length === f.ids.length);
+    links = Object.keys(mesh).filter((k) => mesh[k].key === group && mesh[k].uv.length === f.uv.length);
   let c = unit(g.ids.map(pos).reduce((a, b) => add(a, b))),
     west = unit(cross(c, [0, 0, 1])),
     south = unit(cross(c, west));
@@ -173,7 +189,7 @@ function mapFor(key) {
   }
   const arts = links.flatMap((k) => mesh[k].edge),
     earth = [...new Set(g.earth.flat())].map(pos);
-  let starsArt = [...arts, ...f.ids.map(pos), ...(key == 'maid' ? [moon, red[0], red.at(-1)] : [])],
+  let starsArt = [...arts, ...f.ids.slice(0, f.uv.length).map(pos), ...(key == 'maid' ? [moon, red[0], red.at(-1)] : [])],
     [l, b, r, t] = ext(starsArt.map(p)),
     [ll, bb, rr, tt] = ext(earth.map(p));
   let unitHeight = t - b;
@@ -215,6 +231,8 @@ function fromRaDec([a, b]) {
 const num = (x) => round(x * 1000),
   point = (v) => v.map(num);
 const names = {
+  Dra: 'Draco',
+  Cep: 'Cepheus',
   Cas: 'Cassiopeia',
   Per: 'Perseus',
   UMa: 'Ursa Major',
@@ -243,8 +261,8 @@ function IAU(l, b) {
   return v;
 }
 function edges(t) {
-  let { c, flat, w, g, h } = t,
-    regions = Object.keys(g.c),
+  let { c, flat, w, f, h } = t,
+    regions = Object.keys(f.c),
     out = [],
     far = cos(Math.min(1.47, Math.atan(h * 1.86) + 0.29));
   for (const [a, b, vert, cst, start, end] of arcs) {
@@ -270,9 +288,10 @@ function edges(t) {
   }
   return out;
 }
-function data(key) {
-  let m = mapFor(key),
-    { flat, w, c, g, links, f } = m;
+function data(key, art) {
+  const m = mapFor(key);
+  if (art) m.f = mesh[art];
+  const { flat, w, c, g, links, f } = m;
   const catalogPoints = [...new Set([...f.ids, ...g.earth.flat()])],
     index = (a) => catalogPoints.indexOf(a);
   const paths = (P) => P.map((row) => row.map(index));
@@ -290,15 +309,16 @@ function data(key) {
     field.push(num(x), num(y), round(10 * catalog[i][3]));
   }
   const borders = edges(m);
-  let regions = Object.entries(g.c).map(([k, n]) => [names[k], n + (key === 'high' ? 1 : 0)]);
+  let regions = Object.entries(f.c).map(([k, n]) => [names[k], n]);
   let O = {
     w: num(w),
     plates: altPlates,
+    origin: g.ids.length,
     stars: snaps,
     labels: keys,
-    west: paths(g.west),
+    west: paths(f.west),
     earth: paths(g.earth),
-    lines: g.edges.slice(0, 2),
+    lines: f.edges.slice(0, 2),
     regions,
     borders,
     field,
@@ -424,12 +444,24 @@ async function build() {
   ]) {
     const m = mapFor(key),
       d = data(key);
-    for (const plate of d.plates) plate.push(await project(m, plate[0], 1100, 86));
+    for (const plate of d.plates) {
+      const art = plate[0], f = mesh[art];
+      plate.push(await project(m, art, 1100, 86));
+      if (f.ids.length > f.uv.length) {
+        (d.extraPoints ||= {})[art] = f.ids.slice(f.uv.length)
+          .map(id => guidePoint(f, id).map(t => Number(t.toFixed(8))));
+      }
+      if (f !== m.f && (JSON.stringify(f.ids) !== JSON.stringify(m.f.ids) ||
+          JSON.stringify(f.west) !== JSON.stringify(m.f.west))) {
+        const { plates, w, origin, ...chart } = data(key, art);
+        (d.variants ||= {})[art] = chart;
+      }
+    }
     maps[key] = d;
   }
-  const across = Object.values(groups).filter((g) => Object.keys(g.c).length > 1).length;
-  const unchanged = Object.values(groups).filter((g) => new Set(g.edges).size === 1).length;
-  if (across !== 4 || unchanged !== 4 || maps.horse.lines[1] !== 6) {
+  const across = Object.values(mesh).filter((g) => Object.keys(g.c).length > 1).length;
+  const unchanged = Object.values(mesh).filter((g) => new Set(g.edges).size === 1).length;
+  if (across !== 7 || unchanged !== 2) {
     throw Error('Review the guide text against changed star patterns');
   }
   const license = fs.readFileSync(path.join(src, 'catalogue.js'), 'utf8').split('*/')[0] + '*/';

@@ -4,6 +4,8 @@ Unzip the artist kit and open **index.html** in a browser. Choose the Moonmaid a
 
 The numbers in the templates tell you where the stars fall. The descriptions in **anchors.txt** tell you what we chose to put there. In our drawing, Spica marks the tip of the silk trailing from the Moonmaid’s hand. You might have her touch Spica with a fingertip. You’re free to change the pose, the outline and what each star represents.
 
+Each drawing has its own guide. The Stallion and the Horned Lord use the same seven stars, joined differently. The two Ice Dragons share the Little Dipper, but their wings end at different stars. Choose the template for the version you want to draw.
+
 We’ve provided the templates so that you can illustrate the constellations as you imagine them. You can [try your drawings in your own Observatory](#use-your-own-edition), share them with other fans or [send us one or more to include in ours](#offer-a-drawing).
 
 ## Photoshop, Krita, Affinity Photo or GIMP
@@ -44,4 +46,6 @@ We welcome work drawn by hand and work made with AI assistance. Please identify 
 
 ## Rebuilding the kit (maintainers only)
 
-From the repository root run `uv run --no-project --with psd-tools==1.28.0 --with numpy==1.26.4 --with scipy==1.13.1 python -B artists/build.py`. This checks the publication register against the model, builds charts.js and writes artists/artist-kit.zip. The repository includes this ZIP for artists. Rebuild and commit it alongside changes to the templates. Changes to Hipparcos assignments require updating the register first.
+If you change the stars or lines, run `node model/build.cjs`, `node dome/workshop/guide.cjs`, then `python -B publication/build.py --stars` before rebuilding the kit. The guide projects the extra stars onto the existing drawing. Keep only the original registration points in `model/illustrations.json`.
+
+From the repository root run `uv run --no-project --with psd-tools==1.28.0 --with numpy==1.26.4 --with scipy==1.13.1 python -B artists/build.py`. This checks the publication register against the model, builds charts.js and writes artists/artist-kit.zip. The repository includes this ZIP for artists. Rebuild and commit it alongside changes to the templates.

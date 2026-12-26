@@ -660,7 +660,10 @@ test('Stellar chronology agrees with the Python ephemeris for all nine bodies an
   near(crown.jewel.el,89.989,.003);
   near(crown.illuminated,38.22,.04);
   const all = await after(button(2),'crown','road');
-  assert.equal(all.anchors.flatMap(f=>f[1]).length,29);
+  // The dating calculation uses 29 reference stars. The extra point in
+  // the Swan’s far wing must also clear the illustrated horizon in this scene.
+  assert.equal(all.anchors.flatMap(f=>f[1]).length,30);
+  assert.equal(all.anchors.find(([k])=>k==='swan')[1].length,8);
   assert.ok(shown(all));
   assert.ok(visible((await after(button(3),'crown','road')).moon));
   const morning = await later('morning','wildwood');
@@ -678,6 +681,7 @@ test('Stellar chronology agrees with the Python ephemeris for all nine bodies an
   const stars = await later('smuggler','dragonstone');
   check(stars,115,5);
   assert.ok(stars.moon.blocked);
+  assert.equal(stars.anchors.find(([k])=>k==='ship')[1].length,8);
   assert.ok(stars.anchors.filter(([k])=>['ship','lantern'].includes(k)).flatMap(([,a])=>a).every(visible));
   const bay = await after(button(3),'smuggler','dragonstone');
   check(bay,115,6);

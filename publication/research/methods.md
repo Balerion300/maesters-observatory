@@ -55,8 +55,10 @@ The sky tests use the same stars as the Observatory, at epoch J2000. Terrestrial
 | Place | Position | Test applied in bearings.py |
 | --- | --- | --- |
 | Forest near the Wall | 62° N, 12° E | Day +81. Sample Sun altitudes −9° to −3° at dawn in 1° steps. Rigel within 10° of south and all seven Sword stars above the horizon. |
-| Road to Harrenhal | 39° N, 9° E | Day +56. At the transit of Mu Coronae Borealis the Sun must be at least 12° down and all 29 stars of the High Crown, Stallion, Swan and Moonmaid above the horizon. |
-| Dragonstone | 37° N, 18° E | Day +115. Every six minutes from half an hour to two and a half hours after sunset. Require the Sun at least 6° down and the Galley, Lantern and blue eye up. |
+| Road to Harrenhal | 39° N, 9° E | Day +56. At the transit of Mu Coronae Borealis the Sun must be at least 12° down and all 29 original reference stars of the High Crown, Stallion, Swan and Moonmaid above the horizon. |
+| Dragonstone | 37° N, 18° E | Day +115. Every six minutes from half an hour to two and a half hours after sunset. Require the Sun at least 6° down and the seven stars of the Big Dipper, the four stars of the Lantern and the blue eye up. |
+
+We used the original reference stars throughout in order to compare the results of successive trials. The present drawings include a bend in the Swan’s wing (HIP 99639) and the tip of the Galley’s sail (HIP 66798). Both are visible in their respective scenes. We did not add either star to the date tests.
 
 **Pursuit.** For this experiment alone the midnight inside the night of 1 September is assigned index 53. Skirling Pass is at 66° N, 12° E. Declination starts at +8° and decreases to −20° over 91 days. The lunar track goes through the trial conjunction on the first night and is inclined 28.6° to the equator with a descending tangent. Use a nominal phase recurrence of 29.5 days. The alternative September–October sequence starts at 0°, uses 20° inclination and a 30.4375-day recurrence, and advances the initial conjunction by one day. In each trial a single lunar track is used throughout. The independently prescribed Sun means that light must be calculated from the actual angle between the two directions.
 

@@ -16,21 +16,21 @@ As far as we have been able to determine, the Observatory is the first attempt t
 
 Of the 8,795 stars in our catalogue, very few can be identified individually from the descriptions in the novels. More often we have to consider which other stars a character sees, in what direction and at what hour. Where the hour is given in relation to sunrise or sunset, we have the further difficulty of allowing for the peculiarities of the seasons in Westeros.
 
-Occasionally a second description supplies a useful check on the first. In *A Storm of Swords* ([Jon III](register.html#r76) and [Jon VII](register.html#r98)), the stars Jon knows as the Stallion form the Horned Lord for Ygritte. We have used the same seven stars in Hercules for both figures.
+Occasionally a second description supplies a useful check on the first. In *A Storm of Swords* ([Jon III](register.html#r76) and [Jon VII](register.html#r98)), the stars Jon knows as the Stallion form the Horned Lord for Ygritte. We have used the same seven stars in Hercules for both figures. The lines differ. Eta Herculis marks the eye of the Stallion and the point of the Horned Lord’s sword.
 
 George has [allowed that his world might be a little larger than ours](https://www.westeros.org/Citadel/SSM/Entry/1206). The assumption that we would recognise its stars is our own.
 
 ### The choice of stars
 
-**The Ice Dragon.** The seven principal stars of the Little Dipper lend themselves to the figure of the Ice Dragon, with Polaris as the eye. Polaris itself is a yellow-white star. George’s choice of a blue star might be taken as evidence against our supposition that the stars of Westeros are our own. Our inclination is to think that he had the Pole Star in mind and simply gave it a colour more appropriate to the eye of an ice dragon. We have followed suit.
+**The Ice Dragon.** The seven principal stars of the Little Dipper lend themselves to the figure of the Ice Dragon, with Polaris as the eye. We retained the handle and bowl in both versions. Two stars in Draco mark the wing. In the version with a rider, a star in Cepheus marks the dragon’s horns. Polaris itself is a yellow-white star. George’s choice of a blue star might be taken as evidence against our supposition that the stars of Westeros are our own. Our inclination is to think that he had the Pole Star in mind and simply gave it a colour more appropriate to the eye of an ice dragon. We have followed suit.
 
 **The Shadowcat and the Sword.** Our Shadowcat faces the opposite way to Leo. Denebola, at the tip of the lion’s tail, marks the eye of the Shadowcat, and Nu Virginis one of its forepaws. Six of the stars of the Sword of the Morning belong to Orion. Cursa, in Eridanus, forms one end of the crossguard.
 
-**The Galley and the Sow.** The seven stars of the Big Dipper form the Galley. Five other stars in Ursa Major and a sixth in Leo Minor form the Sow. By a constellation we generally mean the figure traced by the stars. The International Astronomical Union assigns each constellation an [area of the sky](https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx). The Galley and the greater part of the Sow fall within Ursa Major without sharing a single star.
+**The Galley and the Sow.** We took the seven stars of the Big Dipper for the Galley and an eighth in Draco for the tip of its sail. Seven other stars in Ursa Major and two in Leo Minor form the Sow. By a constellation we generally mean the figure traced by the stars. The International Astronomical Union assigns each constellation an [area of the sky](https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx). The Galley and the greater part of the Sow fall within Ursa Major without sharing a single star.
 
 <!-- plates -->
 
-The sixteen drawings represent eleven distinct groupings of stars. They comprise 75 stars in all, or 76 if we include the additional star proposed for the Crown. The [drawing register](register.html#drawings) identifies each star by its Hipparcos catalogue number and indicates its place in each figure.
+Our sixteen drawings of eleven Westerosi constellations use 86 stars, or 87 if we include the additional star proposed for the Crown. The [drawing register](register.html#drawings) identifies each star by its Hipparcos catalogue number and indicates its place in each figure. The [comparison charts](../../dome/guide/compare.html) show how we joined them. For the tests of visibility below we retained the original points of reference. The fainter stars added to complete an outline, such as the tip of the Galley’s sail, play no part in dating a scene.
 
 ### The Crone’s Lantern {#lantern}
 

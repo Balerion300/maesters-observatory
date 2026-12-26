@@ -69,7 +69,7 @@ test('The guide explains the pictures and the nights without the study instrumen
     assert(await book.locator('#'+id).isVisible());
     count+=await book.locator('button[data-pin]:not([data-pin=cloud])').count();
   }
-  assert.equal(count,112);
+  assert.equal(count,124);
   await book.locator('#figure').selectOption('ice-dragon');
   await book.locator('#ice-dragon a[href="#rider"]').click();
   assert.equal(await book.locator('#figure').inputValue(),'rider');
@@ -124,7 +124,7 @@ test('The guide explains the pictures and the nights without the study instrumen
     await p.waitForFunction(()=>document.querySelector('[data-visitor]')?.dataset.lookout === 'winterfell');
   }
   assert.deepEqual(errors,[]);
-  t.diagnostic('8 story links and returns, 16 drawings, 112 stars in the drawings, 16 chapter notes, 9 viewport sizes');
+  t.diagnostic('8 story links and returns, 16 drawings, 124 marked points in the drawings, 16 chapter notes, 9 viewport sizes');
 });
 
 test('Old Site bookmarks reach the sky or the reader', {skip:!remote, timeout:80000}, async t => {

@@ -7,7 +7,7 @@ const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { chromium } = require('playwright');
 const address = process.env.OBS_SITE || pathToFileURL(path.resolve(__dirname, 'index.html')).href;
-const guide = new URL(process.env.OBS_SITE ? 'guide/' : 'guide/index.html', address).href;
+const guide = new URL(process.env.OBS_SITE ? 'guide/study.html' : 'guide/index.html', address).href;
 if (process.env.OBS_SITE) assert.equal(new URL(guide).hostname, '127.0.0.1');
 const groupKeys = {
   cat: 'cat',
@@ -66,8 +66,9 @@ test('Westeros.org star guide, sources, figures and dome links', { timeout: 1500
         .filter((a) => a.hash.slice(1) !== notes[+a.textContent - 1]?.id)
         .map((a) => a.outerHTML),
       uncited: notes.filter((n) => !references.some((a) => a.hash === '#' + n.id)).map((n) => n.id),
-      stars: new Set(groups.flatMap((g) => g.labels.map((s) => s[2]))).size,
-      crossing: groups.filter((g) => g.regions.length === 2).length,
+      stars: new Set(groups.flatMap(g => [g,...Object.values(g.variants||{})])
+        .flatMap(g => g.labels.map(s => s[2]))).size,
+      crossing: groups.filter((g) => g.regions.length > 1).length,
       same: groups.filter((g) => g.lines[0] === g.lines[1]).length,
       extras: chartFields.high.labels.at(-1)[2],
       pins: Object.values(chartFields)
@@ -84,11 +85,11 @@ test('Westeros.org star guide, sources, figures and dome links', { timeout: 1500
     unmatched: [],
     mismatches: [],
     uncited: [],
-    stars: 75,
-    crossing: 4,
-    same: 4,
+    stars: 86,
+    crossing: 6,
+    same: 1,
     extras: 76307,
-    pins: 112,
+    pins: 124,
     eclipse: [2, 2.2],
     days: 57,
   });
@@ -125,7 +126,7 @@ test('Westeros.org star guide, sources, figures and dome links', { timeout: 1500
     assert.equal(await page.locator('[data-chart=sky] .asset-warning').isVisible(), false);
     assert((await paper.getAttribute('aria-label')).length > 15);
   }
-  assert.equal(selected, 112);
+  assert.equal(selected, 124);
   await page.locator('#register summary').click();
   await sel.selectOption('shadowcat');
   const ch = page.locator('[data-layer]');
@@ -297,6 +298,6 @@ test('Westeros.org star guide, sources, figures and dome links', { timeout: 1500
   assert.equal(await sel.inputValue(), 'hanging-cradle');
   assert.deepEqual(errors, []);
   t.diagnostic(
-    '16 book notes, 16 chart journeys, 112 star details, 19 chronologies, 8 viewport sizes and the precession dial',
+    '16 book notes, 16 chart journeys, 124 star details, 19 chronologies, 8 viewport sizes and the precession dial',
   );
 });

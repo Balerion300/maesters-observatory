@@ -9,6 +9,8 @@ Shadowcat,cat,Back paw,Subra,47508,Leo,7
 Shadowcat,cat,Tail root,Adhafera,50335,Leo,8
 Shadowcat,cat,Tail arch,Rasalas,48455,Leo,9
 Shadowcat,cat,Tail curl,Alterf,46750,Leo,10
+Shadowcat,cat,Elbow,ι Leonis,55642,Leo,11
+Shadowcat,cat,Bend in hind leg,18 Leonis,47959,Leo,12
 Sword of the Morning,sword,Pommel,Rigel,24436,Orion,1
 Sword of the Morning,sword,Grip,τ Orionis,24674,Orion,2
 Sword of the Morning,sword,Low quillon,Cursa,23875,Eridanus,3
@@ -26,6 +28,9 @@ Sow,sow,Ear,55 Ursae Majoris,55266,Ursa Major,3
 Sow,sow,Rump,ψ Ursae Majoris,54539,Ursa Major,4
 Sow,sow,Hind hoof,Tania Australis,50801,Ursa Major,5
 Sow,sow,Forehoof,Praecipua,53229,Leo Minor,6
+Sow,sow,Tuft of the tail,HIP 52469,52469,Ursa Major,7
+Sow,sow,Haunch,HIP 53295,53295,Ursa Major,8
+Sow,sow,Second hind hoof,HIP 52139,52139,Leo Minor,9
 Ghost,ghost,Hood,β Comae Berenices,64394,Coma Berenices,1
 Ghost,ghost,Right sleeve,Al Dafirah,60742,Coma Berenices,2
 Ghost,ghost,Left sleeve,Diadem,64241,Coma Berenices,3
@@ -60,6 +65,8 @@ Ice Dragon,ice,Tail root,ζ Ursae Minoris,77055,Ursa Minor,4
 Ice Dragon,ice,Tail ridge,η Ursae Minoris,79822,Ursa Minor,5
 Ice Dragon,ice,Outer coil,Pherkad,75097,Ursa Minor,6
 Ice Dragon,ice,Lower coil,Kochab,72607,Ursa Minor,7
+Ice Dragon,ice,Upper wing,HIP 90647,90647,Draco,8
+Ice Dragon,ice,Near the wingtip,HIP 89937,89937,Draco,9
 Ice Dragon & rider,rider,Rider’s eye,Polaris,11767,Ursa Minor,1
 Ice Dragon & rider,rider,Cloak,Yildun,85822,Ursa Minor,2
 Ice Dragon & rider,rider,Wing rib,ε Ursae Minoris,82080,Ursa Minor,3
@@ -67,6 +74,9 @@ Ice Dragon & rider,rider,Tail root,ζ Ursae Minoris,77055,Ursa Minor,4
 Ice Dragon & rider,rider,Tail ridge,η Ursae Minoris,79822,Ursa Minor,5
 Ice Dragon & rider,rider,Outer coil,Pherkad,75097,Ursa Minor,6
 Ice Dragon & rider,rider,Lower coil,Kochab,72607,Ursa Minor,7
+Ice Dragon & rider,rider,Upper wing,HIP 90647,90647,Draco,8
+Ice Dragon & rider,rider,Wingtip,HIP 92112,92112,Draco,9
+Ice Dragon & rider,rider,Dragon’s horns,HIP 37391,37391,Cepheus,10
 Galley,ship,Pennant,Dubhe,54061,Ursa Major,1
 Galley,ship,Bow,Merak,53910,Ursa Major,2
 Galley,ship,Bow oar,Phecda,58001,Ursa Major,3
@@ -74,6 +84,7 @@ Galley,ship,Forward rail,Megrez,59774,Ursa Major,4
 Galley,ship,Midship rail,Alioth,62956,Ursa Major,5
 Galley,ship,Aft rail,Mizar,65378,Ursa Major,6
 Galley,ship,Stern oar,Alkaid,67301,Ursa Major,7
+Galley,ship,Tip of the sail,HIP 66798,66798,Draco,8
 Swan,swan,Tail,Deneb,102098,Cygnus,1
 Swan,swan,Shoulder,Sadr,100453,Cygnus,2
 Swan,swan,Eye,Albireo,95947,Cygnus,3
@@ -81,6 +92,7 @@ Swan,swan,Far wing,Fawaris,97165,Cygnus,4
 Swan,swan,Near wing,Aljanah,102488,Cygnus,5
 Swan,swan,Longest feather,ζ Cygni,104732,Cygnus,6
 Swan,swan,Neck,η Cygni,98110,Cygnus,7
+Swan,swan,Bend in far wing,HIP 99639,99639,Cygnus,8
 King’s Crown,crown,Right fleur-de-lis,θ Coronae Borealis,76127,Corona Borealis,1
 King’s Crown,crown,Right rim,Nusakan,75695,Corona Borealis,2
 King’s Crown,crown,Lower band,Alphecca,76267,Corona Borealis,3

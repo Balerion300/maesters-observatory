@@ -10,6 +10,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 groups = json.loads((ROOT/'model/constellations.json').read_text(encoding='utf8'))
 pins = json.loads((ROOT/'model/illustrations.json').read_text(encoding='utf8'))
+source = (ROOT/'dome/guide/charts.js').read_text(encoding='utf8')
+fields = json.loads(source.split('const chartFields = ')[1].strip().rstrip(';'))
+drawings = {plate[0]:d for d in fields.values() for plate in d['plates']}
 with (ROOT/'publication/research/stars.csv').open(encoding='utf-8-sig') as file:
     rows = list(csv.DictReader(file))
 aliases = dict(rider='ice', cradle='crown', lord='horse', stallion='horse',
@@ -21,14 +24,22 @@ def metadata(key):
     with Image.open(ROOT/'dome/plates'/f'{key}.png') as art:
         w,h = art.size
     expected = [s['hip'] for s in model['stars']]
-    lines = model['lines'].copy()
+    variant = model.get('variants',{}).get(key,model)
+    lines = variant['lines']
     if key in ['high-crown','hanging-cradle']:
         expected.append(76307)
-        lines.append([0,7,6])
+    expected += [s['hip'] for s in variant.get('extraStars',[])]
     assert expected == [int(r['hip']) for r in stars], key
-    assert len(pins[key]) == len(stars)
+    field = drawings[key]
+    chart = field.get('variants',{}).get(key,field)
+    assert chart['west'] == lines, key
+    # Extra points are obtained by intersecting the star rays with the fitted
+    # illustration mesh. Only the original registration points deform the art.
+    extra = field.get('extraPoints',{}).get(key,[])
+    coords = pins[key] + [[round(u*w),round(v*h)] for u,v in extra]
+    assert len(coords) == len(stars), key
     marks = []
-    for (x,y),star in zip(pins[key],stars):
+    for (x,y),star in zip(coords,stars):
         if key=='hanging-cradle':
             x = w-x
         assert 0<=x<w and 0<=y<h
@@ -56,7 +67,7 @@ def template(z,key,d):
         p = ImageDraw.Draw(stars)
         p.ellipse((x-11,y-11,x+11,y+11),outline='#ffca64',width=3)
         p.ellipse((x-2,y-2,x+2,y+2),fill='white')
-        ImageDraw.Draw(nums).text((x+15,y-32),str(i),font=ImageFont.load_default(size=24),
+        ImageDraw.Draw(nums).text((min(x+15,size[0]-38),max(3,y-32)),str(i),font=ImageFont.load_default(size=24),
                                   fill='#ffdf97',stroke_width=3,stroke_fill='#132130')
     folder = 'templates/'+key+'/'
     psd = PSDImage.new('RGBA',size,color=(0,0,0,255))
@@ -76,7 +87,9 @@ def template(z,key,d):
         z.writestr(folder+name+'.png',png(im))
     layout = Image.alpha_composite(Image.alpha_composite(black.convert('RGBA'),trace),stars)
     z.writestr(folder+'layout.png',png(layout.convert('RGB')))
-    labels = [f'{i}. {label} = {star} (HIP {hip}) at ({x}, {y})'
+    def identity(star,hip):
+        return star if star==f'HIP {hip}' else f'{star} (HIP {hip})'
+    labels = [f'{i}. {label} = {identity(star,hip)} at ({x}, {y})'
               for i,(x,y,label,star,hip) in enumerate(d['marks'],1)]
     z.writestr(folder+'anchors.txt','\n'.join([d['name'],f"{key}.png | {size[0]} x {size[1]} px | x,y from top left",*labels]))
     print(key,len(labels),flush=True)

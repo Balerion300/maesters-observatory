@@ -22,19 +22,32 @@ function validateSky(m) {
   for(const [k,x] of Object.entries(c.hours)) check(typeof x==='string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(x),k+' time');
   for(const [k,g] of Object.entries(m.constellations)){
     const orig=stockSky.constellations[k];
-    keys(g,orig,k); label(g.southron,k); label(g.freeFolk,k);
+    const shape={southron:0,freeFolk:0,stars:0,lines:0};
+    for(const field of ['extraStars','variants']) if(Object.hasOwn(g,field)) shape[field]=0;
+    keys(g,shape,k); label(g.southron,k); label(g.freeFolk,k);
     check(Array.isArray(g.stars)&&g.stars.length===orig.stars.length,k+' star count');
-    const seen=new Set();
-    for(const s of g.stars){
-      keys(s,orig.stars[0],k+' star');
-      label(s.label,k+' star name'); number(s.index,0,8794,k+' catalogue index');
-      check(Number.isInteger(s.index)&&!seen.has(s.index)&&!(k==='crown'&&s.index===1913), k+' requires distinct stars');
-      check(s.hip===null || (Number.isInteger(s.hip)&&s.hip>0),k+' HIP');
-      seen.add(s.index);
+    // A v1 sky saved before separate tracings existed still uses its shared lines.
+    const allowed={ice:['rider'],horse:['lord'],crown:['high-crown','hanging-cradle']};
+    if('variants' in g) check(g.variants && typeof g.variants==='object' &&
+      !Array.isArray(g.variants) && Object.keys(g.variants).every(id=>allowed[k]?.includes(id)),k+' variants');
+    for(const [id,drawing] of [[k,g],...Object.entries(g.variants||{})]){
+      if(id!==k) keys(drawing,drawing && Object.hasOwn(drawing,'extraStars')?{extraStars:0,lines:0}:{lines:0},id);
+      const extras='extraStars' in drawing?drawing.extraStars:[];
+      check(Array.isArray(extras)&&extras.length<=24,id+' extra stars');
+      const seen=new Set(), pins=g.stars.length, upper=id!==k&&k==='crown';
+      for(const [j,s] of [...g.stars,...extras].entries()){
+        keys(s,j<pins?orig.stars[0]:{...orig.stars[0],landmark:0},id+' star');
+        if(j>=pins) label(s.landmark,id+' landmark');
+        label(s.label,id+' star name'); number(s.index,0,8794,id+' catalogue index');
+        check(Number.isInteger(s.index)&&!seen.has(s.index)&&!(k==='crown'&&s.index===1913), id+' requires distinct stars');
+        check(s.hip===null || (Number.isInteger(s.hip)&&s.hip>0),id+' HIP');
+        seen.add(s.index);
+      }
+      const slots=pins+extras.length+Number(upper);
+      check(Array.isArray(drawing.lines)&&drawing.lines.length>0&&drawing.lines.length<=40,id+' lines');
+      for(const line of drawing.lines) check(Array.isArray(line)&&line.length>=2&&line.length<=100&&
+        line.every(i=>Number.isInteger(i)&&i>=0&&i<slots),id+' lines (use star slots starting at 0)');
     }
-    check(Array.isArray(g.lines)&&g.lines.length>0&&g.lines.length<=40,k+' lines');
-    for(const line of g.lines) check(Array.isArray(line)&&line.length>=2&&line.length<=100&&
-      line.every(i=>Number.isInteger(i)&&i>=0&&i<g.stars.length), k+' lines (use star slots starting at 0)');
   }
   for(const [k,pins] of Object.entries(m.illustrations)){
     check(Array.isArray(pins)&&pins.length===stockSky.illustrations[k].length,k+' landmarks');

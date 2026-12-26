@@ -158,7 +158,14 @@ test('Eighteen horizons, linked solar clocks and thirteen book and orbit reading
       (n) => n + (compact || engine === 'Canvas' ? '-mobile' : '') + '.webp',
     );
     assert.deepEqual([...loaded].sort(), files.sort());
-    assert.equal(await el('a[href="reveal/"]').count(), 1);
+    // The full study links to its guide. The visitor edition links to the film.
+    assert.equal(await el('a.project-link[href="guide/study.html"]').count(), 1);
+    const visitor = await page.request.get(new URL('/', address).href);
+    assert.ok(visitor.ok());
+    assert.match(await visitor.text(), /href="\/reveal\/"/);
+    const film = await page.request.get(new URL('/reveal/', address).href);
+    assert.ok(film.ok());
+    assert.match(await film.text(), /the-same-stars\.mp4/);
   }
   console.log(
     engine,

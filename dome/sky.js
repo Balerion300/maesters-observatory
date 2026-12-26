@@ -11,6 +11,8 @@
     site = q('[data-choice="site"]'),
     culture = q('[data-choice="culture"]'),
     face = q('[data-choice="face"]'),
+    compareFigure = q('[data-compare-figure]'),
+    compareAll = q('[data-compare-all]'),
     readout = q('[data-readout]');
   const opacity = q('#wn-art'),
     show = q('#wn-pins'),
@@ -533,16 +535,9 @@
     if (chapterOnly() && face.value === 'fire') return key === 'crown';
     return !chapterOnly() || observer.trial.focus.includes(key) || currentTarget() === key;
   }
-  const matters = () => {
-    const ids = chapterOnly()
-      ? new Set(
-          maps()
-            .filter((f) => includeFigure(f.key))
-            .flatMap((f) => f.ids),
-        )
-      : allPins;
-    return ids;
-  };
+  const matters = () => new Set(maps()
+    .filter(f => !chapterOnly() || includeFigure(f.key))
+    .flatMap(f => +culture.value === 2 ? groups[f.key].ids : f.ids));
   const firstScenes = {
     davos: {
       chapter: 'Dragonstone · Davos VI',
@@ -1775,10 +1770,10 @@
       offset: [-0.4, -2.8],
     },
   };
-  // The comparison remains the Earth chart. The two Westerosi traditions
-  // share an ordered set of stars and can give them different names.
+  // Preserve the Earth chart before applying either Westerosi tracing.
   for (const [key, config] of Object.entries(skyModel.constellations)) {
     const g = groups[key];
+    if (!g.compare) g.compare = figurePaths({ ...g, key }, true);
     g.ids.splice(0, g.ids.length, ...config.stars.map(s => s.index));
     g.hip = config.stars.map(s => s.hip);
     g.labels = config.stars.map(s => s.label);
@@ -1797,7 +1792,6 @@
         group.names[i]='The '+group.names[i];
     }
   }
-  const allPins = new Set([...Object.values(groups).flatMap((f) => f.ids), topJewel]);
   // Thin-plate spline in the tangent plane. Normalized coordinates keep both
   // solves well conditioned. The last three equations enforce affine precision.
   function fit(uv, xy) {
@@ -1906,8 +1900,18 @@
     if (!visitor) img.src = plateURL;
     const reflected = art === 'hanging-cradle';
     const edge = outline[art].map(([x, y]) => ray(reflected ? W - x : x, y));
+    // Trace additional stars only after fitting the original illustration.
+    // They describe the outline without moving any of the registration points.
+    const config = skyModel.constellations[key];
+    const drawing = config.variants?.[art] || config;
+    const extra = drawing.extraStars || [];
     return {
       ...model,
+      ids: ids.concat(extra.map(s => s.index)),
+      hip: model.hip.concat(extra.map(s => s.hip)),
+      labels: model.labels.concat(extra.map(s => s.label)),
+      trace: drawing.lines[0],
+      more: drawing.lines.slice(1),
       key,
       art,
       img,
@@ -1921,7 +1925,7 @@
       ext,
       pins,
       ray,
-      titles,
+      titles: titles.concat(extra.map(s => s.landmark)),
       edge,
     };
   }
@@ -2214,11 +2218,6 @@
     g.globalAlpha = earth ? 0.78 : 0.76;
     if (!earth) g.setLineDash([2.4, 3.8]);
     for (const path of figurePaths(f, earth)) line(path.map(V));
-    if (f.key === 'crown' && f.ids.includes(topJewel) && earth && show.checked) {
-      g.setLineDash([2, 4]);
-      g.globalAlpha = 0.46;
-      line([V(f.ids[0]), V(topJewel), V(f.ids[6])]);
-    }
     if (show.checked) {
       g.setLineDash([]);
       g.strokeStyle = '#ffdc96';
@@ -3621,6 +3620,7 @@
       face.querySelector('[value="' + f.key + '"]').textContent = f.names[mode === 2 ? 0 : mode];
     const p = maps().find((o) => o.key === face.value),
       elev = p ? bearing(centerOf(p))[1] : bearing(V(46))[1];
+    setComparison(compareFigure, p || (face.value === 'eye' ? maps().find(f => f.key === 'ice') : null));
     const compass = dirs[mod(round(az / 45), 8)];
     const eyeName =
       mode === 3 ? 'Polaris' : mode === 2 ? 'Pole star' : mode === 1 ? 'Rider’s eye' : 'Dragon’s eye';
@@ -4271,6 +4271,13 @@
   card.innerHTML = '<strong style="display:block;color:#ffdc92;font:21px Georgia"></strong><div style="white-space:pre-line;margin-top:6px"></div><div style="display:flex;gap:12px;margin-top:9px"><button type="button">Copy details</button><button type="button">Close</button></div>';
   const [heading, description, actions] = card.children;
   const [copyInfo, closeInfo] = actions.children;
+  const compareStar = document.createElement('a');
+  compareStar.textContent = 'Compare with our sky';
+  compareStar.dataset.compareStar = '';
+  compareStar.target = '_blank';
+  compareStar.rel = 'noopener';
+  compareStar.style.cssText = 'color:#ffdc92;line-height:2.5;text-decoration:underline;text-underline-offset:.2em';
+  card.insertBefore(compareStar, actions);
   for (const b of actions.children) b.style.cssText='font:14px system-ui;color:#ffe0a6;background:#17283f;border:1px solid #596375;border-radius:6px;padding:8px 11px;cursor:pointer';
   document.body.append(card,ring);
   let holdTimer, hoverTimer, held=false, pinned=false;
@@ -4313,12 +4320,14 @@
     if (lock) { stop(); held=true; }
     pinned=lock;
     const {id,v,px,py,r}=obj, info=[];
+    setComparison(compareStar, null);
     if (typeof id==='number') {
       const f=maps().find(m=>m.ids.includes(id));
       const slot=f?.ids.indexOf(id);
+      if (lock && f) setComparison(compareStar, f, f.hip[slot]);
       heading.textContent=f?f.labels[slot]:'Observatory star '+(id+1);
       if (f) info.push([f.names[+culture.value===1?1:0], drawingDetail(f,slot)].filter(Boolean).join(' · '));
-      info.push((f?.hip[slot]?'HIP '+f.hip[slot]+' · ':'')+'Magnitude '+stars[id].mag.toFixed(2));
+      info.push((f?.hip[slot] && heading.textContent !== 'HIP '+f.hip[slot]?'HIP '+f.hip[slot]+' · ':'')+'Magnitude '+stars[id].mag.toFixed(2));
     } else {
       heading.textContent=byId[id].earth;
       if(id==='red') info.push('Red wanderer · The Thief');
@@ -4328,7 +4337,7 @@
     info.push('RA '+mod(atan2(v[1],v[0])/R,360).toFixed(2)+'° · Dec '+(asin(clamp(v[2],-1,1))/R).toFixed(2)+'°');
     info.push('Az '+mod(bearingDeg,360).toFixed(1)+'° · Alt '+height.toFixed(1)+'°');
     info.push(site.selectedOptions[0].text+' · '+timeString(solarMinutes(clock)));
-    if (!lock) info.push('Hold to pin and copy');
+    if (!lock) info.push('Hold to pin this object');
     description.textContent=info.join('\n');
     copyInfo.textContent='Copy details';
     actions.style.display=lock?'flex':'none';
@@ -4647,6 +4656,23 @@
     'high-crown': ['high-crown', 'jaime'],
     'hanging-cradle': ['hanging-cradle', 'jaime'],
   };
+  // Follow the active plate so the two traditions and both Crown heights
+  // keep their own drawings. Catalogue stars outside the figures have no page.
+  function setComparison(link, figure, hip) {
+    if (!link) return;
+    const slug = figure && !inEditor && guideRoutes[figure.art]?.[0];
+    const hideArt = +opacity.value === 0 || +culture.value > 1;
+    if (compareAll && link === compareFigure) {
+      const all = 'guide/compare.html' + (hideArt ? '?art=off' : '') + '#all';
+      if (compareAll.getAttribute('href') !== all) compareAll.setAttribute('href', all);
+    }
+    const query = [hip && 'hip=' + hip, hideArt && 'art=off'].filter(Boolean).join('&');
+    const href = slug ? 'guide/compare.html' + (query ? '?' + query : '') + '#' + slug : '';
+    if (link.getAttribute('href') === (href || null) && link.hidden === !href) return;
+    link.hidden = !href;
+    if (href) link.setAttribute('href', href);
+    else link.removeAttribute('href');
+  }
   function readFigure(art) {
     if (!Object.hasOwn(guideRoutes, art)) return;
     if (scenery) scenery.checked = false;

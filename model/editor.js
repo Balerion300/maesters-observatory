@@ -50,7 +50,9 @@ const catalog=Array.from({length:buf.getUint32(8,true)},(_,i)=>{
   const n=12+i*8,ra=buf.getUint16(n,true)*2*Math.PI/65535,dec=buf.getInt16(n+2,true)*Math.PI/65534;
   return {i,x:Math.cos(ra)*Math.cos(dec),y:Math.sin(ra)*Math.cos(dec),z:Math.sin(dec),mag:buf.getInt16(n+4,true)/100};
 });
-const known=new Map(Object.values(stockSky.constellations).flatMap(g=>g.stars.map(s=>[s.index,s])));
+const known=new Map(Object.values(stockSky.constellations).flatMap(g=>
+  [g,...Object.values(g.variants||{})].flatMap(d=>[...(d.stars||[]),...(d.extraStars||[])]
+    .map(({index,hip,label})=>[index,{index,hip,label}]))));
 function nearby(id){
   const a=catalog[id];
   return catalog.map(b=>[b,Math.acos(Math.min(1,Math.max(-1,a.x*b.x+a.y*b.y+a.z*b.z)))*180/Math.PI])
@@ -91,16 +93,25 @@ function draw(){
       const g=draft.constellations[id];
       field('Southron name',g,'southron');
       field('Free folk name',g,'freeFolk');
-      add('p','Open Sky in the preview to change tradition or show lines. Choose a star below to move a point in the drawing.');
-      g.stars.forEach((star,i)=>{
+      const variants=Object.keys(g.variants||{});
+      const art=variants.includes(choice[id])?choice[id]:id;
+      if(variants.length) select('Drawing',[ [id,g.southron],...variants.map(k=>[k,
+        k==='high-crown'?'High Crown':k==='hanging-cradle'?'Hanging Cradle':g.freeFolk]) ],
+        art,v=>{choice[id]=v;draw()});
+      const drawing=g.variants?.[art]||g;
+      const high=id==='crown'&&art!==id;
+      add('p','Change tradition under Sky in the preview. Registration stars set the position of the illustration. Extra stars affect the lines alone.');
+      const marks=[...g.stars,...(high?[{label:'μ CrB · upper star'}]:[]),...(drawing.extraStars||[])];
+      marks.forEach((star,i)=>{
+        if(high&&i===g.stars.length){add('p',i+' · '+star.label);return}
         const d=add('details');
-        add('summary',i+' · '+star.label,d);
+        add('summary',i+' · '+star.label+(star.landmark?' · '+star.landmark:''),d);
         d.ontoggle=()=>{
           if(!d.open||d.children.length>1)return;
           const choose=n=>{
             const index=Number(n);
             if(!Number.isInteger(index)||!catalog[index])return message('Choose a catalogue number from 0 to 8794.',true);
-            g.stars[i]=copy(known.get(index)||{index,hip:null,label:'#'+index});
+            Object.assign(star,known.get(index)||{index,hip:null,label:'#'+index});
             changed();draw();
           };
           select('Nearest stars by separation and magnitude',nearby(star.index),star.index,choose,d);
@@ -109,10 +120,11 @@ function draw(){
           const button=add('button','Use this star',d);
           button.onclick=()=>choose(input.valueAsNumber);
           field('Star label',star,'label','text',d);
+          if(star.landmark)field('Landmark',star,'landmark','text',d);
         };
       });
-      const lines=field('Lines · one path per row',{paths:g.lines.map(a=>a.join(' ')).join('\n')},'paths','textarea');
-      lines.oninput=()=>{g.lines=lines.value.trim().split(/\n+/).map(s=>s.trim().split(/[ ,]+/).map(Number));changed()};
+      const lines=field('Lines · one path per row',{paths:drawing.lines.map(a=>a.join(' ')).join('\n')},'paths','textarea');
+      lines.oninput=()=>{drawing.lines=lines.value.trim().split(/\n+/).map(s=>s.trim().split(/[ ,]+/).map(Number));changed()};
       add('p','Use the slot numbers above. For example, 0 1 2 0 makes a triangle. Start with small changes to avoid distorting the artwork.');
       break;
     }

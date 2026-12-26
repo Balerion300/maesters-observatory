@@ -14,6 +14,10 @@ A saved file includes your notes. Review them before sharing. Send the JSON to s
 | [illustrations.json](illustrations.json) | Registration points in image pixels measured from the top left. X increases rightward and Y downward. Match each point to the same star slot. Check the figure after changing a star. |
 | [observations.json](observations.json) | Working notes based on the passage register. An annotation records your interpretation. It does not move a star or revise the published study. |
 
+Select **Drawing** under **Constellations** to edit the Horned Lord independently of the Stallion. They share the registration stars in `stars`. The sequences in `lines` tell the viewer which of those stars to join. The first point in one sequence can also belong to another, as at the buckle of the Horned Lord.
+
+A drawing can use additional stars without changing the position of the artwork. Number these `extraStars` after the registration stars. The high Crown and hanging Cradle have one more registration star, μ Coronae Borealis at slot 7. A drawing in `variants` has its own paths and optional extra stars. If a variant is absent, the viewer uses the main drawing’s paths, as in older saved skies.
+
 The editor keeps the existing set of figures, sites and stories. The guide, paper, baked landscapes and chapter citations stay fixed. A changed sky can disagree with the original captions. Some scenes illustrate a passage independently of the shared clock.
 
 ## For maintainers

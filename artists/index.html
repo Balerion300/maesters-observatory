@@ -31,7 +31,7 @@ function paint(){
  ctx.beginPath();for(const i of path)ctx.lineTo(...d.marks[i].slice(0,2));ctx.lineWidth=2;ctx.strokeStyle='#7edff5';ctx.stroke()}
  d.marks.forEach(([x,y],i)=>{
  if(el('dots').checked){ctx.fillStyle='white';ctx.beginPath();ctx.arc(x,y,5,0,7);ctx.fill();ctx.strokeStyle='#ebbc75';ctx.lineWidth=2;ctx.beginPath();ctx.arc(x,y,13,0,7);ctx.stroke()}
- if(el('numbers').checked){ctx.font='bold 30px Georgia';ctx.strokeStyle='#0b1524';ctx.lineWidth=5;ctx.strokeText(i+1,x+16,y-10);ctx.fillStyle='#ffda91';ctx.fillText(i+1,x+16,y-10)}
+ if(el('numbers').checked){ctx.font='bold 30px Georgia';ctx.strokeStyle='#0b1524';ctx.lineWidth=5;const a=Math.min(x+16,d.w-44),b=Math.max(32,y-10);ctx.strokeText(i+1,a,b);ctx.fillStyle='#ffda91';ctx.fillText(i+1,a,b)}
  })
 }
 function reset(){
@@ -46,7 +46,7 @@ function reset(){
  el('info').textContent=d.w+' × '+d.h+' px • '+d.marks.length+' stars'+(k==='hanging-cradle'?' • The dome mirrors this image. Do not flip it.':'');
  el('install').textContent='In your own copy replace dome/plates/'+k+'.png and reload the sky.';
  el('list').replaceChildren();
- for(const [x,y,label,name,hip] of d.marks){let row=document.createElement('li');row.textContent=label+' · '+name+' · HIP '+hip+' ('+x+', '+y+')';el('list').append(row)}
+ for(const [x,y,label,name,hip] of d.marks){let row=document.createElement('li');row.textContent=label+' · '+name+(name==='HIP '+hip?'':' · HIP '+hip)+' ('+x+', '+y+')';el('list').append(row)}
  el('prompt').value='Illustrate '+d.name+' as a miniature from a late medieval astronomical manuscript. Use fine shell-gold outlines, a few folds in pale ultramarine and sparse cross-hatching. Leave the field pure black. Preserve the full '+d.w+' × '+d.h+' canvas. Position each detail at the given coordinates in pixels from the top left.\n'+d.marks.map(([x,y,l],i)=>(i+1)+'. '+l+' at '+x+', '+y).join('\n')+'\nLeave room for real stars. Omit guide marks, lettering, stars, parchment, border and scenery.';
  paint()
 }

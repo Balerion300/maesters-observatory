@@ -6,6 +6,7 @@ from itertools import product
 from sky import N, orbit, dot, star, xyz, MAID, EYE
 
 # Indices into the packed J2000 catalogue. See stars.csv for the HIP names.
+# Date controls retain the original seven Swan and seven Galley stars.
 SWORD = tuple(map(star,(6,316,126,122,29,72,8)))
 CROWN = tuple(map(star,(605,343,67,433,1010,600,1547,1913)))
 HORSE = tuple(map(star,(278,198,152,458,125,192,260)))

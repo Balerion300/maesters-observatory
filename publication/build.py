@@ -39,17 +39,25 @@ def fields():
     s=read(DOME/'guide'/'charts.js')
     return json.loads(s.split('const chartFields = ')[1].strip().rstrip(';'))
 
+def assignments(charts):
+    for d in charts.values():
+        for k,label,roles,_ in d['plates']:
+            drawing=d.get('variants',{}).get(k,d)
+            assert len(roles)==len(drawing['labels']),k
+            for j,(role,(name,region,hip)) in enumerate(zip(roles,drawing['labels']),1):
+                yield (label,k,role,name,str(hip),region,str(j))
+
 def check_drawings(charts):
     pins=moon.records(R/'stars.csv')
-    rows=[(label,k,role,*d['labels'][j][0:1],str(d['labels'][j][2]),d['labels'][j][1],str(j+1))
-          for d in charts.values() for k,label,roles,_ in d['plates'] for j,role in enumerate(roles)]
+    rows=list(assignments(charts))
     assert rows==[tuple(r.values()) for r in pins]
-    assert len(rows)==112 and len({r[4] for r in rows})==76
-    assert len({r[4] for r in rows if r[1] not in ('high-crown','hanging-cradle')})==75
+    assert len(rows)==124 and len({r[4] for r in rows})==87
+    assert len({r[4] for r in rows if r[1] not in ('high-crown','hanging-cradle')})==86
     return pins
 
 def figure(charts,key,idx=0,interactive=False):
     d=charts[key]
+    d={**d,**d.get('variants',{}).get(d['plates'][idx][0],{})}
     w=d['w']
     field=d['field']
     stars=[]
@@ -338,6 +346,14 @@ def pages(note=''):
 
 
 if __name__=='__main__':
+    if sys.argv[1:]==['--stars']:
+        with (R/'stars.csv').open('w',encoding='utf-8',newline='') as stream:
+            out=csv.writer(stream,lineterminator='\n')
+            out.writerow(('drawing','key','landmark','star','hip','region','plate_order'))
+            out.writerows(assignments(fields()))
+        check_drawings(fields())
+        print('Updated star assignments')
+        sys.exit(0)
     note=''
     (R/'firmament.svg').write_text(firmament(),encoding='utf-8')
     for name,value in pages(note).items():
