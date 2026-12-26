@@ -179,10 +179,4 @@ test('Spica can mark silk or a fingertip without moving the star', async t => {
   await p.keyboard.press('Escape');
   assert.deepEqual(await point(0), spica);
   assert.match(await inspect(0,'Spica'), /Moonmaid · Tip of the silk\s+HIP 65474/);
-  const comparison = p.locator('[data-compare-star]');
-  assert.equal(await comparison.isVisible(), false);
-  await p.mouse.down();
-  await comparison.waitFor();
-  await p.mouse.up();
-  assert.equal(await comparison.getAttribute('href'), 'guide/compare.html?hip=65474#moonmaid');
 });

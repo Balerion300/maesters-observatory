@@ -285,18 +285,6 @@ canvas:focus-visible {
   height: 1px;
   background: var(--gold);
 }
-.over-sky [data-compare-figure] {
-  position: absolute;
-  bottom: 59px;
-  left: max(16px, env(safe-area-inset-left));
-  pointer-events: auto;
-  font: 1rem/2.2 var(--serif);
-  color: #ffdfa3;
-  text-shadow: 0 1px 5px #000, 0 0 10px #020a16;
-  text-underline-offset: .22em;
-}
-.over-sky [data-compare-figure]:hover { color: white; }
-.over-sky [data-compare-figure][hidden] { display: none; }
 .readout {
   margin-left: auto;
   font-size: 13px;

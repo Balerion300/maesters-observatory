@@ -30,10 +30,6 @@ Try moving a lookout or choosing a different star for a figure. The [model guide
 
 ## Where to start
 
-[Compare Westeros with our sky](https://observatory.westeros.org/guide/compare.html) or open the [offline charts](dome/guide/compare.html). Pick a star in either drawing to find it in the other. Try the Stallion and the Horned Lord, for example. What becomes of the horse’s eye? **Overlay** puts the two charts together. **Shared lines** picks out pairs of stars joined in both. Switch between the guide and Stellarium to see how much depends on who drew the lines.
-
-In the Observatory, choose a constellation under **Look towards** or hold a star in it. **Compare with our sky** opens the same drawing and, if you held a star, marks it on both charts. The comparison uses the original illustrations. You can turn them off.
-
 - [Observe a night](dome/visitor.html) from one of eighteen vantage points. Start with a story, then look around. The camera points out the relevant figure and leaves the rest of the sky visible.
 - [Read the illustrated guide](dome/guide/reader.html). Trace the stars in each drawing, follow Jon from the pass to the Wall or compare the length of one autumn night at the Wall and Sunspear. [Notes on the lookouts](dome/lookouts.md) explain which details we supplied.
 - For the original calculations and experiments, open the [local study](dome/index.html) and its [technical guide](dome/guide/index.html). These tools remain separate from the visitor edition.
@@ -75,7 +71,7 @@ python -B publication/research/comparison.py --all
 **Browser tests**. Use Node.js 24 with Playwright, Chrome and Sharp available to Node. In the folder `dome`, run the following command. The inputs are local files. Leave `OBS_SITE` and `OBS_VISITOR` unset.
 
 ```sh
-node --test --test-concurrency=2 registration.test.cjs guide.test.cjs compare.test.cjs reader.test.cjs stories.test.cjs visitor.test.cjs illustrations.test.cjs locations.test.cjs wanderers.test.cjs
+node --test --test-concurrency=2 registration.test.cjs guide.test.cjs reader.test.cjs stories.test.cjs visitor.test.cjs illustrations.test.cjs locations.test.cjs wanderers.test.cjs
 ```
 
 **Landscapes**. The [workshop](dome/workshop) contains the models. The [panorama renderer](trailer/panorama.py) uses a desktop OpenGL 4.3 context, Python, NumPy, Pillow and ModernGL. From inside `trailer` run these two commands in order. The proof goes to `cache` unless you set `OBS_RENDER_TEMP` to a scratch directory for both commands.

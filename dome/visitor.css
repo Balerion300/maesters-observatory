@@ -191,14 +191,10 @@ dialog[open] { animation: rise .2s ease-out; }
 .art-picker span { color: var(--brass); min-width: 0; margin-left: auto; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .art-picker::after { content: ''; width: 7px; height: 7px; flex: none; margin-right: 4px; transform: rotate(45deg); border: solid var(--brass); border-width: 1px 1px 0 0; }
 .art-label { display: flex; justify-content: space-between; margin-top: 0; }
-.figure-links { top: calc(100% - var(--tail) + 6px); right: auto; max-width: 100%; }
-.artist-credit { font: 1.02rem/1.5 var(--font); color: var(--paper); overflow-wrap: anywhere; }
-.figure-links [data-compare-figure] {
-  display: inline-flex; align-items: center; gap: .55em; min-height: 36px; pointer-events: auto;
-  font: .96rem/1.4 var(--font); color: #ffdfa3; text-shadow: 0 1px 5px #000, 0 0 10px #020a16;
+.artist-credit {
+  top: calc(100% - var(--tail) + 6px); font: 1.02rem/1.5 var(--font);
+  right: auto; max-width: 100%; color: var(--paper); overflow-wrap: anywhere;
 }
-.figure-links [data-compare-figure]:hover { color: white; }
-.figure-links [data-compare-figure][hidden] { display: none; }
 .artist-credit a, .artist-credit span { color: var(--brass); pointer-events: auto; font-weight: bold; }
 .artist-credit button { min-height: 32px; color: var(--brass); text-decoration: underline; text-underline-offset: .24em; }
 .artist-credit a:hover, .artist-credit button:hover { color: white; }
